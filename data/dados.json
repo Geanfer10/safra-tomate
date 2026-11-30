@@ -1,5 +1,5 @@
 {
- "gerado": "2026-11-25T20:05:19+00:00",
+ "gerado": "2026-11-30T13:25:40+00:00",
  "itens": [
   {
    "id": "13292601481",
@@ -277,9 +277,9 @@
    "area": "Tremonha 01 – redutor",
    "ini": null,
    "fim": null,
-   "prev": 0,
+   "prev": 51039.62,
    "real": null,
-   "compra": "Sem compra",
+   "compra": "Em cotação",
    "fornecedor": "",
    "rc": "",
    "os": "",
