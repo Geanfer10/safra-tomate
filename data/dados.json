@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-01T16:36:16+00:00",
+ "gerado": "2026-12-01T16:37:52+00:00",
  "itens": [
   {
    "id": "13292601481",
@@ -230,7 +230,7 @@
    "nome": "Compra de colmeia (enchimento) para as torres de resfriamento",
    "dept": "Mecânica",
    "safra": "2027",
-   "status": "Não iniciado",
+   "status": "Em andamento",
    "prioridade": "Média",
    "tipo": "Aquisição",
    "resp": "",
@@ -239,7 +239,7 @@
    "fim": null,
    "prev": 0,
    "real": null,
-   "compra": "Sem compra",
+   "compra": "Em cotação",
    "fornecedor": "",
    "rc": "",
    "os": "",
