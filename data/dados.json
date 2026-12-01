@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-01T16:35:36+00:00",
+ "gerado": "2026-12-01T16:36:16+00:00",
  "itens": [
   {
    "id": "13292601481",
@@ -260,10 +260,10 @@
      "qtd": 20.0,
      "un": "M³",
      "sit": "A solicitar",
-     "vunit": null,
-     "vtot": null,
-     "forn": "",
-     "prop": ""
+     "vunit": 1234.87,
+     "vtot": 24697.4,
+     "forn": "Torretelli",
+     "prop": "2026/00120"
     }
    ],
    "cotacoes": [],
