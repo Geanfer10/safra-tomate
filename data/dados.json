@@ -1,5 +1,5 @@
 {
- "gerado": "2026-11-30T13:26:36+00:00",
+ "gerado": "2026-12-01T16:35:36+00:00",
  "itens": [
   {
    "id": "13292601481",
@@ -246,7 +246,12 @@
    "nfe": "",
    "nfeArq": null,
    "fotos": [],
-   "orcamentos": [],
+   "orcamentos": [
+    {
+     "nome": "2026_00120_Goias Verde.pdf",
+     "url": "data/arquivos/13533422585/3423200765-2026_00120_Goias-Verde.pdf"
+    }
+   ],
    "obs": "Comprar a mesma quantidade de colmeia que é comprada todos os anos para as torres de resfriamento. Confirmar a quantidade e o fornecedor pelas compras dos anos anteriores.",
    "materiais": [
     {
