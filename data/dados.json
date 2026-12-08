@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-08T14:19:13+00:00",
+ "gerado": "2026-12-08T14:31:48+00:00",
  "itens": [
   {
    "id": "13292601481",
@@ -216,7 +216,7 @@
    "nome": "Analise de vibração",
    "dept": "Mecânica",
    "safra": "2027",
-   "status": "Não iniciado",
+   "status": "Programado",
    "prioridade": "Alta",
    "tipo": "Serviço terceirizado",
    "resp": "",
@@ -1403,7 +1403,7 @@
    "nome": "Projeto de mudança do vagão de cavaco – caldeira Secamaq",
    "dept": "Mecânica",
    "safra": "2027",
-   "status": "Não iniciado",
+   "status": "Programado",
    "prioridade": "Média",
    "tipo": "Serviço interno",
    "resp": "",
