@@ -426,35 +426,38 @@ const ETAPAS=[["Aguardando","--gray"],["Desmontado","--aut"],["Em avaliação","
 const ETAPA_COR=Object.fromEntries(ETAPAS);ETAPA_COR["Não se aplica"]="--gray";
 const entSafra=()=>ENTRE.filter(e=>!st.safra||e.safra===st.safra);
 const conta=(L,et)=>L.filter(e=>e.etapa===et).length;
+const compsDe=L=>L.flatMap(e=>(e.comps||[]).map(c=>Object.assign({_e:e},c)));
 function entreTela(){
-  const T=entSafra().filter(e=>e.etapa!=="Não se aplica"), n=T.length||1;
+  const E=entSafra(), T=compsDe(E).filter(c=>c.etapa!=="Não se aplica"), n=T.length||1;
   const lib=conta(T,"Liberado p/ safra"), agu=conta(T,"Aguardando"), pec=conta(T,"Aguardando peças"), con=conta(T,"Enviado p/ conserto"), and=T.length-lib-agu;
-  document.getElementById("cntEnt").textContent=(T.length-lib)||"";
+  const eqLib=E.filter(e=>e.etapa==="Liberado p/ safra").length;
+  document.getElementById("cntEnt").textContent=(E.length-eqLib)||"";
   const k=(l,v,d,cor,frac,ee)=>`<button type="button" class="kpi" style="--k:var(${cor})" ${ee!=null?`data-ee="${esc(ee)}" aria-pressed="${st.ee===ee}"`:'tabindex="-1"'}><span class="l">${l}</span><span class="v num">${v}</span><span class="d">${d}</span>${frac!=null?`<span class="mini"><span style="width:${Math.round(frac*100)}%"></span></span>`:""}</button>`;
   document.getElementById("enKpis").innerHTML=
-    k("Liberados para a safra",`${lib} de ${T.length}`,`${Math.round(lib/n*100)}% da linha de polpa`,"--ok",lib/n,"Liberado p/ safra")+
-    k("Em revisão",and,"desmontados, em avaliação ou montagem","--warn",and/n,null)+
-    k("Aguardando peças",pec,pec?"travados esperando material":"nenhum travado","--bad",pec/n,"Aguardando peças")+
+    k("Equipamentos liberados",`${eqLib} de ${E.length}`,`${lib} de ${T.length} componentes liberados`,"--ok",E.length?eqLib/E.length:0,"Liberado p/ safra")+
+    k("Componentes em revisão",and,"desmontados, em avaliação ou montagem","--warn",and/n,null)+
+    k("Aguardando peças",pec,pec?"componentes travados esperando material":"nenhum travado","--bad",pec/n,"Aguardando peças")+
     k("Em conserto externo",con,"enviados com NF de remessa","--civ",con/n,"Enviado p/ conserto")+
-    k("Não iniciados",agu,"ainda aguardando desmontagem","--gray",agu/n,"Aguardando");
-  document.getElementById("enSub").textContent=`${T.length} componentes · safra ${st.safra||""}`;
+    k("Não iniciados",agu,"componentes aguardando desmontagem","--gray",agu/n,"Aguardando");
+  document.getElementById("enSub").textContent=`${E.length} equipamentos · ${T.length} componentes · safra ${st.safra||""}`;
   document.getElementById("enFunil").innerHTML=`<div class="en-barra">${ETAPAS.map(([et,c])=>{const q=conta(T,et);return q?`<button type="button" data-ee="${esc(et)}" aria-pressed="${st.ee===et}" style="--c:var(${c});flex:${q}" title="${esc(et)}: ${q}"><b>${q}</b></button>`:""}).join("")}</div>
     <div class="en-leg">${ETAPAS.map(([et,c])=>`<button type="button" data-ee="${esc(et)}" aria-pressed="${st.ee===et}"><i style="--c:var(${c})"></i>${esc(et)} <b>${conta(T,et)}</b></button>`).join("")}</div>`;
-  const setores=[...new Set(T.map(e=>e.setor))];
-  document.getElementById("enSetores").innerHTML=setores.map(sx=>{const L=T.filter(e=>e.setor===sx),l=conta(L,"Liberado p/ safra");return `<button type="button" class="chip${st.es===sx?" on":""}" data-es="${esc(sx)}" aria-pressed="${st.es===sx}">${esc(sx)} <small>${l}/${L.length}</small></button>`}).join("");
-  const sel=document.getElementById("enTipo"), tipos=[...new Set(T.map(e=>e.tipo))].sort();
-  sel.innerHTML=`<option value="">Todos os tipos (${T.length})</option>`+tipos.map(t=>`<option value="${esc(t)}"${st.et===t?" selected":""}>${esc(t)} (${T.filter(e=>e.tipo===t).length})</option>`).join("");
+  const setores=[...new Set(E.map(e=>e.setor))];
+  document.getElementById("enSetores").innerHTML=setores.map(sx=>{const L=E.filter(e=>e.setor===sx);return `<button type="button" class="chip${st.es===sx?" on":""}" data-es="${esc(sx)}" aria-pressed="${st.es===sx}">${esc(sx)} <small>${L.filter(e=>e.etapa==="Liberado p/ safra").length}/${L.length}</small></button>`}).join("");
+  const sel=document.getElementById("enTipo"), tipos=[...new Set(T.map(c=>c.tipo))].sort();
+  sel.innerHTML=`<option value="">Todos os tipos (${T.length})</option>`+tipos.map(t=>`<option value="${esc(t)}"${st.et===t?" selected":""}>${esc(t)} (${T.filter(c=>c.tipo===t).length})</option>`).join("");
   const q=(st.eb||"").toLowerCase();
-  const L=T.filter(e=>(!st.es||e.setor===st.es)&&(!st.ee||e.etapa===st.ee)&&(!st.et||e.tipo===st.et)&&(!q||`${e.tag} ${e.rg} ${e.nome} ${e.equip}`.toLowerCase().includes(q)));
-  document.getElementById("enTit").textContent=`${st.ee||"Componentes"} · ${L.length}`;
-  const porSetor=[...new Set(L.map(e=>e.setor))];
-  document.getElementById("enGrupos").innerHTML=L.length?porSetor.map(sx=>{
-    const S=L.filter(e=>e.setor===sx), eqs=[...new Set(S.map(e=>e.tag+"|"+e.equip))];
-    return `<div class="grupo" style="--c:var(--brand)"><div class="grupo-h"><h3>${esc(sx)}<small>${S.length} componentes</small></h3><div class="tot"><span>Liberados <b>${conta(S,"Liberado p/ safra")}/${S.length}</b></span></div></div>
-      <div class="tbl"><table><thead><tr><th>Componente</th><th>RG</th><th>Tipo</th><th>Etapa</th><th>Responsável</th><th>OS</th><th>Desmont. → Mont.</th><th class="r">Materiais</th></tr></thead><tbody>
-      ${eqs.map(k=>{const [tag,eq]=k.split("|"),C=S.filter(e=>e.tag===tag),l=conta(C,"Liberado p/ safra");
-        return `<tr class="en-eq"><td colspan="8"><b class="num">${esc(tag)}</b> ${esc(eq)} <span class="muted">· ${l}/${C.length} liberados</span></td></tr>`+C.map(e=>`<tr class="abre" data-equip="${esc(e.id)}" tabindex="0"><td>${esc(e.nome)}</td><td class="num">${esc(e.rg)||"—"}</td><td>${esc(e.tipo)}</td><td><span class="pill" style="--p:var(${ETAPA_COR[e.etapa]||"--gray"})">${esc(e.etapa)}</span></td><td>${esc(e.resp)||'<span class="muted">—</span>'}</td><td class="num">${esc(e.os)||'<span class="muted">—</span>'}</td><td class="num">${e.desm?dt(e.desm):"—"} → ${e.mont?dt(e.mont):"—"}</td><td class="r num">${(e.materiais||[]).length||'<span class="muted">—</span>'}</td></tr>`).join("")}).join("")}
-      </tbody></table></div></div>`}).join(""):`<div class="sem-arq">${T.length?"Nenhum componente neste filtro.":"Nenhum componente cadastrado ainda."}</div>`;
+  const filtraC=c=>(!st.ee||c.etapa===st.ee)&&(!st.et||c.tipo===st.et)&&(!q||`${c._e.tag} ${c._e.nome} ${c.rg} ${c.nome}`.toLowerCase().includes(q));
+  const L=E.filter(e=>!st.es||e.setor===st.es).map(e=>({e,cs:(e.comps||[]).map(c=>Object.assign({_e:e},c)).filter(c=>c.etapa!=="Não se aplica"||st.ee==="Não se aplica").filter(filtraC)})).filter(x=>x.cs.length||(!st.ee&&!st.et&&q&&`${x.e.tag} ${x.e.nome}`.toLowerCase().includes(q)));
+  document.getElementById("enTit").textContent=`${st.ee||"Equipamentos"} · ${L.length} equipamentos, ${L.reduce((a,x)=>a+x.cs.length,0)} componentes`;
+  const porSetor=[...new Set(L.map(x=>x.e.setor))];
+  document.getElementById("enGrupos").innerHTML=L.length?porSetor.map(sx=>{const S=L.filter(x=>x.e.setor===sx);
+    return `<div class="grupo" style="--c:var(--brand)"><div class="grupo-h"><h3>${esc(sx)}<small>${S.length} equipamentos</small></h3><div class="tot"><span>Liberados <b>${S.filter(x=>x.e.etapa==="Liberado p/ safra").length}/${S.length}</b></span></div></div>
+      <div class="tbl"><table><thead><tr><th>Equipamento / componente</th><th>RG</th><th>Tipo</th><th>Etapa</th><th>Responsável</th><th>OS</th><th>Desmont. → Mont.</th></tr></thead><tbody>
+      ${S.map(({e,cs})=>{const C=(e.comps||[]).filter(c=>c.etapa!=="Não se aplica"),l=conta(C,"Liberado p/ safra");
+        return `<tr class="en-eq abre" data-equip="${esc(e.id)}" tabindex="0"><td><b class="num">${esc(e.tag)}</b> ${esc(e.nome)} <span class="muted">· ${l}/${C.length} componentes liberados</span></td><td></td><td></td><td><span class="pill" style="--p:var(${ETAPA_COR[e.etapa]||"--gray"})">${esc(e.etapa)}</span></td><td>${esc(e.resp)||'<span class="muted">—</span>'}</td><td class="num">${esc(e.os)||'<span class="muted">—</span>'}</td><td class="num">${e.desm?dt(e.desm):"—"} → ${e.mont?dt(e.mont):"—"}</td></tr>`+
+        cs.map(c=>`<tr class="en-c abre" data-equip="${esc(e.id)}" tabindex="0"><td>${esc(c.nome)}${c.mat?` <span class="doc mt" title="Materiais lançados">${ico.caixa}</span>`:""}</td><td class="num">${esc(c.rg)||"—"}</td><td>${esc(c.tipo)}</td><td><span class="pill" style="--p:var(${ETAPA_COR[c.etapa]||"--gray"})">${esc(c.etapa)}</span></td><td>${esc(c.resp)||'<span class="muted">—</span>'}</td><td></td><td></td></tr>`).join("")}).join("")}
+      </tbody></table></div></div>`}).join(""):`<div class="sem-arq">${E.length?"Nada neste filtro.":"Nenhum equipamento cadastrado ainda."}</div>`;
 }
 document.addEventListener("input",e=>{if(e.target.id==="enBusca"){st.eb=e.target.value;entreTela()}});
 document.addEventListener("change",e=>{if(e.target.id==="enTipo"){st.et=e.target.value;entreTela()}});
@@ -462,19 +465,17 @@ document.addEventListener("click",e=>{const tr=e.target.closest("tr[data-equip]"
 function abrirEquip(id){
   const e=ENTRE.find(x=>String(x.id)===String(id));if(!e)return;
   const inv=(e.invIds||[]).map(i=>DADOS.find(d=>String(d.id)===i)).filter(Boolean);
-  const M=e.materiais||[], fotos=e.fotos||[];
-  abrirGaveta(ETAPA_COR[e.etapa]||"--brand",`${e.setor} · ${e.tag} ${e.equip}`,e.nome,`
+  const C=e.comps||[], fotos=e.fotos||[];
+  abrirGaveta(ETAPA_COR[e.etapa]||"--brand",`${e.setor} · linha ${e.linha} · Safra ${e.safra}`,`${e.tag} · ${e.nome}`,`
     <div class="gv-grade">
-      ${campoG("Etapa",`<span class="pill" style="--p:var(${ETAPA_COR[e.etapa]||"--gray"})">${esc(e.etapa)}</span>`)}${campoG("Tipo",esc(e.tipo))}
-      ${campoG("TAG",esc(e.tag),1)}${campoG("RG",esc(e.rg),1)}
-      ${campoG("Linha",esc(e.linha))}${campoG("Responsável",esc(e.resp))}
-      ${campoG("Nº OS",esc(e.os),1)}${campoG("Safra",esc(e.safra),1)}
+      ${campoG("Etapa geral",`<span class="pill" style="--p:var(${ETAPA_COR[e.etapa]||"--gray"})">${esc(e.etapa)}</span>`)}${campoG("Responsável",esc(e.resp))}
+      ${campoG("Nº OS",esc(e.os),1)}${campoG("Componentes liberados",`${conta(C,"Liberado p/ safra")} de ${C.filter(c=>c.etapa!=="Não se aplica").length}`,1)}
       ${campoG("Desmontagem",e.desm?dt(e.desm):"",1)}${campoG("Montagem",e.mont?dt(e.mont):"",1)}
       ${campoG("Investimento ligado",inv.map(x=>`<button type="button" class="lnk-b" data-abre="${esc(x.id)}">${esc(x.nome)}</button>`).join(""),0,1)}
     </div>
     <div class="gv-sec"><h3>Diagnóstico · o que foi encontrado</h3>${e.diag?`<p style="margin:0;white-space:pre-line">${esc(e.diag)}</p>`:`<div class="sem-arq">Ainda sem diagnóstico.</div>`}</div>
     <div class="gv-sec"><h3>${ico.foto} Fotos antes / depois</h3>${fotos.length?`<div class="fotos">${fotos.map((f,i)=>`<figure><button type="button" class="foto-btn" data-zoom="${i}" aria-label="Ampliar foto"><img src="${esc(f.url)}" alt="${esc(f.nome)}" loading="lazy"></button><figcaption>${esc(f.nome)}</figcaption></figure>`).join("")}</div>`:`<div class="sem-arq">Nenhuma foto anexada.</div>`}</div>
-    <div class="gv-sec"><h3>${ico.caixa} Materiais usados · ${M.length}</h3>${M.length?`<div class="mat-wrap"><table class="mat"><thead><tr><th>Código</th><th>Descrição</th><th class="r">Qtd.</th><th>Origem</th></tr></thead><tbody>${M.map(m=>`<tr><td class="num">${esc(m.cod)||"—"}</td><td>${esc(m.desc)}</td><td class="r num">${m.qtd!=null?m.qtd.toLocaleString("pt-BR"):"—"} ${esc(m.un)}</td><td>${esc(m.origem)||"—"}</td></tr>`).join("")}</tbody></table></div>`:`<div class="sem-arq">Nenhum material lançado. Adicione como subelemento no Monday.</div>`}</div>
+    <div class="gv-sec"><h3>${ico.caixa} Componentes · ${C.length}</h3><div class="mat-wrap"><table class="mat"><thead><tr><th>Componente</th><th>RG</th><th>Tipo</th><th>Etapa</th><th>Materiais / observação</th></tr></thead><tbody>${C.map(c=>`<tr><td>${esc(c.nome)}</td><td class="num">${esc(c.rg)||"—"}</td><td>${esc(c.tipo)}</td><td><span class="pill" style="--p:var(${ETAPA_COR[c.etapa]||"--gray"})">${esc(c.etapa)}</span></td><td>${c.mat?`<div style="white-space:pre-line">${esc(c.mat)}</div>`:""}${c.obs?`<div class="muted" style="white-space:pre-line">${esc(c.obs)}</div>`:""}${!c.mat&&!c.obs?'<span class="muted">—</span>':""}</td></tr>`).join("")}</tbody></table></div></div>
     ${e.url?`<a class="btn-monday" href="${esc(e.url)}" target="_blank" rel="noopener noreferrer">Abrir no Monday</a>`:""}`,fotos);
 }
 /* ---------- Foto ampliada ---------- */

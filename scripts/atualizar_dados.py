@@ -61,9 +61,6 @@ COL_NOTA = {
 # Quadro da revisão de entressafra (um item por componente da base de TAG, por safra)
 COL_ENT = {
     "tag": "text_mm9v7rsn",
-    "rg": "text_mm9vwhzr",
-    "equip": "text_mm9vzwqx",
-    "tipo": "color_mm9vfd4p",
     "linha": "text_mm9vd86r",
     "safra": "dropdown_mm9vqw03",
     "etapa": "color_mm9vqf6z",
@@ -74,6 +71,15 @@ COL_ENT = {
     "diag": "long_text_mm9vhr2h",
     "foto": "file_mm9vxvmf",
     "inv": "board_relation_mm9v3sma",
+}
+# Subelementos = componentes (TAG filho)
+COL_COMP = {
+    "rg": "text_mm9v25sj",
+    "tipo": "color_mm9vq3wk",
+    "etapa": "color_mm9v7czf",
+    "resp": "person",
+    "mat": "long_text_mm9vc46k",
+    "obs": "long_text_mm9vvb51",
 }
 
 # Quadro das bombas Netzsch (ficha) e das suas peças (subelementos)
@@ -395,31 +401,27 @@ def converter_nota(item):
 
 
 def converter_equip(item, destino):
-    """Componente na revisão de entressafra. Materiais (subelementos) lidos pelo título da coluna."""
+    """Equipamento (TAG pai) na revisão de entressafra, com seus componentes (subelementos)."""
     cv = {c["id"]: c for c in item["column_values"]}
     t = lambda k: (cv.get(COL_ENT[k]) or {}).get("text") or ""
-    mats = []
+    comps = []
     for sub in item.get("subitems") or []:
-        sv = {}
-        for c in sub.get("column_values", []):
-            tit = (((c.get("column") or {}).get("title")) or "").strip().lower()
-            sv[tit] = c.get("text") or ""
-        pega = lambda *nomes: next((sv[k] for k in sv for n in nomes if k.startswith(n)), "")
-        mats.append({
-            "desc": sub.get("name") or "",
-            "cod": pega("código", "codigo"),
-            "qtd": numero(pega("quantidade", "qtd")),
-            "un": pega("unidade", "un"),
-            "origem": pega("origem"),
+        sv = {c["id"]: (c.get("text") or "") for c in sub.get("column_values", [])}
+        comps.append({
+            "id": sub["id"],
+            "nome": sub.get("name") or "",
+            "rg": sv.get(COL_COMP["rg"], ""),
+            "tipo": sv.get(COL_COMP["tipo"], "") or "Outros",
+            "etapa": sv.get(COL_COMP["etapa"], "") or "Aguardando",
+            "resp": sv.get(COL_COMP["resp"], ""),
+            "mat": sv.get(COL_COMP["mat"], ""),
+            "obs": sv.get(COL_COMP["obs"], ""),
         })
     return {
         "id": item["id"],
         "nome": item["name"],
         "setor": (item.get("group") or {}).get("title", ""),
         "tag": t("tag"),
-        "rg": t("rg"),
-        "equip": t("equip"),
-        "tipo": t("tipo") or "Outros",
         "linha": t("linha"),
         "safra": t("safra").split(",")[0].strip() or SAFRA_PADRAO,
         "etapa": t("etapa") or "Aguardando",
@@ -430,7 +432,7 @@ def converter_equip(item, destino):
         "diag": t("diag"),
         "fotos": salvar_anexos(cv.get(COL_ENT["foto"]), item, destino, "foto", set()),
         "invIds": ids_relacao(cv.get(COL_ENT["inv"])),
-        "materiais": mats,
+        "comps": comps,
         "url": f"https://{CONTA}.monday.com/boards/{BOARD_ENTRE}/pulses/{item['id']}",
     }
 
@@ -479,7 +481,7 @@ def main():
         notas = [converter_nota(i) for i in ler_itens(token, BOARD_NOTAS)]
         notas.sort(key=lambda x: (x["num"], x["id"]), reverse=True)
         bombas = [converter_bomba(i, tmp) for i in ler_itens(token, BOARD_BOMBAS)]
-        entre = [converter_equip(i, tmp) for i in ler_itens(token, BOARD_ENTRE, CAMPOS_ENTRE)]
+        entre = [converter_equip(i, tmp) for i in ler_itens(token, BOARD_ENTRE)]
         bombas.sort(key=lambda x: (x["nome"], x["id"]))
         os.makedirs(PASTA_DADOS, exist_ok=True)
 
@@ -507,7 +509,7 @@ def main():
             shutil.rmtree(tmp, ignore_errors=True)
 
     print(f"OK: {len(itens)} atividades, {sum(len(i['fotos']) for i in itens)} fotos, "
-          f"{sum(len(i['orcamentos']) for i in itens)} orçamentos, {len(notas)} notas de serviço, {len(bombas)} bombas, {len(entre)} componentes na entressafra.")
+          f"{sum(len(i['orcamentos']) for i in itens)} orçamentos, {len(notas)} notas de serviço, {len(bombas)} bombas, {len(entre)} equipamentos e {sum(len(e['comps']) for e in entre)} componentes na entressafra.")
 
 
 if __name__ == "__main__":

@@ -412,3 +412,5 @@ tr.clic:hover td{background:var(--surface2)}
 #enSetores{margin-bottom:12px}
 #enSetores small{color:var(--muted);font-weight:500}
 tr.en-eq td{background:var(--surface2);font-size:12.5px;padding-top:7px;padding-bottom:7px}
+tr.en-eq td{font-size:13.5px}
+tr.en-c td:first-child{padding-left:28px}
