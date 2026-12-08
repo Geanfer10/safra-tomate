@@ -110,6 +110,9 @@ function render(){
   // Categoria (tipo de serviço) vale para tudo: KPIs, faixa, departamentos e atividades
   const LSn=DADOS.filter(d=>d.safra===st.safra);
   natureza(st.dept?LSn.filter(d=>d.dept===st.dept):LSn);
+  document.getElementById("natBar").hidden=!!st.abaNat;
+  document.getElementById("cntInv").textContent=LSn.filter(d=>d.natureza==="Investimento"&&aberta(d)).length||"";
+  document.getElementById("cntExe").textContent=LSn.filter(d=>d.natureza!=="Investimento"&&aberta(d)).length||"";
   const LS0=st.nat?LSn.filter(d=>(d.natureza||"Execução")===st.nat):LSn;
   const LS=st.tipo?LS0.filter(d=>d.tipo===st.tipo):LS0;
   const L=st.dept?LS.filter(d=>d.dept===st.dept):LS;
@@ -238,11 +241,12 @@ function tabela(L){
   const todas=L.filter(K.f);
   const ordP={"Crítica":0,"Alta":1,"Média":2,"Baixa":3};
   const ord=(a,b)=>(aberta(a)?0:1)-(aberta(b)?0:1)||(ordP[a.prioridade]??9)-(ordP[b.prioridade]??9)||(a.fim||"").localeCompare(b.fim||"");
-  document.getElementById("ttab").textContent=(st.kpi==="todas"?"Atividades":K.l)+` · ${todas.length}`;
+  document.getElementById("ttab").textContent=(st.kpi==="todas"?(st.nat==="Investimento"?"Investimentos":st.nat==="Execução"?"Atividades de execução":"Atividades"):K.l)+` · ${todas.length}`;
   document.getElementById("filtros").innerHTML=
     `<span class="chip on">${K.l}${st.kpi!=="todas"?` <span data-limpa="kpi" role="button" tabindex="0" aria-label="Remover filtro ${K.l}">✕</span>`:""}</span>`+
     (st.tipo?`<span class="chip on">${esc(st.tipo)} <span data-limpa="tipo" role="button" tabindex="0" aria-label="Remover filtro ${esc(st.tipo)}">✕</span></span>`:"")+
     `<span class="sub">Safra ${st.safra}</span>`;
+  const modo=st.nat==="Investimento"?"inv":st.nat==="Execução"?"exe":"tudo";
   const linha=d=>{const e=efetivo(d);const pc=d.prioridade==="Crítica"?"crit":d.prioridade==="Alta"?"alta":"";
     const docs=[d.os?`<span class="doc">OS ${esc(d.os.replace(/^OS-?/,""))}</span>`:"",d.nfe?`<span class="doc nf">${esc(d.nfe)}</span>`:"",
       (d.fotos||[]).length?`<span class="doc ft" title="Fotos do local">${ico.foto}${d.fotos.length}</span>`:"",
@@ -250,9 +254,15 @@ function tabela(L){
       (d.materiais||[]).length?`<span class="doc mt" title="Materiais listados">${ico.caixa}${d.materiais.length}</span>`:"",
       (()=>{const n=NOTAS.filter(x=>(x.ativIds||[]).includes(String(d.id))).length;return n?`<span class="doc nf" title="Notas de serviço">NF ${n}</span>`:""})(),
       (d.bombas||[]).length?`<span class="doc bb" title="Bombas Netzsch ligadas">Netzsch ${d.bombas.length}</span>`:""].join("");
-    return `<tr id="a${d.id}" class="${pc?"pri-"+pc:""} abre" data-abre="${d.id}" tabindex="0">
-    <td><b>${esc(d.nome)}</b><div class="muted"><span class="pri-t ${pc==="crit"?"c":pc==="alta"?"a":""}">${esc(d.prioridade)}</span> ${natTag(d)}</div></td>
-    <td>${esc(d.area)}</td><td>${esc(d.tipo)}</td>
+    const cab=`<tr id="a${d.id}" class="${pc?"pri-"+pc:""} abre" data-abre="${d.id}" tabindex="0">
+    <td><b>${esc(d.nome)}</b><div class="muted"><span class="pri-t ${pc==="crit"?"c":pc==="alta"?"a":""}">${esc(d.prioridade)}</span>${modo==="tudo"?" "+natTag(d):""}</div></td>
+    <td>${esc(d.area)}${(d.bombas||[]).length?`<div class="muted">${esc(d.bombas[0])}${d.bombas.length>1?` +${d.bombas.length-1}`:""}</div>`:""}</td>`;
+    const stt=`<td><span class="pill" style="--p:var(${STATUS_COR[e]||"--gray"})">${e}</span></td>`;
+    const prazo=`<td class="num">${dt(d.fim)}<div class="muted">início ${dt(d.ini)}</div></td>`;
+    if(modo==="inv")return cab+stt+`<td>${esc(d.compra)}</td><td>${esc(d.fornecedor)||'<span class="muted">—</span>'}${d.rc?`<div class="muted num">RC/Pedido ${esc(d.rc)}</div>`:""}</td>
+      <td><div class="docs">${docs||'<span class="muted">—</span>'}</div></td><td class="r">${celOrc(d)}</td><td class="r num">${brl(d.real)}</td></tr>`;
+    if(modo==="exe")return cab+`<td>${esc(d.tipo)}</td><td>${esc(d.resp)||'<span class="muted">—</span>'}</td>`+prazo+stt+`<td><div class="docs">${docs||'<span class="muted">—</span>'}</div></td></tr>`;
+    return cab+`<td>${esc(d.tipo)}</td>
     <td class="num">${dt(d.fim)}<div class="muted">início ${dt(d.ini)}</div></td>
     <td><span class="pill" style="--p:var(${STATUS_COR[e]||"--gray"})">${e}</span></td>
     <td>${esc(d.compra)}</td>
@@ -263,10 +273,10 @@ function tabela(L){
     const cc=D.filter(d=>d.status==="Concluído").length;
     return `<div class="grupo ${rows.length?"":"vazio-g"}" id="${gid(n)}" style="--c:var(${c})">
       <div class="grupo-h"><h3>${n}<small>${rows.length} de ${D.length} atividades</small></h3>
-        <div class="tot"><span>Concluídas <b>${cc}/${D.length}</b></span><span>Orçado <b>${faixaR(sMin(D),sMax(D))}</b></span><span>Realizado <b>${brl(sum(D,d=>d.real))}</b></span></div></div>
+        <div class="tot"><span>Concluídas <b>${cc}/${D.length}</b></span>${modo==="exe"?`<span>Em andamento <b>${D.filter(d=>d.status==="Em andamento").length}</b></span><span>Atrasadas <b>${D.filter(d=>efetivo(d)==="Atrasado").length}</b></span>`:`<span>Orçado <b>${faixaR(sMin(D),sMax(D))}</b></span><span>Realizado <b>${brl(sum(D,d=>d.real))}</b></span>`}</div></div>
       ${rows.length?"":`<div class="sem">Nenhuma atividade de ${n} neste filtro.</div>`}
       <div class="tbl"><table>
-        <thead><tr><th>Atividade</th><th>Equipamento / Área</th><th>Tipo</th><th>Prazo</th><th>Status</th><th>Compra</th><th>OS · NF-e · Anexos</th><th class="r">Previsto</th><th class="r">Realizado</th></tr></thead>
+        <thead><tr>${modo==="inv"?'<th>Investimento</th><th>Equipamento / Área</th><th>Status</th><th>Compra</th><th>Fornecedor · RC</th><th>NF-e · Anexos</th><th class="r">Orçado</th><th class="r">Realizado</th>':modo==="exe"?'<th>Atividade</th><th>Equipamento / Área</th><th>Tipo</th><th>Responsável</th><th>Prazo</th><th>Status</th><th>OS · Anexos</th>':'<th>Atividade</th><th>Equipamento / Área</th><th>Tipo</th><th>Prazo</th><th>Status</th><th>Compra</th><th>OS · NF-e · Anexos</th><th class="r">Previsto</th><th class="r">Realizado</th>'}</tr></thead>
         <tbody>${rows.map(linha).join("")}</tbody></table></div></div>`}).join("");
   if(st.foco){const tr=document.getElementById("a"+st.foco);if(tr){tr.classList.add("flash");tr.scrollIntoView({behavior:"smooth",block:"center"})}st.foco=null}
 }
@@ -457,15 +467,19 @@ document.addEventListener("keydown",e=>{
 document.addEventListener("click",e=>{const tr=e.target.closest("[data-abre]");if(tr)abrir(tr.dataset.abre)});
 const slug=s=>s.normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase();
 // qual: "safra" (visão geral), "hist" (histórico) ou o nome de um departamento
-const NOME_ABA={hist:"Histórico",mat:"Materiais e valores",notas:"Notas de serviço",bombas:"Bombas Netzsch"};
-const TIT_ABA={hist:"Histórico entre safras",mat:"Materiais e valores orçados",notas:"Notas de serviço da safra",bombas:"Bombas Netzsch · fichas"};
-const HASH_ABA={hist:"historico",mat:"materiais",notas:"notas",bombas:"bombas"};
+const NOME_ABA={inv:"Investimentos",exe:"Atividades de execução",hist:"Histórico",mat:"Materiais e valores",notas:"Notas de serviço",bombas:"Bombas Netzsch"};
+const TIT_ABA={inv:"Investimentos da safra",exe:"Atividades de execução",hist:"Histórico entre safras",mat:"Materiais e valores orçados",notas:"Notas de serviço da safra",bombas:"Bombas Netzsch · fichas"};
+const HASH_ABA={inv:"investimentos",exe:"execucao",hist:"historico",mat:"materiais",notas:"notas",bombas:"bombas"};
+const NAT_ABA={inv:"Investimento",exe:"Execução"};
 function aba(qual){
   const ABAS=["safra","mat","notas","bombas","hist"];
   const dep=DEPTS[qual]?qual:null, painel=ABAS.includes(qual)?qual:"safra";
   st.dept=dep;st.kpi="todas";
+  // Investimentos e Execução são a visão geral já filtrada pela natureza, com colunas próprias
+  if(NAT_ABA[qual]){st.nat=NAT_ABA[qual];st.tipo=""}else if(!dep)st.nat="";
+  st.abaNat=!!NAT_ABA[qual];
   ABAS.forEach(a=>document.getElementById("aba-"+a).hidden=a!==painel);
-  ABAS.forEach(a=>document.getElementById("tab-"+a).setAttribute("aria-current",qual===a?"page":"false"));
+  [...ABAS,"inv","exe"].forEach(a=>document.getElementById("tab-"+a).setAttribute("aria-current",qual===a?"page":"false"));
   document.querySelectorAll("[data-nav]").forEach(b=>b.setAttribute("aria-current",b.dataset.nav===dep?"page":"false"));
   document.getElementById("crumbAba").textContent=NOME_ABA[qual]||dep||"Visão geral";
   document.getElementById("pgTitulo").textContent=TIT_ABA[qual]?TIT_ABA[qual]:dep?`Atividades de ${dep}`:"Preparação da Safra de Tomate";
@@ -523,7 +537,7 @@ document.addEventListener("click",e=>{
   const ct=e.target.closest("[data-tipo]"); if(ct){st.tipo=st.tipo===ct.dataset.tipo?"":ct.dataset.tipo;render();return}
   const b=e.target.closest("button"); if(!b) return;
   if(b.dataset.aba){aba(b.dataset.aba);return}
-  if(b.dataset.nat!==undefined){st.nat=b.dataset.nat;st.kpi="todas";render();return}
+  if(b.dataset.nat!==undefined){if(!st.dept){aba(b.dataset.nat==="Investimento"?"inv":b.dataset.nat==="Execução"?"exe":"safra")}else{st.nat=b.dataset.nat;st.kpi="todas";render()}return}
   if(b.dataset.nt!==undefined){st.nt=st.nt===b.dataset.nt?"":b.dataset.nt;notasTela();return}
   if(b.dataset.bp!==undefined){st.bp=st.bp===b.dataset.bp?"":b.dataset.bp;bombasTela();return}
   if(b.dataset.bomba){abrirBomba(b.dataset.bomba);return}
