@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-08T14:16:59+00:00",
+ "gerado": "2026-12-08T14:19:13+00:00",
  "itens": [
   {
    "id": "13292601481",
@@ -1680,21 +1680,12 @@
  "notas": [
   {
    "id": "13741450594",
-   "nome": "Remessa para conserto – selos mecânicos",
-   "num": "236338 (série 5)",
-   "tipo": "Remessa para conserto",
-   "prest": "P&D Selos Mecânicos",
-   "cnpj": "01.795.570/0001-88",
-   "data": "2026-12-08",
+   "num": "236338",
+   "empresa": "P&D Selos Mecânicos",
    "valor": 22563.0,
    "safra": "2027",
-   "dept": "Mecânica",
    "ativIds": [],
    "bombaIds": [],
-   "os": "",
-   "sit": "Aguardando retorno",
-   "desc": "NF-e de remessa para conserto (CFOP 6915), Pouso Alegre/MG. Frete por conta do destinatário. Centro de custo 32020.\nChave: 52261224866741000118550050002363381017025430\n\nItens enviados:\n• 34335 – Selo mec. duplo p/ bomba concentrador 70 mm – 4 un × R$ 1.600,00 = R$ 6.400,00\n• 34332 – Selo mec. 60 mm tungstênio bomba KSB ANS 200-33 – 1 un × R$ 1.400,00 = R$ 1.400,00\n• 42225 – Selo mecânico M377S5/45 MD – 4 un × R$ 700,00 = R$ 2.800,00\n• 34327 – Selo mec. M32S5/45+V+R – 1 un × R$ 700,00 = R$ 700,00\n• 41836 – Selo mecânico M377/70 mm duplo – 1 un × R$ 1.600,00 = R$ 1.600,00\n• 36286 – Selo mecânico duplo 85 mm bomba 250/50 Netzsch – 2 un × R$ 1.800,00 = R$ 3.600,00\n• 34340 – Selo mec. M377/M3270 duplo 120 mm – 2 un × R$ 2.200,00 = R$ 4.400,00\n• 34368 – Selo mecânico tungstênio × tungstênio × viton S.F. 65 mm – 1 un × R$ 1.663,00 = R$ 1.663,00",
-   "arquivo": null,
    "url": "https://messigean18s-team.monday.com/boards/18443237505/pulses/13741450594"
   }
  ],
