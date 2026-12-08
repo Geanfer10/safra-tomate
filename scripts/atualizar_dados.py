@@ -34,6 +34,7 @@ BOARD_ID = os.environ.get("MONDAY_BOARD_ID", "18435486131")
 CONTA = os.environ.get("MONDAY_CONTA", "messigean18s-team")
 SAFRA_PADRAO = os.environ.get("SAFRA_PADRAO", "2027")
 BOARD_NOTAS = os.environ.get("MONDAY_BOARD_NOTAS", "18443237505")   # Notas de Serviço – Safra de Tomate
+BOARD_ENTRE = os.environ.get("MONDAY_BOARD_ENTRESSAFRA", "18443244869")  # Revisão de Entressafra – Linha de Polpa
 BOARD_BOMBAS = os.environ.get("MONDAY_BOARD_BOMBAS", "18440216812") # Bombas Netzsch – Cadastro e Peças  # quando a coluna Safra estiver vazia
 
 RAIZ = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
@@ -55,6 +56,24 @@ COL_NOTA = {
     "safra": "dropdown_mm9v2hag",
     "ativ": "board_relation_mm9vnf2k",
     "bomba": "board_relation_mm9vkjms",
+}
+
+# Quadro da revisão de entressafra (um item por componente da base de TAG, por safra)
+COL_ENT = {
+    "tag": "text_mm9v7rsn",
+    "rg": "text_mm9vwhzr",
+    "equip": "text_mm9vzwqx",
+    "tipo": "color_mm9vfd4p",
+    "linha": "text_mm9vd86r",
+    "safra": "dropdown_mm9vqw03",
+    "etapa": "color_mm9vqf6z",
+    "resp": "multiple_person_mm9v9m3a",
+    "os": "text_mm9vek4a",
+    "desm": "date_mm9vxzfh",
+    "mont": "date_mm9v3cyx",
+    "diag": "long_text_mm9vhr2h",
+    "foto": "file_mm9vxvmf",
+    "inv": "board_relation_mm9v3sma",
 }
 
 # Quadro das bombas Netzsch (ficha) e das suas peças (subelementos)
@@ -158,15 +177,21 @@ CAMPOS_ITEM = """
 """
 
 
-def ler_itens(token, quadro=None):
-    d = monday("query($b:[ID!]){ boards(ids:$b){ items_page(limit:200){ cursor items {" + CAMPOS_ITEM + "} } } }",
+CAMPOS_ENTRE = CAMPOS_ITEM.replace(
+    "subitems { id name column_values { id text value }",
+    "subitems { id name column_values { id text value column { title } }")
+
+
+def ler_itens(token, quadro=None, campos=None):
+    campos = campos or CAMPOS_ITEM
+    d = monday("query($b:[ID!]){ boards(ids:$b){ items_page(limit:200){ cursor items {" + campos + "} } } }",
                {"b": [quadro or BOARD_ID]}, token)
     if not d["boards"]:
         falha("quadro não encontrado (verifique MONDAY_BOARD_ID e o acesso do token)")
     pagina = d["boards"][0]["items_page"]
     itens, cursor = list(pagina["items"]), pagina["cursor"]
     while cursor:
-        d = monday("query($c:String!){ next_items_page(limit:200, cursor:$c){ cursor items {" + CAMPOS_ITEM + "} } }",
+        d = monday("query($c:String!){ next_items_page(limit:200, cursor:$c){ cursor items {" + campos + "} } }",
                    {"c": cursor}, token)
         itens += d["next_items_page"]["items"]
         cursor = d["next_items_page"]["cursor"]
@@ -369,6 +394,47 @@ def converter_nota(item):
     }
 
 
+def converter_equip(item, destino):
+    """Componente na revisão de entressafra. Materiais (subelementos) lidos pelo título da coluna."""
+    cv = {c["id"]: c for c in item["column_values"]}
+    t = lambda k: (cv.get(COL_ENT[k]) or {}).get("text") or ""
+    mats = []
+    for sub in item.get("subitems") or []:
+        sv = {}
+        for c in sub.get("column_values", []):
+            tit = (((c.get("column") or {}).get("title")) or "").strip().lower()
+            sv[tit] = c.get("text") or ""
+        pega = lambda *nomes: next((sv[k] for k in sv for n in nomes if k.startswith(n)), "")
+        mats.append({
+            "desc": sub.get("name") or "",
+            "cod": pega("código", "codigo"),
+            "qtd": numero(pega("quantidade", "qtd")),
+            "un": pega("unidade", "un"),
+            "origem": pega("origem"),
+        })
+    return {
+        "id": item["id"],
+        "nome": item["name"],
+        "setor": (item.get("group") or {}).get("title", ""),
+        "tag": t("tag"),
+        "rg": t("rg"),
+        "equip": t("equip"),
+        "tipo": t("tipo") or "Outros",
+        "linha": t("linha"),
+        "safra": t("safra").split(",")[0].strip() or SAFRA_PADRAO,
+        "etapa": t("etapa") or "Aguardando",
+        "resp": t("resp"),
+        "os": t("os"),
+        "desm": t("desm") or None,
+        "mont": t("mont") or None,
+        "diag": t("diag"),
+        "fotos": salvar_anexos(cv.get(COL_ENT["foto"]), item, destino, "foto", set()),
+        "invIds": ids_relacao(cv.get(COL_ENT["inv"])),
+        "materiais": mats,
+        "url": f"https://{CONTA}.monday.com/boards/{BOARD_ENTRE}/pulses/{item['id']}",
+    }
+
+
 def converter_bomba(item, destino):
     cv = {c["id"]: c for c in item["column_values"]}
     t = lambda k: (cv.get(COL_BOMBA[k]) or {}).get("text") or ""
@@ -413,6 +479,7 @@ def main():
         notas = [converter_nota(i) for i in ler_itens(token, BOARD_NOTAS)]
         notas.sort(key=lambda x: (x["num"], x["id"]), reverse=True)
         bombas = [converter_bomba(i, tmp) for i in ler_itens(token, BOARD_BOMBAS)]
+        entre = [converter_equip(i, tmp) for i in ler_itens(token, BOARD_ENTRE, CAMPOS_ENTRE)]
         bombas.sort(key=lambda x: (x["nome"], x["id"]))
         os.makedirs(PASTA_DADOS, exist_ok=True)
 
@@ -424,7 +491,7 @@ def main():
             except ValueError:
                 pass
         gerado = datetime.now(timezone.utc).isoformat(timespec="seconds")
-        if anterior and anterior.get("itens") == itens and anterior.get("notas") == notas and anterior.get("bombas") == bombas:
+        if anterior and anterior.get("itens") == itens and anterior.get("notas") == notas and anterior.get("bombas") == bombas and anterior.get("entressafra") == entre:
             gerado = anterior.get("gerado", gerado)  # nada mudou: mantém a data
 
         # Troca a pasta de anexos e o JSON só depois de tudo pronto
@@ -433,14 +500,14 @@ def main():
         shutil.move(tmp, PASTA_ARQ)
         tmp_json = ARQ_JSON + ".tmp"
         with open(tmp_json, "w", encoding="utf-8") as f:
-            json.dump({"gerado": gerado, "itens": itens, "notas": notas, "bombas": bombas}, f, ensure_ascii=False, indent=1)
+            json.dump({"gerado": gerado, "itens": itens, "notas": notas, "bombas": bombas, "entressafra": entre}, f, ensure_ascii=False, indent=1)
         os.replace(tmp_json, ARQ_JSON)
     finally:
         if os.path.exists(tmp):
             shutil.rmtree(tmp, ignore_errors=True)
 
     print(f"OK: {len(itens)} atividades, {sum(len(i['fotos']) for i in itens)} fotos, "
-          f"{sum(len(i['orcamentos']) for i in itens)} orçamentos, {len(notas)} notas de serviço, {len(bombas)} bombas.")
+          f"{sum(len(i['orcamentos']) for i in itens)} orçamentos, {len(notas)} notas de serviço, {len(bombas)} bombas, {len(entre)} componentes na entressafra.")
 
 
 if __name__ == "__main__":

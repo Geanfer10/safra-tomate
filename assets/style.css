@@ -396,3 +396,19 @@ tr.clic:hover td{background:var(--surface2)}
 .bc-r b{color:var(--fg)}
 .kpi .v{overflow-wrap:normal;word-break:normal}
 .kpi[data-kpi="orcamento"] .v{font-size:clamp(16px,1.4vw,20px)}
+
+/* Entressafra */
+.en-funil{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);box-shadow:var(--shadow);padding:14px 16px;display:grid;gap:12px}
+.en-barra{display:flex;height:38px;border-radius:6px;overflow:hidden;gap:2px;background:var(--line2)}
+.en-barra button{border:0;background:var(--c);color:#fff;font:inherit;font-size:13px;cursor:pointer;min-width:28px;padding:0 6px}
+.en-barra button[aria-pressed="true"]{outline:3px solid var(--fg);outline-offset:-3px}
+.en-leg{display:flex;flex-wrap:wrap;gap:6px 14px}
+.en-leg button{border:0;background:none;font:inherit;font-size:12.5px;color:var(--muted);cursor:pointer;display:inline-flex;align-items:center;gap:6px;padding:2px 4px;border-radius:4px}
+.en-leg button[aria-pressed="true"]{background:var(--surface2);color:var(--fg)}
+.en-leg i{width:10px;height:10px;border-radius:2px;background:var(--c)}
+.en-leg b{color:var(--fg)}
+.en-ctrl{display:flex;flex-wrap:wrap;gap:8px}
+.en-ctrl input{border:1px solid var(--line);background:var(--surface);color:var(--fg);border-radius:6px;padding:6px 10px;font:inherit;font-size:13px;min-width:220px}
+#enSetores{margin-bottom:12px}
+#enSetores small{color:var(--muted);font-weight:500}
+tr.en-eq td{background:var(--surface2);font-size:12.5px;padding-top:7px;padding-bottom:7px}

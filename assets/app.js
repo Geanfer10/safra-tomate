@@ -29,7 +29,8 @@ const EXEMPLO=EXEMPLO_BASE.map(d=>Object.assign({},d,EXTRAS[d.id]||{}));
 let DADOS=[];
 const HOJE=new Date(); HOJE.setHours(0,0,0,0);
 const st={safra:null,kpi:"todas",dept:null,foco:null,tipo:"",mf:"todos",md:"",nat:"",nt:"",bp:""};
-let NOTAS=[],BOMBAS=[];
+let NOTAS=[],BOMBAS=[],ENTRE=[];
+st.es="";st.ee="";st.et="";st.eb="";
 // Valores sempre por extenso no padrão brasileiro: R$ 44.450,00
 const brl=v=>v==null?"—":Number(v).toLocaleString("pt-BR",{style:"currency",currency:"BRL",minimumFractionDigits:2,maximumFractionDigits:2});
 const mil=brl;
@@ -122,7 +123,7 @@ function render(){
   // Com uma safra só não há o que escolher: mostra só o rótulo; o seletor volta quando entrar a próxima safra
   sel.innerHTML=S.length>1?S.map(s=>`<button type="button" data-s="${s}" aria-pressed="${s===st.safra}">Safra ${s}</button>`).join(""):`<button type="button" aria-pressed="true" tabindex="-1" style="cursor:default">Safra ${st.safra}</button>`;
   document.querySelector(".lbl-mini").hidden=S.length<2;
-  faixa(L); kpis(L); depts(LS); historico(); tabela(L); materiaisTela(LS0); notasTela(); bombasTela();
+  faixa(L); kpis(L); depts(LS); historico(); tabela(L); materiaisTela(LS0); notasTela(); bombasTela(); entreTela();
   // Contador de atividades em aberto por departamento no menu
   document.querySelectorAll("[data-cnt]").forEach(el=>{const n=LS.filter(d=>d.dept===el.dataset.cnt&&aberta(d)).length;el.textContent=n||""});
   // Visão geral × departamento
@@ -420,6 +421,62 @@ function abrirBomba(id){
     ${b.obs?`<div class="gv-sec"><h3>Observações</h3><p style="margin:0">${esc(b.obs)}</p></div>`:""}
     ${b.url?`<a class="btn-monday" href="${esc(b.url)}" target="_blank" rel="noopener noreferrer">Abrir no Monday</a>`:""}`,fotos);
 }
+/* ---------- Revisão de entressafra: cada componente da linha de polpa ---------- */
+const ETAPAS=[["Aguardando","--gray"],["Desmontado","--aut"],["Em avaliação","--ele"],["Aguardando peças","--bad"],["Enviado p/ conserto","--civ"],["Em montagem","--warn"],["Montado / testado","--brand"],["Liberado p/ safra","--ok"]];
+const ETAPA_COR=Object.fromEntries(ETAPAS);ETAPA_COR["Não se aplica"]="--gray";
+const entSafra=()=>ENTRE.filter(e=>!st.safra||e.safra===st.safra);
+const conta=(L,et)=>L.filter(e=>e.etapa===et).length;
+function entreTela(){
+  const T=entSafra().filter(e=>e.etapa!=="Não se aplica"), n=T.length||1;
+  const lib=conta(T,"Liberado p/ safra"), agu=conta(T,"Aguardando"), pec=conta(T,"Aguardando peças"), con=conta(T,"Enviado p/ conserto"), and=T.length-lib-agu;
+  document.getElementById("cntEnt").textContent=(T.length-lib)||"";
+  const k=(l,v,d,cor,frac,ee)=>`<button type="button" class="kpi" style="--k:var(${cor})" ${ee!=null?`data-ee="${esc(ee)}" aria-pressed="${st.ee===ee}"`:'tabindex="-1"'}><span class="l">${l}</span><span class="v num">${v}</span><span class="d">${d}</span>${frac!=null?`<span class="mini"><span style="width:${Math.round(frac*100)}%"></span></span>`:""}</button>`;
+  document.getElementById("enKpis").innerHTML=
+    k("Liberados para a safra",`${lib} de ${T.length}`,`${Math.round(lib/n*100)}% da linha de polpa`,"--ok",lib/n,"Liberado p/ safra")+
+    k("Em revisão",and,"desmontados, em avaliação ou montagem","--warn",and/n,null)+
+    k("Aguardando peças",pec,pec?"travados esperando material":"nenhum travado","--bad",pec/n,"Aguardando peças")+
+    k("Em conserto externo",con,"enviados com NF de remessa","--civ",con/n,"Enviado p/ conserto")+
+    k("Não iniciados",agu,"ainda aguardando desmontagem","--gray",agu/n,"Aguardando");
+  document.getElementById("enSub").textContent=`${T.length} componentes · safra ${st.safra||""}`;
+  document.getElementById("enFunil").innerHTML=`<div class="en-barra">${ETAPAS.map(([et,c])=>{const q=conta(T,et);return q?`<button type="button" data-ee="${esc(et)}" aria-pressed="${st.ee===et}" style="--c:var(${c});flex:${q}" title="${esc(et)}: ${q}"><b>${q}</b></button>`:""}).join("")}</div>
+    <div class="en-leg">${ETAPAS.map(([et,c])=>`<button type="button" data-ee="${esc(et)}" aria-pressed="${st.ee===et}"><i style="--c:var(${c})"></i>${esc(et)} <b>${conta(T,et)}</b></button>`).join("")}</div>`;
+  const setores=[...new Set(T.map(e=>e.setor))];
+  document.getElementById("enSetores").innerHTML=setores.map(sx=>{const L=T.filter(e=>e.setor===sx),l=conta(L,"Liberado p/ safra");return `<button type="button" class="chip${st.es===sx?" on":""}" data-es="${esc(sx)}" aria-pressed="${st.es===sx}">${esc(sx)} <small>${l}/${L.length}</small></button>`}).join("");
+  const sel=document.getElementById("enTipo"), tipos=[...new Set(T.map(e=>e.tipo))].sort();
+  sel.innerHTML=`<option value="">Todos os tipos (${T.length})</option>`+tipos.map(t=>`<option value="${esc(t)}"${st.et===t?" selected":""}>${esc(t)} (${T.filter(e=>e.tipo===t).length})</option>`).join("");
+  const q=(st.eb||"").toLowerCase();
+  const L=T.filter(e=>(!st.es||e.setor===st.es)&&(!st.ee||e.etapa===st.ee)&&(!st.et||e.tipo===st.et)&&(!q||`${e.tag} ${e.rg} ${e.nome} ${e.equip}`.toLowerCase().includes(q)));
+  document.getElementById("enTit").textContent=`${st.ee||"Componentes"} · ${L.length}`;
+  const porSetor=[...new Set(L.map(e=>e.setor))];
+  document.getElementById("enGrupos").innerHTML=L.length?porSetor.map(sx=>{
+    const S=L.filter(e=>e.setor===sx), eqs=[...new Set(S.map(e=>e.tag+"|"+e.equip))];
+    return `<div class="grupo" style="--c:var(--brand)"><div class="grupo-h"><h3>${esc(sx)}<small>${S.length} componentes</small></h3><div class="tot"><span>Liberados <b>${conta(S,"Liberado p/ safra")}/${S.length}</b></span></div></div>
+      <div class="tbl"><table><thead><tr><th>Componente</th><th>RG</th><th>Tipo</th><th>Etapa</th><th>Responsável</th><th>OS</th><th>Desmont. → Mont.</th><th class="r">Materiais</th></tr></thead><tbody>
+      ${eqs.map(k=>{const [tag,eq]=k.split("|"),C=S.filter(e=>e.tag===tag),l=conta(C,"Liberado p/ safra");
+        return `<tr class="en-eq"><td colspan="8"><b class="num">${esc(tag)}</b> ${esc(eq)} <span class="muted">· ${l}/${C.length} liberados</span></td></tr>`+C.map(e=>`<tr class="abre" data-equip="${esc(e.id)}" tabindex="0"><td>${esc(e.nome)}</td><td class="num">${esc(e.rg)||"—"}</td><td>${esc(e.tipo)}</td><td><span class="pill" style="--p:var(${ETAPA_COR[e.etapa]||"--gray"})">${esc(e.etapa)}</span></td><td>${esc(e.resp)||'<span class="muted">—</span>'}</td><td class="num">${esc(e.os)||'<span class="muted">—</span>'}</td><td class="num">${e.desm?dt(e.desm):"—"} → ${e.mont?dt(e.mont):"—"}</td><td class="r num">${(e.materiais||[]).length||'<span class="muted">—</span>'}</td></tr>`).join("")}).join("")}
+      </tbody></table></div></div>`}).join(""):`<div class="sem-arq">${T.length?"Nenhum componente neste filtro.":"Nenhum componente cadastrado ainda."}</div>`;
+}
+document.addEventListener("input",e=>{if(e.target.id==="enBusca"){st.eb=e.target.value;entreTela()}});
+document.addEventListener("change",e=>{if(e.target.id==="enTipo"){st.et=e.target.value;entreTela()}});
+document.addEventListener("click",e=>{const tr=e.target.closest("tr[data-equip]");if(tr&&!e.target.closest("button"))abrirEquip(tr.dataset.equip)});
+function abrirEquip(id){
+  const e=ENTRE.find(x=>String(x.id)===String(id));if(!e)return;
+  const inv=(e.invIds||[]).map(i=>DADOS.find(d=>String(d.id)===i)).filter(Boolean);
+  const M=e.materiais||[], fotos=e.fotos||[];
+  abrirGaveta(ETAPA_COR[e.etapa]||"--brand",`${e.setor} · ${e.tag} ${e.equip}`,e.nome,`
+    <div class="gv-grade">
+      ${campoG("Etapa",`<span class="pill" style="--p:var(${ETAPA_COR[e.etapa]||"--gray"})">${esc(e.etapa)}</span>`)}${campoG("Tipo",esc(e.tipo))}
+      ${campoG("TAG",esc(e.tag),1)}${campoG("RG",esc(e.rg),1)}
+      ${campoG("Linha",esc(e.linha))}${campoG("Responsável",esc(e.resp))}
+      ${campoG("Nº OS",esc(e.os),1)}${campoG("Safra",esc(e.safra),1)}
+      ${campoG("Desmontagem",e.desm?dt(e.desm):"",1)}${campoG("Montagem",e.mont?dt(e.mont):"",1)}
+      ${campoG("Investimento ligado",inv.map(x=>`<button type="button" class="lnk-b" data-abre="${esc(x.id)}">${esc(x.nome)}</button>`).join(""),0,1)}
+    </div>
+    <div class="gv-sec"><h3>Diagnóstico · o que foi encontrado</h3>${e.diag?`<p style="margin:0;white-space:pre-line">${esc(e.diag)}</p>`:`<div class="sem-arq">Ainda sem diagnóstico.</div>`}</div>
+    <div class="gv-sec"><h3>${ico.foto} Fotos antes / depois</h3>${fotos.length?`<div class="fotos">${fotos.map((f,i)=>`<figure><button type="button" class="foto-btn" data-zoom="${i}" aria-label="Ampliar foto"><img src="${esc(f.url)}" alt="${esc(f.nome)}" loading="lazy"></button><figcaption>${esc(f.nome)}</figcaption></figure>`).join("")}</div>`:`<div class="sem-arq">Nenhuma foto anexada.</div>`}</div>
+    <div class="gv-sec"><h3>${ico.caixa} Materiais usados · ${M.length}</h3>${M.length?`<div class="mat-wrap"><table class="mat"><thead><tr><th>Código</th><th>Descrição</th><th class="r">Qtd.</th><th>Origem</th></tr></thead><tbody>${M.map(m=>`<tr><td class="num">${esc(m.cod)||"—"}</td><td>${esc(m.desc)}</td><td class="r num">${m.qtd!=null?m.qtd.toLocaleString("pt-BR"):"—"} ${esc(m.un)}</td><td>${esc(m.origem)||"—"}</td></tr>`).join("")}</tbody></table></div>`:`<div class="sem-arq">Nenhum material lançado. Adicione como subelemento no Monday.</div>`}</div>
+    ${e.url?`<a class="btn-monday" href="${esc(e.url)}" target="_blank" rel="noopener noreferrer">Abrir no Monday</a>`:""}`,fotos);
+}
 /* ---------- Foto ampliada ---------- */
 let fotosAbertas=[],fotoAtual=0;
 function mostrarFoto(i){
@@ -467,12 +524,12 @@ document.addEventListener("keydown",e=>{
 document.addEventListener("click",e=>{const tr=e.target.closest("[data-abre]");if(tr)abrir(tr.dataset.abre)});
 const slug=s=>s.normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase();
 // qual: "safra" (visão geral), "hist" (histórico) ou o nome de um departamento
-const NOME_ABA={inv:"Investimentos",exe:"Atividades a realizar",hist:"Histórico",mat:"Materiais e valores",notas:"Notas de serviço",bombas:"Bombas Netzsch"};
-const TIT_ABA={inv:"Investimentos da safra",exe:"Atividades a realizar",hist:"Histórico entre safras",mat:"Materiais e valores orçados",notas:"Notas de serviço da safra",bombas:"Bombas Netzsch · fichas"};
-const HASH_ABA={inv:"investimentos",exe:"a-realizar",hist:"historico",mat:"materiais",notas:"notas",bombas:"bombas"};
+const NOME_ABA={ent:"Entressafra",inv:"Investimentos",exe:"Atividades a realizar",hist:"Histórico",mat:"Materiais e valores",notas:"Notas de serviço",bombas:"Bombas Netzsch"};
+const TIT_ABA={ent:"Revisão de entressafra · linha de polpa",inv:"Investimentos da safra",exe:"Atividades a realizar",hist:"Histórico entre safras",mat:"Materiais e valores orçados",notas:"Notas de serviço da safra",bombas:"Bombas Netzsch · fichas"};
+const HASH_ABA={ent:"entressafra",inv:"investimentos",exe:"a-realizar",hist:"historico",mat:"materiais",notas:"notas",bombas:"bombas"};
 const NAT_ABA={inv:"Investimento",exe:"Atividade a realizar"};
 function aba(qual){
-  const ABAS=["safra","mat","notas","bombas","hist"];
+  const ABAS=["safra","ent","mat","notas","bombas","hist"];
   const dep=DEPTS[qual]?qual:null, painel=ABAS.includes(qual)?qual:"safra";
   st.dept=dep;st.kpi="todas";
   // Investimentos e Execução são a visão geral já filtrada pela natureza, com colunas próprias
@@ -541,6 +598,9 @@ document.addEventListener("click",e=>{
   if(b.dataset.nt!==undefined){st.nt=st.nt===b.dataset.nt?"":b.dataset.nt;notasTela();return}
   if(b.dataset.bp!==undefined){st.bp=st.bp===b.dataset.bp?"":b.dataset.bp;bombasTela();return}
   if(b.dataset.bomba){abrirBomba(b.dataset.bomba);return}
+  if(b.dataset.ee!==undefined){st.ee=st.ee===b.dataset.ee?"":b.dataset.ee;entreTela();return}
+  if(b.dataset.es!==undefined){st.es=st.es===b.dataset.es?"":b.dataset.es;entreTela();return}
+  if(b.dataset.equip){abrirEquip(b.dataset.equip);return}
   if(b.dataset.mf){st.mf=b.dataset.mf;materiaisTela(DADOS.filter(d=>d.safra===st.safra));return}
   if(b.dataset.md!==undefined){st.md=st.md===b.dataset.md?"":b.dataset.md;materiaisTela(DADOS.filter(d=>d.safra===st.safra));return}
   if(b.dataset.d){aba(b.dataset.d);return}
@@ -564,6 +624,7 @@ async function carregar(){
       DADOS=prep(Array.isArray(dados.itens)?dados.itens:[]);
       NOTAS=Array.isArray(dados.notas)?dados.notas:[];
       BOMBAS=Array.isArray(dados.bombas)?dados.bombas:[];
+      ENTRE=Array.isArray(dados.entressafra)?dados.entressafra:[];
       const quando=dados.gerado?new Date(dados.gerado).toLocaleString("pt-BR",{day:"2-digit",month:"2-digit",year:"numeric",hour:"2-digit",minute:"2-digit"}):"";
       document.getElementById("fonteSub").textContent="Atualizado em "+quando;
       document.getElementById("rodapeFonte").textContent=`Fonte: quadro “Safra de Tomate – Preparação e Investimentos” (Monday) · atualizado em ${quando}.`;
