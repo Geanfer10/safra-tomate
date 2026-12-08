@@ -343,7 +343,7 @@ def converter(item, destino):
         "cotacoes": cotacoes(item, destino),
         "bombas": [b.strip() for b in ((cv.get(COL["bomba"]) or {}).get("display_value") or "").split(",") if b.strip()],
         "bombaIds": ids_relacao(cv.get(COL["bomba"])),
-        "natureza": t("natureza") or ("Investimento" if t("tipo") == "Aquisição" else "Execução"),
+        "natureza": t("natureza") or ("Investimento" if t("tipo") == "Aquisição" else "Atividade a realizar"),
         "url": url,
     }
 

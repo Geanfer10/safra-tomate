@@ -113,7 +113,7 @@ function render(){
   document.getElementById("natBar").hidden=!!st.abaNat;
   document.getElementById("cntInv").textContent=LSn.filter(d=>d.natureza==="Investimento"&&aberta(d)).length||"";
   document.getElementById("cntExe").textContent=LSn.filter(d=>d.natureza!=="Investimento"&&aberta(d)).length||"";
-  const LS0=st.nat?LSn.filter(d=>(d.natureza||"Execução")===st.nat):LSn;
+  const LS0=st.nat?LSn.filter(d=>(d.natureza==="Investimento"?"Investimento":"Atividade a realizar")===st.nat):LSn;
   const LS=st.tipo?LS0.filter(d=>d.tipo===st.tipo):LS0;
   const L=st.dept?LS.filter(d=>d.dept===st.dept):LS;
   categorias(st.dept?LS0.filter(d=>d.dept===st.dept):LS0);
@@ -241,12 +241,12 @@ function tabela(L){
   const todas=L.filter(K.f);
   const ordP={"Crítica":0,"Alta":1,"Média":2,"Baixa":3};
   const ord=(a,b)=>(aberta(a)?0:1)-(aberta(b)?0:1)||(ordP[a.prioridade]??9)-(ordP[b.prioridade]??9)||(a.fim||"").localeCompare(b.fim||"");
-  document.getElementById("ttab").textContent=(st.kpi==="todas"?(st.nat==="Investimento"?"Investimentos":st.nat==="Execução"?"Atividades de execução":"Atividades"):K.l)+` · ${todas.length}`;
+  document.getElementById("ttab").textContent=(st.kpi==="todas"?(st.nat==="Investimento"?"Investimentos":st.nat==="Atividade a realizar"?"Atividades a realizar":"Atividades"):K.l)+` · ${todas.length}`;
   document.getElementById("filtros").innerHTML=
     `<span class="chip on">${K.l}${st.kpi!=="todas"?` <span data-limpa="kpi" role="button" tabindex="0" aria-label="Remover filtro ${K.l}">✕</span>`:""}</span>`+
     (st.tipo?`<span class="chip on">${esc(st.tipo)} <span data-limpa="tipo" role="button" tabindex="0" aria-label="Remover filtro ${esc(st.tipo)}">✕</span></span>`:"")+
     `<span class="sub">Safra ${st.safra}</span>`;
-  const modo=st.nat==="Investimento"?"inv":st.nat==="Execução"?"exe":"tudo";
+  const modo=st.nat==="Investimento"?"inv":st.nat==="Atividade a realizar"?"exe":"tudo";
   const linha=d=>{const e=efetivo(d);const pc=d.prioridade==="Crítica"?"crit":d.prioridade==="Alta"?"alta":"";
     const docs=[d.os?`<span class="doc">OS ${esc(d.os.replace(/^OS-?/,""))}</span>`:"",d.nfe?`<span class="doc nf">${esc(d.nfe)}</span>`:"",
       (d.fotos||[]).length?`<span class="doc ft" title="Fotos do local">${ico.foto}${d.fotos.length}</span>`:"",
@@ -319,12 +319,12 @@ function abrir(id){
   document.getElementById("fundo").hidden=false; g.hidden=false;
   document.getElementById("gv-fechar").focus();
 }
-/* ---------- Natureza: investimento (compra) × execução (serviço) ---------- */
+/* ---------- Natureza: investimento (compra) × atividade a realizar (serviço) ---------- */
 function natureza(B){
-  const op=[["","Tudo",B],["Investimento","Investimentos",B.filter(d=>d.natureza==="Investimento")],["Execução","Execução",B.filter(d=>d.natureza!=="Investimento")]];
-  document.getElementById("natBar").innerHTML=`<span class="cat-t">Natureza</span><div class="seg">${op.map(([k,l,L])=>`<button type="button" data-nat="${k}" aria-pressed="${st.nat===k}">${l}<small>${L.length}${k==="Investimento"?` · ${faixaR(sMin(L),sMax(L))}`:k==="Execução"?` · ${L.filter(aberta).length} em aberto`:""}</small></button>`).join("")}</div>`;
+  const op=[["","Tudo",B],["Investimento","Investimentos",B.filter(d=>d.natureza==="Investimento")],["Atividade a realizar","Atividades a realizar",B.filter(d=>d.natureza!=="Investimento")]];
+  document.getElementById("natBar").innerHTML=`<span class="cat-t">Natureza</span><div class="seg">${op.map(([k,l,L])=>`<button type="button" data-nat="${k}" aria-pressed="${st.nat===k}">${l}<small>${L.length}${k==="Investimento"?` · ${faixaR(sMin(L),sMax(L))}`:k==="Atividade a realizar"?` · ${L.filter(aberta).length} em aberto`:""}</small></button>`).join("")}</div>`;
 }
-const natTag=d=>`<span class="nat-tag ${d.natureza==="Investimento"?"inv":"exe"}">${d.natureza==="Investimento"?"Investimento":"Execução"}</span>`;
+const natTag=d=>`<span class="nat-tag ${d.natureza==="Investimento"?"inv":"exe"}">${d.natureza==="Investimento"?"Investimento":"A realizar"}</span>`;
 
 /* ---------- Notas de serviço: número, empresa e valor, ligadas à atividade e/ou bomba ---------- */
 const notaSafra=()=>NOTAS.filter(n=>!st.safra||n.safra===st.safra);
@@ -467,10 +467,10 @@ document.addEventListener("keydown",e=>{
 document.addEventListener("click",e=>{const tr=e.target.closest("[data-abre]");if(tr)abrir(tr.dataset.abre)});
 const slug=s=>s.normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase();
 // qual: "safra" (visão geral), "hist" (histórico) ou o nome de um departamento
-const NOME_ABA={inv:"Investimentos",exe:"Atividades de execução",hist:"Histórico",mat:"Materiais e valores",notas:"Notas de serviço",bombas:"Bombas Netzsch"};
-const TIT_ABA={inv:"Investimentos da safra",exe:"Atividades de execução",hist:"Histórico entre safras",mat:"Materiais e valores orçados",notas:"Notas de serviço da safra",bombas:"Bombas Netzsch · fichas"};
-const HASH_ABA={inv:"investimentos",exe:"execucao",hist:"historico",mat:"materiais",notas:"notas",bombas:"bombas"};
-const NAT_ABA={inv:"Investimento",exe:"Execução"};
+const NOME_ABA={inv:"Investimentos",exe:"Atividades a realizar",hist:"Histórico",mat:"Materiais e valores",notas:"Notas de serviço",bombas:"Bombas Netzsch"};
+const TIT_ABA={inv:"Investimentos da safra",exe:"Atividades a realizar",hist:"Histórico entre safras",mat:"Materiais e valores orçados",notas:"Notas de serviço da safra",bombas:"Bombas Netzsch · fichas"};
+const HASH_ABA={inv:"investimentos",exe:"a-realizar",hist:"historico",mat:"materiais",notas:"notas",bombas:"bombas"};
+const NAT_ABA={inv:"Investimento",exe:"Atividade a realizar"};
 function aba(qual){
   const ABAS=["safra","mat","notas","bombas","hist"];
   const dep=DEPTS[qual]?qual:null, painel=ABAS.includes(qual)?qual:"safra";
@@ -537,7 +537,7 @@ document.addEventListener("click",e=>{
   const ct=e.target.closest("[data-tipo]"); if(ct){st.tipo=st.tipo===ct.dataset.tipo?"":ct.dataset.tipo;render();return}
   const b=e.target.closest("button"); if(!b) return;
   if(b.dataset.aba){aba(b.dataset.aba);return}
-  if(b.dataset.nat!==undefined){if(!st.dept){aba(b.dataset.nat==="Investimento"?"inv":b.dataset.nat==="Execução"?"exe":"safra")}else{st.nat=b.dataset.nat;st.kpi="todas";render()}return}
+  if(b.dataset.nat!==undefined){if(!st.dept){aba(b.dataset.nat==="Investimento"?"inv":b.dataset.nat==="Atividade a realizar"?"exe":"safra")}else{st.nat=b.dataset.nat;st.kpi="todas";render()}return}
   if(b.dataset.nt!==undefined){st.nt=st.nt===b.dataset.nt?"":b.dataset.nt;notasTela();return}
   if(b.dataset.bp!==undefined){st.bp=st.bp===b.dataset.bp?"":b.dataset.bp;bombasTela();return}
   if(b.dataset.bomba){abrirBomba(b.dataset.bomba);return}
