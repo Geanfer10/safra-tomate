@@ -32,7 +32,9 @@ from PIL import Image
 
 BOARD_ID = os.environ.get("MONDAY_BOARD_ID", "18435486131")
 CONTA = os.environ.get("MONDAY_CONTA", "messigean18s-team")
-SAFRA_PADRAO = os.environ.get("SAFRA_PADRAO", "2027")  # quando a coluna Safra estiver vazia
+SAFRA_PADRAO = os.environ.get("SAFRA_PADRAO", "2027")
+BOARD_NOTAS = os.environ.get("MONDAY_BOARD_NOTAS", "18443237505")   # Notas de Serviço – Safra de Tomate
+BOARD_BOMBAS = os.environ.get("MONDAY_BOARD_BOMBAS", "18440216812") # Bombas Netzsch – Cadastro e Peças  # quando a coluna Safra estiver vazia
 
 RAIZ = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
 PASTA_DADOS = os.path.join(RAIZ, "data")
@@ -44,6 +46,43 @@ LADO_FOTO = 1600                     # px no maior lado
 MAX_BYTES = 25 * 1024 * 1024         # 25 MB por arquivo
 EXT_FOTO = {"jpg", "jpeg", "png", "webp", "gif", "bmp"}
 EXT_DOC = {"pdf", "xml", "xlsx", "xls", "csv", "docx", "doc", "txt", "jpg", "jpeg", "png"}
+
+# Quadro de notas de serviço
+COL_NOTA = {
+    "num": "text_mm9v48bd",
+    "prest": "text_mm9vwj4z",
+    "cnpj": "text_mm9v4wrs",
+    "data": "date_mm9vta3x",
+    "valor": "numeric_mm9vmnfs",
+    "safra": "dropdown_mm9v2hag",
+    "dept": "color_mm9vgg74",
+    "ativ": "board_relation_mm9vnf2k",
+    "bomba": "board_relation_mm9vkjms",
+    "os": "text_mm9vtgw9",
+    "sit": "color_mm9vmmjg",
+    "desc": "long_text_mm9v3jab",
+    "arq": "file_mm9vg20h",
+}
+
+# Quadro das bombas Netzsch (ficha) e das suas peças (subelementos)
+COL_BOMBA = {
+    "tag": "text_mm9vjgjh",
+    "serie": "text_mm95fpx5",
+    "modelo": "text_mm954035",
+    "local": "text_mm9vft54",
+    "planta": "dropdown_mm958ayd",
+    "sit": "color_mm9vs3p8",
+    "pecas": "numeric_mm95gxnq",
+    "obs": "long_text_mm95ba7d",
+    "foto": "file_mm9vc7y8",
+}
+COL_PECA = {
+    "cod": "text_mm95z11y",
+    "qtd": "numeric_mm95shnf",
+    "est": "numeric_mm95pghx",
+    "ctrl": "color_mm95v6af",
+    "sit": "color_mm95abwh",
+}
 
 # IDs das colunas dos subelementos (materiais de cada atividade)
 COL_COT = {
@@ -92,6 +131,7 @@ COL = {
     "nfe_arq": "file_mm84gxd5",
     "fotos": "file_mm84qj1x",
     "bomba": "board_relation_mm95ewdc",
+    "natureza": "color_mm9vvs7q",
 }
 
 
@@ -125,9 +165,9 @@ CAMPOS_ITEM = """
 """
 
 
-def ler_itens(token):
+def ler_itens(token, quadro=None):
     d = monday("query($b:[ID!]){ boards(ids:$b){ items_page(limit:200){ cursor items {" + CAMPOS_ITEM + "} } } }",
-               {"b": [BOARD_ID]}, token)
+               {"b": [quadro or BOARD_ID]}, token)
     if not d["boards"]:
         falha("quadro não encontrado (verifique MONDAY_BOARD_ID e o acesso do token)")
     pagina = d["boards"][0]["items_page"]
@@ -309,7 +349,72 @@ def converter(item, destino):
         "materiais": materiais(item),
         "cotacoes": cotacoes(item, destino),
         "bombas": [b.strip() for b in ((cv.get(COL["bomba"]) or {}).get("display_value") or "").split(",") if b.strip()],
+        "bombaIds": ids_relacao(cv.get(COL["bomba"])),
+        "natureza": t("natureza") or ("Investimento" if t("tipo") == "Aquisição" else "Execução"),
         "url": url,
+    }
+
+
+def ids_relacao(cv):
+    """IDs dos itens ligados numa coluna de conexão de quadros."""
+    try:
+        v = json.loads((cv or {}).get("value") or "{}")
+        return [str(x["linkedPulseId"]) for x in v.get("linkedPulseIds", []) if x.get("linkedPulseId")]
+    except (ValueError, AttributeError, TypeError):
+        return []
+
+
+def converter_nota(item, destino):
+    cv = {c["id"]: c for c in item["column_values"]}
+    t = lambda k: (cv.get(COL_NOTA[k]) or {}).get("text") or ""
+    arqs = salvar_anexos(cv.get(COL_NOTA["arq"]), item, destino, "doc", set())
+    return {
+        "id": item["id"],
+        "nome": item["name"],
+        "num": t("num"),
+        "prest": t("prest"),
+        "cnpj": t("cnpj"),
+        "data": t("data") or None,
+        "valor": numero(t("valor")),
+        "safra": t("safra").split(",")[0].strip() or SAFRA_PADRAO,
+        "dept": t("dept"),
+        "ativIds": ids_relacao(cv.get(COL_NOTA["ativ"])),
+        "bombaIds": ids_relacao(cv.get(COL_NOTA["bomba"])),
+        "os": t("os"),
+        "sit": t("sit") or "Recebida",
+        "desc": t("desc"),
+        "arquivo": arqs[0] if arqs else None,
+        "url": f"https://{CONTA}.monday.com/boards/{BOARD_NOTAS}/pulses/{item['id']}",
+    }
+
+
+def converter_bomba(item, destino):
+    cv = {c["id"]: c for c in item["column_values"]}
+    t = lambda k: (cv.get(COL_BOMBA[k]) or {}).get("text") or ""
+    pecas = []
+    for sub in item.get("subitems") or []:
+        sv = {c["id"]: (c.get("text") or "") for c in sub.get("column_values", [])}
+        pecas.append({
+            "desc": sub.get("name") or "",
+            "cod": sv.get(COL_PECA["cod"], ""),
+            "qtd": numero(sv.get(COL_PECA["qtd"])),
+            "est": numero(sv.get(COL_PECA["est"])),
+            "ctrl": sv.get(COL_PECA["ctrl"], ""),
+            "sit": sv.get(COL_PECA["sit"], ""),
+        })
+    return {
+        "id": item["id"],
+        "nome": item["name"],
+        "tag": t("tag"),
+        "serie": t("serie"),
+        "modelo": t("modelo"),
+        "local": t("local"),
+        "planta": t("planta"),
+        "sit": t("sit"),
+        "obs": t("obs"),
+        "fotos": salvar_anexos(cv.get(COL_BOMBA["foto"]), item, destino, "foto", set()),
+        "pecas": pecas,
+        "url": f"https://{CONTA}.monday.com/boards/{BOARD_BOMBAS}/pulses/{item['id']}",
     }
 
 
@@ -324,6 +429,10 @@ def main():
         itens = [x for x in (converter(i, tmp) for i in brutos) if x]
         # Ordem estável para o Git só registrar mudanças reais
         itens.sort(key=lambda x: (x["dept"], x["nome"], x["id"]))
+        notas = [converter_nota(i, tmp) for i in ler_itens(token, BOARD_NOTAS)]
+        notas.sort(key=lambda x: (x["data"] or "", x["num"], x["id"]), reverse=True)
+        bombas = [converter_bomba(i, tmp) for i in ler_itens(token, BOARD_BOMBAS)]
+        bombas.sort(key=lambda x: (x["nome"], x["id"]))
         os.makedirs(PASTA_DADOS, exist_ok=True)
 
         anterior = None
@@ -334,7 +443,7 @@ def main():
             except ValueError:
                 pass
         gerado = datetime.now(timezone.utc).isoformat(timespec="seconds")
-        if anterior and anterior.get("itens") == itens:
+        if anterior and anterior.get("itens") == itens and anterior.get("notas") == notas and anterior.get("bombas") == bombas:
             gerado = anterior.get("gerado", gerado)  # nada mudou: mantém a data
 
         # Troca a pasta de anexos e o JSON só depois de tudo pronto
@@ -343,14 +452,14 @@ def main():
         shutil.move(tmp, PASTA_ARQ)
         tmp_json = ARQ_JSON + ".tmp"
         with open(tmp_json, "w", encoding="utf-8") as f:
-            json.dump({"gerado": gerado, "itens": itens}, f, ensure_ascii=False, indent=1)
+            json.dump({"gerado": gerado, "itens": itens, "notas": notas, "bombas": bombas}, f, ensure_ascii=False, indent=1)
         os.replace(tmp_json, ARQ_JSON)
     finally:
         if os.path.exists(tmp):
             shutil.rmtree(tmp, ignore_errors=True)
 
     print(f"OK: {len(itens)} atividades, {sum(len(i['fotos']) for i in itens)} fotos, "
-          f"{sum(len(i['orcamentos']) for i in itens)} orçamentos.")
+          f"{sum(len(i['orcamentos']) for i in itens)} orçamentos, {len(notas)} notas de serviço, {len(bombas)} bombas.")
 
 
 if __name__ == "__main__":
