@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-08T14:31:48+00:00",
+ "gerado": "2026-12-08T14:35:58+00:00",
  "itens": [
   {
    "id": "13292601481",
@@ -28,7 +28,7 @@
    "cotacoes": [],
    "bombas": [],
    "bombaIds": [],
-   "natureza": "Execução",
+   "natureza": "Atividade a realizar",
    "url": "https://messigean18s-team.monday.com/boards/18435486131/pulses/13292601481"
   },
   {
@@ -58,7 +58,7 @@
    "cotacoes": [],
    "bombas": [],
    "bombaIds": [],
-   "natureza": "Execução",
+   "natureza": "Atividade a realizar",
    "url": "https://messigean18s-team.monday.com/boards/18435486131/pulses/13292709640"
   },
   {
@@ -88,7 +88,7 @@
    "cotacoes": [],
    "bombas": [],
    "bombaIds": [],
-   "natureza": "Execução",
+   "natureza": "Atividade a realizar",
    "url": "https://messigean18s-team.monday.com/boards/18435486131/pulses/13292636361"
   },
   {
@@ -96,7 +96,7 @@
    "nome": "Refazer painéis dos inativadores e turbos",
    "dept": "Automação",
    "safra": "2027",
-   "status": "Não iniciado",
+   "status": "Programado",
    "prioridade": "Crítica",
    "tipo": "Serviço interno",
    "resp": "",
@@ -118,7 +118,7 @@
    "cotacoes": [],
    "bombas": [],
    "bombaIds": [],
-   "natureza": "Execução",
+   "natureza": "Atividade a realizar",
    "url": "https://messigean18s-team.monday.com/boards/18435486131/pulses/13291515430"
   },
   {
@@ -126,7 +126,7 @@
    "nome": "Revisão dos instrumentos de medição/posicionamento",
    "dept": "Automação",
    "safra": "2027",
-   "status": "Não iniciado",
+   "status": "Programado",
    "prioridade": "Alta",
    "tipo": "Serviço terceirizado",
    "resp": "",
@@ -148,7 +148,7 @@
    "cotacoes": [],
    "bombas": [],
    "bombaIds": [],
-   "natureza": "Execução",
+   "natureza": "Atividade a realizar",
    "url": "https://messigean18s-team.monday.com/boards/18435486131/pulses/13291546554"
   },
   {
@@ -186,7 +186,7 @@
    "nome": "Analise de termografia",
    "dept": "Elétrica",
    "safra": "2027",
-   "status": "Não iniciado",
+   "status": "Programado",
    "prioridade": "Crítica",
    "tipo": "Serviço terceirizado",
    "resp": "",
@@ -208,7 +208,7 @@
    "cotacoes": [],
    "bombas": [],
    "bombaIds": [],
-   "natureza": "Execução",
+   "natureza": "Atividade a realizar",
    "url": "https://messigean18s-team.monday.com/boards/18435486131/pulses/13291534308"
   },
   {
@@ -238,7 +238,7 @@
    "cotacoes": [],
    "bombas": [],
    "bombaIds": [],
-   "natureza": "Execução",
+   "natureza": "Atividade a realizar",
    "url": "https://messigean18s-team.monday.com/boards/18435486131/pulses/13298321191"
   },
   {
@@ -1018,7 +1018,7 @@
    "cotacoes": [],
    "bombas": [],
    "bombaIds": [],
-   "natureza": "Execução",
+   "natureza": "Atividade a realizar",
    "url": "https://messigean18s-team.monday.com/boards/18435486131/pulses/13533485001"
   },
   {
@@ -1395,7 +1395,7 @@
    "cotacoes": [],
    "bombas": [],
    "bombaIds": [],
-   "natureza": "Execução",
+   "natureza": "Atividade a realizar",
    "url": "https://messigean18s-team.monday.com/boards/18435486131/pulses/13533452116"
   },
   {
@@ -1425,7 +1425,7 @@
    "cotacoes": [],
    "bombas": [],
    "bombaIds": [],
-   "natureza": "Execução",
+   "natureza": "Atividade a realizar",
    "url": "https://messigean18s-team.monday.com/boards/18435486131/pulses/13533506669"
   },
   {
