@@ -28,7 +28,8 @@ const EXTRAS={
 const EXEMPLO=EXEMPLO_BASE.map(d=>Object.assign({},d,EXTRAS[d.id]||{}));
 let DADOS=[];
 const HOJE=new Date(); HOJE.setHours(0,0,0,0);
-const st={safra:null,kpi:"todas",dept:null,foco:null,tipo:"",mf:"todos",md:""};
+const st={safra:null,kpi:"todas",dept:null,foco:null,tipo:"",mf:"todos",md:"",nat:"",nt:"",bp:""};
+let NOTAS=[],BOMBAS=[];
 // Valores sempre por extenso no padrão brasileiro: R$ 44.450,00
 const brl=v=>v==null?"—":Number(v).toLocaleString("pt-BR",{style:"currency",currency:"BRL",minimumFractionDigits:2,maximumFractionDigits:2});
 const mil=brl;
@@ -107,7 +108,9 @@ const kpiDe=id=>KPIS.find(k=>k.id===id)||KPI_TODAS;
 function render(){
   // Safra inteira (visão geral) ou só o departamento aberto no menu
   // Categoria (tipo de serviço) vale para tudo: KPIs, faixa, departamentos e atividades
-  const LS0=DADOS.filter(d=>d.safra===st.safra);
+  const LSn=DADOS.filter(d=>d.safra===st.safra);
+  natureza(st.dept?LSn.filter(d=>d.dept===st.dept):LSn);
+  const LS0=st.nat?LSn.filter(d=>(d.natureza||"Execução")===st.nat):LSn;
   const LS=st.tipo?LS0.filter(d=>d.tipo===st.tipo):LS0;
   const L=st.dept?LS.filter(d=>d.dept===st.dept):LS;
   categorias(st.dept?LS0.filter(d=>d.dept===st.dept):LS0);
@@ -116,7 +119,7 @@ function render(){
   // Com uma safra só não há o que escolher: mostra só o rótulo; o seletor volta quando entrar a próxima safra
   sel.innerHTML=S.length>1?S.map(s=>`<button type="button" data-s="${s}" aria-pressed="${s===st.safra}">Safra ${s}</button>`).join(""):`<button type="button" aria-pressed="true" tabindex="-1" style="cursor:default">Safra ${st.safra}</button>`;
   document.querySelector(".lbl-mini").hidden=S.length<2;
-  faixa(L); kpis(L); depts(LS); historico(); tabela(L); materiaisTela(LS0);
+  faixa(L); kpis(L); depts(LS); historico(); tabela(L); materiaisTela(LS0); notasTela(); bombasTela();
   // Contador de atividades em aberto por departamento no menu
   document.querySelectorAll("[data-cnt]").forEach(el=>{const n=LS.filter(d=>d.dept===el.dataset.cnt&&aberta(d)).length;el.textContent=n||""});
   // Visão geral × departamento
@@ -244,9 +247,11 @@ function tabela(L){
     const docs=[d.os?`<span class="doc">OS ${esc(d.os.replace(/^OS-?/,""))}</span>`:"",d.nfe?`<span class="doc nf">${esc(d.nfe)}</span>`:"",
       (d.fotos||[]).length?`<span class="doc ft" title="Fotos do local">${ico.foto}${d.fotos.length}</span>`:"",
       (d.orcamentos||[]).length?`<span class="doc oc" title="Orçamentos anexados">${ico.clip}${d.orcamentos.length}</span>`:"",
-      (d.materiais||[]).length?`<span class="doc mt" title="Materiais listados">${ico.caixa}${d.materiais.length}</span>`:""].join("");
+      (d.materiais||[]).length?`<span class="doc mt" title="Materiais listados">${ico.caixa}${d.materiais.length}</span>`:"",
+      (()=>{const n=NOTAS.filter(x=>(x.ativIds||[]).includes(String(d.id))).length;return n?`<span class="doc nf" title="Notas de serviço">NF ${n}</span>`:""})(),
+      (d.bombas||[]).length?`<span class="doc bb" title="Bombas Netzsch ligadas">Netzsch ${d.bombas.length}</span>`:""].join("");
     return `<tr id="a${d.id}" class="${pc?"pri-"+pc:""} abre" data-abre="${d.id}" tabindex="0">
-    <td><b>${esc(d.nome)}</b><div class="muted"><span class="pri-t ${pc==="crit"?"c":pc==="alta"?"a":""}">${esc(d.prioridade)}</span></div></td>
+    <td><b>${esc(d.nome)}</b><div class="muted"><span class="pri-t ${pc==="crit"?"c":pc==="alta"?"a":""}">${esc(d.prioridade)}</span> ${natTag(d)}</div></td>
     <td>${esc(d.area)}</td><td>${esc(d.tipo)}</td>
     <td class="num">${dt(d.fim)}<div class="muted">início ${dt(d.ini)}</div></td>
     <td><span class="pill" style="--p:var(${STATUS_COR[e]||"--gray"})">${e}</span></td>
@@ -283,7 +288,8 @@ function abrir(id){
       ${campo("Nº Ordem de Serviço",esc(d.os),1)}
       ${campo("Nº NF-e",esc(d.nfe),1)}
       ${campo("Equipamento / Área",esc(d.area))}
-      ${(d.bombas||[]).length?`<div class="gv-campo" style="grid-column:1/-1"><div class="l">Bomba(s) Netzsch</div><div class="v">${d.bombas.map(esc).join("<br>")}</div></div>`:""}
+      ${(d.bombas||[]).length?`<div class="gv-campo" style="grid-column:1/-1"><div class="l">Bomba(s) Netzsch</div><div class="v lig">${bombasDe(d).map(b=>b.id?`<button type="button" class="lnk-b" data-bomba="${esc(b.id)}">${esc(b.nome)}${b.tag?` <small>${esc(b.tag)}</small>`:""}</button>`:`<span>${esc(b.nome)}</span>`).join("")}</div></div>`:""}
+      ${campo("Natureza",esc(d.natureza))}
       ${campo("Tipo",esc(d.tipo))}
       ${campo("Prazo",d.ini?`${dt(d.ini)} → ${dt(d.fim)}`:"",1)}
       ${campo("Status da compra",esc(d.compra))}
@@ -293,6 +299,7 @@ function abrir(id){
     <div class="gv-sec"><h3>${ico.foto} Fotos do local</h3>${fotos.length?`<div class="fotos">${fotos.map((f,i)=>`<figure><button type="button" class="foto-btn" data-zoom="${i}" aria-label="Ampliar foto ${esc(f.nome)}"><img src="${esc(f.url)}" alt="${esc(f.nome)}" loading="lazy"></button><figcaption>${esc(f.nome)}</figcaption></figure>`).join("")}</div>`:`<div class="sem-arq">Nenhuma foto anexada no Monday.</div>`}</div>
     <div class="gv-sec"><h3>${ico.clip} Orçamentos</h3>${orc.length?`<ul class="arqs">${orc.map(arq).join("")}</ul>`:`<div class="sem-arq">Nenhum orçamento anexado.</div>`}</div>
     <div class="gv-sec"><h3>${ico.doc} NF-e</h3>${d.nfeArq?`<ul class="arqs">${arq(d.nfeArq)}</ul>`:`<div class="sem-arq">${d.nfe?"Número informado, arquivo não anexado.":"Sem nota fiscal vinculada."}</div>`}</div>
+    ${notasLigadasHTML(NOTAS.filter(n=>(n.ativIds||[]).includes(String(d.id))),"Notas de serviço desta atividade")}
     ${cotacoesHTML(d)}
     <div class="gv-sec"><h3>${ico.caixa} Materiais</h3>${(d.materiais||[]).length?`<div class="mat-wrap"><table class="mat"><thead><tr><th>Código</th><th>Descrição</th><th class="r">Qtd.</th><th class="r">Valor unit.</th><th class="r">Valor total</th><th>Fornecedor</th><th>Situação</th></tr></thead><tbody>${d.materiais.map(m=>`<tr${m.vtot>0?"":' class="sem-preco"'}><td class="num">${esc(m.cod)||"—"}</td><td>${esc(m.desc)}</td><td class="r num">${m.qtd!=null?m.qtd.toLocaleString("pt-BR"):"—"} ${esc(m.un)}</td><td class="r num">${m.vunit>0?brl(m.vunit):"—"}</td><td class="r num">${m.vtot>0?brl(m.vtot):'<span class="falta">Aguardando cotação</span>'}</td><td>${m.forn?esc(m.forn)+(m.prop?` <small>· ${esc(m.prop)}</small>`:""):"—"}</td><td>${m.sit?`<span class="mat-sit" data-s="${esc(m.sit)}">${esc(m.sit)}</span>`:"—"}</td></tr>`).join("")}</tbody>${d.materiais.some(m=>m.vtot>0)?`<tfoot><tr><td colspan="4">Total orçado · ${d.materiais.filter(m=>m.vtot>0).length} de ${d.materiais.length} itens</td><td class="r num">${brl(sum(d.materiais,m=>m.vtot||0))}</td><td colspan="2"></td></tr></tfoot>`:""}</table></div>`:`<div class="sem-arq">Nenhum material listado no Monday.</div>`}</div>
     ${d.obs?`<div class="gv-sec"><h3>Observações / lições aprendidas</h3><p style="margin:0">${esc(d.obs)}</p></div>`:""}
@@ -301,6 +308,107 @@ function abrir(id){
   ultimoFoco=document.activeElement;
   document.getElementById("fundo").hidden=false; g.hidden=false;
   document.getElementById("gv-fechar").focus();
+}
+/* ---------- Natureza: investimento (compra) × execução (serviço) ---------- */
+function natureza(B){
+  const op=[["","Tudo",B],["Investimento","Investimentos",B.filter(d=>d.natureza==="Investimento")],["Execução","Execução",B.filter(d=>d.natureza!=="Investimento")]];
+  document.getElementById("natBar").innerHTML=`<span class="cat-t">Natureza</span><div class="seg">${op.map(([k,l,L])=>`<button type="button" data-nat="${k}" aria-pressed="${st.nat===k}">${l}<small>${L.length}${k==="Investimento"?` · ${faixaR(sMin(L),sMax(L))}`:k==="Execução"?` · ${L.filter(aberta).length} em aberto`:""}</small></button>`).join("")}</div>`;
+}
+const natTag=d=>`<span class="nat-tag ${d.natureza==="Investimento"?"inv":"exe"}">${d.natureza==="Investimento"?"Investimento":"Execução"}</span>`;
+
+/* ---------- Notas de serviço: número, empresa e valor, ligadas à atividade e/ou bomba ---------- */
+const notaSafra=()=>NOTAS.filter(n=>!st.safra||n.safra===st.safra);
+function ligacoesNota(n){
+  const a=(n.ativIds||[]).map(id=>DADOS.find(d=>String(d.id)===id)).filter(Boolean);
+  const b=(n.bombaIds||[]).map(id=>BOMBAS.find(x=>String(x.id)===id)).filter(Boolean);
+  return {a,b};
+}
+function notasTela(){
+  const N=notaSafra(), emp=[...new Set(N.map(n=>n.empresa).filter(Boolean))].sort();
+  const semV=N.filter(n=>!(n.ativIds||[]).length&&!(n.bombaIds||[]).length).length;
+  const k=(l,v,d,cor)=>`<div class="kpi" style="--k:var(${cor});cursor:default"><span class="l">${l}</span><span class="v num">${v}</span><span class="d">${d}</span></div>`;
+  document.getElementById("ntKpis").innerHTML=
+    k("Notas lançadas",N.length,`safra ${st.safra||""}`,"--fg")+
+    k("Valor total das notas",brl(sum(N,n=>n.valor)),"soma de todas as notas","--brand")+
+    k("Empresas",emp.length,emp.slice(0,3).join(", ")+(emp.length>3?"…":"")||"—","--ele")+
+    k("Sem vínculo",semV,semV?"ligue a uma atividade ou bomba no Monday":"todas ligadas","--warn");
+  document.getElementById("ntFiltros").innerHTML=emp.length>1?emp.map(e=>`<button type="button" class="chip${st.nt===e?" on":""}" data-nt="${esc(e)}" aria-pressed="${st.nt===e}">${esc(e)}</button>`).join(""):"";
+  const L=N.filter(n=>!st.nt||n.empresa===st.nt);
+  document.getElementById("ntTit").textContent=`${st.nt||"Todas as notas"} · ${L.length}`;
+  const tab=document.getElementById("ntTab");
+  if(!L.length){tab.innerHTML=`<tbody><tr><td class="sem">Nenhuma nota lançada ainda. Cadastre no quadro “Notas de Serviço – Safra de Tomate” do Monday.</td></tr></tbody>`;return}
+  const lig=(x,attr,cls)=>`<button type="button" class="lnk-b ${cls}" ${attr}="${esc(x.id)}">${esc(x.nome)}</button>`;
+  tab.innerHTML=`<thead><tr><th>Nº da nota</th><th>Empresa</th><th>Atividade / bomba</th><th class="r">Valor</th></tr></thead><tbody>${L.map(n=>{const {a,b}=ligacoesNota(n);
+    return `<tr><td class="num"><b>${esc(n.num)}</b></td><td>${esc(n.empresa)||"—"}</td>
+      <td class="lig-c">${a.map(x=>lig(x,"data-abre","lig-a")).join("")}${b.map(x=>lig(x,"data-bomba","lig-b")).join("")}${!a.length&&!b.length?'<span class="muted">Sem vínculo</span>':""}</td>
+      <td class="r num">${brl(n.valor)}</td></tr>`}).join("")}</tbody>
+    <tfoot><tr><td colspan="3">Total</td><td class="r num">${brl(sum(L,n=>n.valor))}</td></tr></tfoot>`;
+}
+function notasLigadasHTML(L,tit){
+  return `<div class="gv-sec"><h3>${ico.doc} ${tit} · ${L.length}</h3>${L.length?`<div class="mat-wrap"><table class="mat"><thead><tr><th>Nº da nota</th><th>Empresa</th><th class="r">Valor</th></tr></thead><tbody>${L.map(n=>`<tr><td class="num">${esc(n.num)}</td><td>${esc(n.empresa)||"—"}</td><td class="r num">${brl(n.valor)}</td></tr>`).join("")}</tbody>${L.length>1?`<tfoot><tr><td colspan="2">Total</td><td class="r num">${brl(sum(L,n=>n.valor))}</td></tr></tfoot>`:""}</table></div>`:`<div class="sem-arq">Nenhuma nota vinculada.</div>`}</div>`;
+}
+function abrirGaveta(cor,eyebrow,titulo,html,fotos){
+  const g=document.getElementById("gaveta");
+  g.style.setProperty("--c",`var(${cor})`);
+  document.getElementById("gv-dep").textContent=eyebrow;
+  document.getElementById("gv-tit").textContent=titulo;
+  document.getElementById("gv-corpo").innerHTML=html;
+  fotosAbertas=fotos||[];
+  if(g.hidden)ultimoFoco=document.activeElement;
+  document.getElementById("fundo").hidden=false; g.hidden=false;
+  document.getElementById("gv-corpo").scrollTop=0;
+  document.getElementById("gv-fechar").focus();
+}
+const campoG=(l,v,mono,larga)=>`<div class="gv-campo ${v?"":"vazio"}"${larga?' style="grid-column:1/-1"':""}><div class="l">${l}</div><div class="v ${mono?"num":""}">${v||"Não informado"}</div></div>`;
+/* ---------- Bombas Netzsch: ficha com tudo o que está ligado ---------- */
+const BB_SIT={"Operando":"--ok","Em manutenção":"--warn","Parada":"--bad","Reserva":"--gray"};
+function bombasDe(d){
+  const ids=d.bombaIds||[];
+  if(ids.length)return ids.map(id=>BOMBAS.find(b=>String(b.id)===id)||{nome:id});
+  return (d.bombas||[]).map(nm=>BOMBAS.find(b=>b.nome===nm)||{nome:nm});
+}
+function ligacoesBomba(b){
+  const ativ=DADOS.filter(d=>(d.bombaIds||[]).includes(String(b.id))||(!(d.bombaIds||[]).length&&(d.bombas||[]).includes(b.nome)));
+  const notas=NOTAS.filter(n=>(n.bombaIds||[]).includes(String(b.id)));
+  return {ativ,notas};
+}
+function bombasTela(){
+  const B=BOMBAS, plantas=[...new Set(B.map(b=>b.planta).filter(Boolean))].sort();
+  const pedir=sum(B,b=>(b.pecas||[]).filter(p=>p.qtd>0).length);
+  const comAtiv=B.filter(b=>ligacoesBomba(b).ativ.some(d=>d.safra===st.safra&&aberta(d))).length;
+  const k=(l,v,d,cor)=>`<div class="kpi" style="--k:var(${cor});cursor:default"><span class="l">${l}</span><span class="v num">${v}</span><span class="d">${d}</span></div>`;
+  document.getElementById("bbKpis").innerHTML=
+    k("Bombas cadastradas",B.length,`${plantas.length} plantas`,"--brand")+
+    k("Com atividade na safra",comAtiv,`safra ${st.safra||""} · em aberto`,"--warn")+
+    k("Peças a pedir",pedir,"itens com quantidade a pedir","--aut")+
+    k("Notas de serviço",sum(B,b=>ligacoesBomba(b).notas.length),"vinculadas às bombas","--ele");
+  document.getElementById("bbFiltros").innerHTML=plantas.map(p=>`<button type="button" class="chip${st.bp===p?" on":""}" data-bp="${esc(p)}" aria-pressed="${st.bp===p}">${esc(p)}</button>`).join("");
+  const L=B.filter(b=>!st.bp||b.planta===st.bp);
+  document.getElementById("bbTit").textContent=`${st.bp||"Todas as bombas"} · ${L.length}`;
+  document.getElementById("bbCards").innerHTML=L.map(b=>{const {ativ,notas}=ligacoesBomba(b);const aS=ativ.filter(d=>d.safra===st.safra);const pp=(b.pecas||[]).filter(p=>p.qtd>0).length;
+    return `<button type="button" class="bcard" data-bomba="${esc(b.id)}">
+      <div class="bc-foto">${(b.fotos||[])[0]?`<img src="${esc(b.fotos[0].url)}" alt="" loading="lazy">`:`<span>${esc(b.modelo||"Netzsch")}</span>`}</div>
+      <div class="bc-c"><div class="bc-top"><span class="bc-pl">${esc(b.planta)||"—"}</span>${b.sit?`<span class="pill" style="--p:var(${BB_SIT[b.sit]||"--gray"})">${esc(b.sit)}</span>`:""}</div>
+      <b class="bc-n">${esc(b.nome)}</b>
+      <div class="bc-m num">${b.tag?`TAG ${esc(b.tag)} · `:""}${esc(b.modelo)||"—"}${b.serie?` · CP ${esc(b.serie)}`:""}</div>
+      <div class="bc-r"><span><b>${aS.length}</b> atividade${aS.length===1?"":"s"}</span><span><b>${pp}</b> peça${pp===1?"":"s"} a pedir</span><span><b>${notas.length}</b> nota${notas.length===1?"":"s"}</span></div></div></button>`}).join("")||`<div class="sem-arq">Nenhuma bomba cadastrada.</div>`;
+}
+function abrirBomba(id){
+  const b=BOMBAS.find(x=>String(x.id)===String(id));if(!b)return;
+  const {ativ,notas}=ligacoesBomba(b), P=b.pecas||[];
+  const fotos=b.fotos||[];
+  abrirGaveta("--brand",`Bomba Netzsch · ${b.planta||"sem planta"}`,b.nome,`
+    <div class="gv-grade">
+      ${campoG("TAG",esc(b.tag),1)}${campoG("Modelo",esc(b.modelo),1)}
+      ${campoG("CP / Nº de série",esc(b.serie),1)}${campoG("Planta",esc(b.planta))}
+      ${campoG("Local de instalação",esc(b.local))}${campoG("Situação",b.sit?`<span class="pill" style="--p:var(${BB_SIT[b.sit]||"--gray"})">${esc(b.sit)}</span>`:"")}
+    </div>
+    <div class="gv-sec"><h3>${ico.foto} Foto</h3>${fotos.length?`<div class="fotos">${fotos.map((f,i)=>`<figure><button type="button" class="foto-btn" data-zoom="${i}" aria-label="Ampliar foto"><img src="${esc(f.url)}" alt="${esc(f.nome)}" loading="lazy"></button></figure>`).join("")}</div>`:`<div class="sem-arq">Sem foto. Anexe na coluna “Foto” do quadro das bombas.</div>`}</div>
+    <div class="gv-sec"><h3>${ico.clip} Atividades ligadas · ${ativ.length}</h3>${ativ.length?`<div class="mat-wrap"><table class="mat"><thead><tr><th>Safra</th><th>Atividade</th><th>Natureza</th><th>Status</th><th class="r">Orçado</th></tr></thead><tbody>${ativ.sort((x,y)=>String(y.safra).localeCompare(String(x.safra))).map(d=>`<tr data-abre="${esc(d.id)}" class="clic"><td class="num">${esc(d.safra)}</td><td><b>${esc(d.nome)}</b></td><td>${natTag(d)}</td><td><span class="pill" style="--p:var(${STATUS_COR[efetivo(d)]||"--gray"})">${efetivo(d)}</span></td><td class="r num">${d.orcTipo?faixaR(d.pMin,d.pMax):"—"}</td></tr>`).join("")}</tbody></table></div>`:`<div class="sem-arq">Nenhuma atividade ligada a esta bomba.</div>`}</div>
+    ${notasLigadasHTML(notas,"Notas de serviço")}
+    <div class="gv-sec"><h3>${ico.caixa} Peças cadastradas · ${P.length}</h3>${P.length?`<div class="mat-wrap"><table class="mat"><thead><tr><th>Código</th><th>Descrição</th><th class="r">A pedir</th><th class="r">Estoque</th><th>Controle</th><th>Situação</th></tr></thead><tbody>${P.map(p=>`<tr><td class="num">${esc(p.cod)||"—"}</td><td>${esc(p.desc)}</td><td class="r num">${p.qtd?p.qtd.toLocaleString("pt-BR"):"—"}</td><td class="r num">${p.est!=null?p.est.toLocaleString("pt-BR"):"—"}</td><td>${esc(p.ctrl)||"—"}</td><td>${p.sit?`<span class="mat-sit" data-s="${esc(p.sit)}">${esc(p.sit)}</span>`:"—"}</td></tr>`).join("")}</tbody></table></div>`:`<div class="sem-arq">Nenhuma peça cadastrada.</div>`}</div>
+    ${b.obs?`<div class="gv-sec"><h3>Observações</h3><p style="margin:0">${esc(b.obs)}</p></div>`:""}
+    ${b.url?`<a class="btn-monday" href="${esc(b.url)}" target="_blank" rel="noopener noreferrer">Abrir no Monday</a>`:""}`,fotos);
 }
 /* ---------- Foto ampliada ---------- */
 let fotosAbertas=[],fotoAtual=0;
@@ -349,18 +457,22 @@ document.addEventListener("keydown",e=>{
 document.addEventListener("click",e=>{const tr=e.target.closest("[data-abre]");if(tr)abrir(tr.dataset.abre)});
 const slug=s=>s.normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase();
 // qual: "safra" (visão geral), "hist" (histórico) ou o nome de um departamento
+const NOME_ABA={hist:"Histórico",mat:"Materiais e valores",notas:"Notas de serviço",bombas:"Bombas Netzsch"};
+const TIT_ABA={hist:"Histórico entre safras",mat:"Materiais e valores orçados",notas:"Notas de serviço da safra",bombas:"Bombas Netzsch · fichas"};
+const HASH_ABA={hist:"historico",mat:"materiais",notas:"notas",bombas:"bombas"};
 function aba(qual){
-  const dep=DEPTS[qual]?qual:null, painel=qual==="hist"||qual==="mat"?qual:"safra";
+  const ABAS=["safra","mat","notas","bombas","hist"];
+  const dep=DEPTS[qual]?qual:null, painel=ABAS.includes(qual)?qual:"safra";
   st.dept=dep;st.kpi="todas";
-  ["safra","hist","mat"].forEach(a=>document.getElementById("aba-"+a).hidden=a!==painel);
-  ["safra","hist","mat"].forEach(a=>document.getElementById("tab-"+a).setAttribute("aria-current",qual===a?"page":"false"));
+  ABAS.forEach(a=>document.getElementById("aba-"+a).hidden=a!==painel);
+  ABAS.forEach(a=>document.getElementById("tab-"+a).setAttribute("aria-current",qual===a?"page":"false"));
   document.querySelectorAll("[data-nav]").forEach(b=>b.setAttribute("aria-current",b.dataset.nav===dep?"page":"false"));
-  document.getElementById("crumbAba").textContent=qual==="hist"?"Histórico":qual==="mat"?"Materiais e valores":dep||"Visão geral";
-  document.getElementById("pgTitulo").textContent=qual==="hist"?"Histórico entre safras":qual==="mat"?"Materiais e valores orçados":dep?`Atividades de ${dep}`:"Preparação da Safra de Tomate";
+  document.getElementById("crumbAba").textContent=NOME_ABA[qual]||dep||"Visão geral";
+  document.getElementById("pgTitulo").textContent=TIT_ABA[qual]?TIT_ABA[qual]:dep?`Atividades de ${dep}`:"Preparação da Safra de Tomate";
   fecharMenu();
   if(st.safra)render();
   window.scrollTo({top:0,behavior:"smooth"});
-  try{history.replaceState(null,"","#"+(qual==="hist"?"historico":qual==="mat"?"materiais":dep?slug(dep):"geral"))}catch(e){}
+  try{history.replaceState(null,"","#"+(HASH_ABA[qual]?HASH_ABA[qual]:dep?slug(dep):"geral"))}catch(e){}
 }
 /* ---------- Materiais e valores: cada item com seu preço e o que falta cotar ---------- */
 function materiaisTela(LS){
@@ -411,6 +523,10 @@ document.addEventListener("click",e=>{
   const ct=e.target.closest("[data-tipo]"); if(ct){st.tipo=st.tipo===ct.dataset.tipo?"":ct.dataset.tipo;render();return}
   const b=e.target.closest("button"); if(!b) return;
   if(b.dataset.aba){aba(b.dataset.aba);return}
+  if(b.dataset.nat!==undefined){st.nat=b.dataset.nat;st.kpi="todas";render();return}
+  if(b.dataset.nt!==undefined){st.nt=st.nt===b.dataset.nt?"":b.dataset.nt;notasTela();return}
+  if(b.dataset.bp!==undefined){st.bp=st.bp===b.dataset.bp?"":b.dataset.bp;bombasTela();return}
+  if(b.dataset.bomba){abrirBomba(b.dataset.bomba);return}
   if(b.dataset.mf){st.mf=b.dataset.mf;materiaisTela(DADOS.filter(d=>d.safra===st.safra));return}
   if(b.dataset.md!==undefined){st.md=st.md===b.dataset.md?"":b.dataset.md;materiaisTela(DADOS.filter(d=>d.safra===st.safra));return}
   if(b.dataset.d){aba(b.dataset.d);return}
@@ -420,7 +536,7 @@ document.addEventListener("click",e=>{
 });
 document.addEventListener("keydown",e=>{if((e.key==="Enter"||e.key===" ")&&e.target.dataset&&e.target.dataset.limpa){e.preventDefault();e.target.click()}});
 
-function iniciar(){const s=safras(),ano=String(new Date().getFullYear()+1);st.safra=s.includes(ano)?ano:s[s.length-1];const h=location.hash.slice(1),dep=Object.keys(DEPTS).find(n=>slug(n)===h);aba(h==="historico"?"hist":h==="materiais"?"mat":dep||"safra")}
+function iniciar(){const s=safras(),ano=String(new Date().getFullYear()+1);st.safra=s.includes(ano)?ano:s[s.length-1];const h=location.hash.slice(1),dep=Object.keys(DEPTS).find(n=>slug(n)===h);const ab=Object.keys(HASH_ABA).find(k=>HASH_ABA[k]===h);aba(ab||dep||"safra")}
 /* ---------- Carregamento dos dados ----------
    A automação (GitHub Actions) lê o quadro do Monday e publica data/dados.json.
    Sem esse arquivo (antes da primeira execução), o painel mostra os exemplos. */
@@ -432,6 +548,8 @@ async function carregar(){
     try{
       const dados=await r.json();
       DADOS=prep(Array.isArray(dados.itens)?dados.itens:[]);
+      NOTAS=Array.isArray(dados.notas)?dados.notas:[];
+      BOMBAS=Array.isArray(dados.bombas)?dados.bombas:[];
       const quando=dados.gerado?new Date(dados.gerado).toLocaleString("pt-BR",{day:"2-digit",month:"2-digit",year:"numeric",hour:"2-digit",minute:"2-digit"}):"";
       document.getElementById("fonteSub").textContent="Atualizado em "+quando;
       document.getElementById("rodapeFonte").textContent=`Fonte: quadro “Safra de Tomate – Preparação e Investimentos” (Monday) · atualizado em ${quando}.`;

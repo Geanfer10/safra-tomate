@@ -19,6 +19,8 @@
     <div class="grp">Painel</div>
     <button type="button" id="tab-safra" data-aba="safra" aria-current="page"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="9" rx="1"/><rect x="14" y="3" width="7" height="5" rx="1"/><rect x="14" y="12" width="7" height="9" rx="1"/><rect x="3" y="16" width="7" height="5" rx="1"/></svg>Visão geral</button>
     <button type="button" id="tab-mat" data-aba="mat" aria-current="false"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 8 12 3 3 8v8l9 5 9-5z"/><path d="M3 8l9 5 9-5M12 13v8"/></svg>Materiais e valores</button>
+    <button type="button" id="tab-notas" data-aba="notas" aria-current="false"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 2h9l5 5v15H6z"/><path d="M14 2v6h6M9 13h6M9 17h6"/></svg>Notas de serviço</button>
+    <button type="button" id="tab-bombas" data-aba="bombas" aria-current="false"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="12" r="5"/><path d="M14 12h7M17 9v6M4 12H2"/></svg>Bombas Netzsch</button>
     <button type="button" id="tab-hist" data-aba="hist" aria-current="false"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5"/><path d="M12 7v5l3 2"/></svg>Histórico</button>
     <div class="grp">Departamentos</div>
     <button type="button" data-d="Mecânica" data-nav="Mecânica" aria-current="false"><span class="dot" style="--c:var(--mec)"></span>Mecânica<span class="cnt" data-cnt="Mecânica"></span></button>
@@ -57,6 +59,7 @@
   </section>
 
   <section class="cat-bar" aria-label="Categoria do serviço">
+    <div class="nat-bar" id="natBar" role="group" aria-label="Natureza da atividade"></div>
     <div class="cat-h"><span class="cat-t">Categoria do serviço</span>
       <label class="cat-sel"><span class="sr">Filtrar por categoria</span><select id="fTipo"></select></label></div>
     <div class="cats" id="cats"></div>
@@ -86,6 +89,22 @@
     <section>
       <div class="sec-h"><h2 id="matTit">Materiais por atividade</h2><div class="filtros" id="matFiltros"></div></div>
       <div class="grupos" id="matGrupos"></div>
+    </section>
+  </div>
+
+  <div class="aba" id="aba-notas" role="region" aria-label="Notas de serviço" hidden>
+    <section><div class="kpis" id="ntKpis"></div></section>
+    <section>
+      <div class="sec-h"><h2 id="ntTit">Notas</h2><div class="filtros" id="ntFiltros"></div></div>
+      <div class="grupo"><div class="tbl"><table id="ntTab"></table></div></div>
+    </section>
+  </div>
+
+  <div class="aba" id="aba-bombas" role="region" aria-label="Bombas Netzsch" hidden>
+    <section><div class="kpis" id="bbKpis"></div></section>
+    <section>
+      <div class="sec-h"><h2 id="bbTit">Bombas</h2><div class="filtros" id="bbFiltros"></div></div>
+      <div class="bcards" id="bbCards"></div>
     </section>
   </div>
 

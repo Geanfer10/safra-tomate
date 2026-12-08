@@ -50,19 +50,11 @@ EXT_DOC = {"pdf", "xml", "xlsx", "xls", "csv", "docx", "doc", "txt", "jpg", "jpe
 # Quadro de notas de serviço
 COL_NOTA = {
     "num": "text_mm9v48bd",
-    "tipo": "color_mm9v8m5r",
-    "prest": "text_mm9vwj4z",
-    "cnpj": "text_mm9v4wrs",
-    "data": "date_mm9vta3x",
+    "empresa": "text_mm9vwj4z",
     "valor": "numeric_mm9vmnfs",
     "safra": "dropdown_mm9v2hag",
-    "dept": "color_mm9vgg74",
     "ativ": "board_relation_mm9vnf2k",
     "bomba": "board_relation_mm9vkjms",
-    "os": "text_mm9vtgw9",
-    "sit": "color_mm9vmmjg",
-    "desc": "long_text_mm9v3jab",
-    "arq": "file_mm9vg20h",
 }
 
 # Quadro das bombas Netzsch (ficha) e das suas peças (subelementos)
@@ -361,27 +353,18 @@ def ids_relacao(cv):
     return [str(x) for x in ((cv or {}).get("linked_item_ids") or [])]
 
 
-def converter_nota(item, destino):
+def converter_nota(item):
+    """Nota de serviço: só número, empresa e valor, com o vínculo à atividade e/ou bomba."""
     cv = {c["id"]: c for c in item["column_values"]}
     t = lambda k: (cv.get(COL_NOTA[k]) or {}).get("text") or ""
-    arqs = salvar_anexos(cv.get(COL_NOTA["arq"]), item, destino, "doc", set())
     return {
         "id": item["id"],
-        "nome": item["name"],
-        "num": t("num"),
-        "tipo": t("tipo") or "Nota de serviço",
-        "prest": t("prest"),
-        "cnpj": t("cnpj"),
-        "data": t("data") or None,
+        "num": t("num") or item["name"],
+        "empresa": t("empresa"),
         "valor": numero(t("valor")),
         "safra": t("safra").split(",")[0].strip() or SAFRA_PADRAO,
-        "dept": t("dept"),
         "ativIds": ids_relacao(cv.get(COL_NOTA["ativ"])),
         "bombaIds": ids_relacao(cv.get(COL_NOTA["bomba"])),
-        "os": t("os"),
-        "sit": t("sit") or "Recebida",
-        "desc": t("desc"),
-        "arquivo": arqs[0] if arqs else None,
         "url": f"https://{CONTA}.monday.com/boards/{BOARD_NOTAS}/pulses/{item['id']}",
     }
 
@@ -427,8 +410,8 @@ def main():
         itens = [x for x in (converter(i, tmp) for i in brutos) if x]
         # Ordem estável para o Git só registrar mudanças reais
         itens.sort(key=lambda x: (x["dept"], x["nome"], x["id"]))
-        notas = [converter_nota(i, tmp) for i in ler_itens(token, BOARD_NOTAS)]
-        notas.sort(key=lambda x: (x["data"] or "", x["num"], x["id"]), reverse=True)
+        notas = [converter_nota(i) for i in ler_itens(token, BOARD_NOTAS)]
+        notas.sort(key=lambda x: (x["num"], x["id"]), reverse=True)
         bombas = [converter_bomba(i, tmp) for i in ler_itens(token, BOARD_BOMBAS)]
         bombas.sort(key=lambda x: (x["nome"], x["id"]))
         os.makedirs(PASTA_DADOS, exist_ok=True)

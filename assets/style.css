@@ -354,3 +354,43 @@ table.cot tr.cot-obs td{font-size:11.5px;color:var(--muted);padding-top:0;border
 .orc-q span{display:flex;justify-content:space-between;gap:10px;white-space:nowrap}
 .orc-q i{font-style:normal}
 .orc-q b{font-weight:600;color:var(--fg)}
+
+/* Natureza: investimento × execução */
+.nat-bar{display:flex;flex-wrap:wrap;align-items:center;gap:10px}
+.seg{display:inline-flex;border:1px solid var(--line);border-radius:8px;overflow:hidden;background:var(--surface)}
+.seg button{border:0;background:none;padding:7px 14px;font:inherit;font-size:13px;font-weight:600;color:var(--muted);cursor:pointer;display:grid;gap:1px;text-align:left;border-right:1px solid var(--line)}
+.seg button:last-child{border-right:0}
+.seg button small{font-size:11px;font-weight:500;color:var(--faint)}
+.seg button[aria-pressed="true"]{background:var(--brand-soft);color:var(--brand)}
+.seg button[aria-pressed="true"] small{color:var(--brand)}
+.nat-tag{display:inline-block;font-size:10.5px;font-weight:700;padding:1px 6px;border-radius:4px;margin-left:4px;vertical-align:1px}
+.nat-tag.inv{background:color-mix(in srgb,var(--gold) 16%,transparent);color:color-mix(in srgb,var(--gold) 80%,var(--fg))}
+.nat-tag.exe{background:color-mix(in srgb,var(--brand) 12%,transparent);color:var(--brand)}
+.doc.bb{color:var(--brand)}
+
+/* Notas de serviço */
+.lig-c{display:flex;flex-wrap:wrap;gap:4px}
+.lnk-b{border:1px solid var(--line);background:var(--surface2);border-radius:5px;padding:2px 8px;font:inherit;font-size:12px;font-weight:600;color:var(--fg);cursor:pointer;text-align:left}
+.lnk-b:hover{border-color:var(--brand);color:var(--brand)}
+.lnk-b.lig-b{color:var(--brand)}
+.lnk-b small{color:var(--muted);font-weight:500}
+.gv-campo .v.lig{display:flex;flex-wrap:wrap;gap:4px}
+#ntTab td{vertical-align:middle}
+#ntTab tfoot td{font-weight:700;border-top:2px solid var(--line)}
+tr.clic{cursor:pointer}
+tr.clic:hover td{background:var(--surface2)}
+
+/* Bombas Netzsch */
+.bcards{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:12px}
+.bcard{display:grid;grid-template-columns:92px 1fr;text-align:left;border:1px solid var(--line);border-radius:var(--r);background:var(--surface);box-shadow:var(--shadow);overflow:hidden;cursor:pointer;padding:0;font:inherit;color:inherit;transition:border-color .15s}
+.bcard:hover,.bcard:focus-visible{border-color:var(--brand)}
+.bc-foto{background:var(--surface2);display:grid;place-items:center;border-right:1px solid var(--line);min-height:100%}
+.bc-foto img{width:100%;height:100%;object-fit:cover}
+.bc-foto span{font-size:11px;font-weight:700;color:var(--muted);writing-mode:vertical-rl;transform:rotate(180deg);letter-spacing:.05em}
+.bc-c{padding:11px 13px;display:grid;gap:4px;min-width:0}
+.bc-top{display:flex;justify-content:space-between;align-items:center;gap:6px}
+.bc-pl{font-size:10.5px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--brand)}
+.bc-n{font-size:13.5px;line-height:1.3}
+.bc-m{font-size:11.5px;color:var(--muted);overflow-wrap:anywhere}
+.bc-r{display:flex;flex-wrap:wrap;gap:4px 12px;font-size:11.5px;color:var(--muted);margin-top:3px}
+.bc-r b{color:var(--fg)}
