@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-04T17:48:13+00:00",
+ "gerado": "2026-12-08T14:15:48+00:00",
  "itens": [
   {
    "id": "13292601481",
@@ -27,6 +27,8 @@
    "materiais": [],
    "cotacoes": [],
    "bombas": [],
+   "bombaIds": [],
+   "natureza": "Execução",
    "url": "https://messigean18s-team.monday.com/boards/18435486131/pulses/13292601481"
   },
   {
@@ -55,6 +57,8 @@
    "materiais": [],
    "cotacoes": [],
    "bombas": [],
+   "bombaIds": [],
+   "natureza": "Execução",
    "url": "https://messigean18s-team.monday.com/boards/18435486131/pulses/13292709640"
   },
   {
@@ -83,6 +87,8 @@
    "materiais": [],
    "cotacoes": [],
    "bombas": [],
+   "bombaIds": [],
+   "natureza": "Execução",
    "url": "https://messigean18s-team.monday.com/boards/18435486131/pulses/13292636361"
   },
   {
@@ -111,6 +117,8 @@
    "materiais": [],
    "cotacoes": [],
    "bombas": [],
+   "bombaIds": [],
+   "natureza": "Execução",
    "url": "https://messigean18s-team.monday.com/boards/18435486131/pulses/13291515430"
   },
   {
@@ -139,6 +147,8 @@
    "materiais": [],
    "cotacoes": [],
    "bombas": [],
+   "bombaIds": [],
+   "natureza": "Execução",
    "url": "https://messigean18s-team.monday.com/boards/18435486131/pulses/13291546554"
   },
   {
@@ -167,6 +177,8 @@
    "materiais": [],
    "cotacoes": [],
    "bombas": [],
+   "bombaIds": [],
+   "natureza": "Investimento",
    "url": "https://messigean18s-team.monday.com/boards/18435486131/pulses/13292670447"
   },
   {
@@ -195,6 +207,8 @@
    "materiais": [],
    "cotacoes": [],
    "bombas": [],
+   "bombaIds": [],
+   "natureza": "Execução",
    "url": "https://messigean18s-team.monday.com/boards/18435486131/pulses/13291534308"
   },
   {
@@ -223,6 +237,8 @@
    "materiais": [],
    "cotacoes": [],
    "bombas": [],
+   "bombaIds": [],
+   "natureza": "Execução",
    "url": "https://messigean18s-team.monday.com/boards/18435486131/pulses/13298321191"
   },
   {
@@ -268,6 +284,8 @@
    ],
    "cotacoes": [],
    "bombas": [],
+   "bombaIds": [],
+   "natureza": "Investimento",
    "url": "https://messigean18s-team.monday.com/boards/18435486131/pulses/13533422585"
   },
   {
@@ -306,6 +324,8 @@
    "materiais": [],
    "cotacoes": [],
    "bombas": [],
+   "bombaIds": [],
+   "natureza": "Investimento",
    "url": "https://messigean18s-team.monday.com/boards/18435486131/pulses/13533408459"
   },
   {
@@ -339,6 +359,8 @@
    "materiais": [],
    "cotacoes": [],
    "bombas": [],
+   "bombaIds": [],
+   "natureza": "Investimento",
    "url": "https://messigean18s-team.monday.com/boards/18435486131/pulses/13533402167"
   },
   {
@@ -428,6 +450,8 @@
    ],
    "cotacoes": [],
    "bombas": [],
+   "bombaIds": [],
+   "natureza": "Investimento",
    "url": "https://messigean18s-team.monday.com/boards/18435486131/pulses/13533393775"
   },
   {
@@ -456,6 +480,8 @@
    "materiais": [],
    "cotacoes": [],
    "bombas": [],
+   "bombaIds": [],
+   "natureza": "Investimento",
    "url": "https://messigean18s-team.monday.com/boards/18435486131/pulses/13533423446"
   },
   {
@@ -946,6 +972,8 @@
     "Bomba da Tremonha 01/02",
     "Bomba de Alimentação Pistão Tropical e Bomba de Alimentação SIMA"
    ],
+   "bombaIds": [],
+   "natureza": "Investimento",
    "url": "https://messigean18s-team.monday.com/boards/18435486131/pulses/13291515052"
   },
   {
@@ -979,6 +1007,8 @@
    "materiais": [],
    "cotacoes": [],
    "bombas": [],
+   "bombaIds": [],
+   "natureza": "Execução",
    "url": "https://messigean18s-team.monday.com/boards/18435486131/pulses/13533485001"
   },
   {
@@ -1062,6 +1092,8 @@
     }
    ],
    "bombas": [],
+   "bombaIds": [],
+   "natureza": "Investimento",
    "url": "https://messigean18s-team.monday.com/boards/18435486131/pulses/13533429264"
   },
   {
@@ -1128,6 +1160,8 @@
    "bombas": [
     "Bomba Extração 1º Efeito Tropical"
    ],
+   "bombaIds": [],
+   "natureza": "Investimento",
    "url": "https://messigean18s-team.monday.com/boards/18435486131/pulses/13533435876"
   },
   {
@@ -1236,6 +1270,8 @@
     }
    ],
    "bombas": [],
+   "bombaIds": [],
+   "natureza": "Investimento",
    "url": "https://messigean18s-team.monday.com/boards/18435486131/pulses/13533426608"
   },
   {
@@ -1311,6 +1347,8 @@
     }
    ],
    "bombas": [],
+   "bombaIds": [],
+   "natureza": "Investimento",
    "url": "https://messigean18s-team.monday.com/boards/18435486131/pulses/13533501786"
   },
   {
@@ -1344,6 +1382,8 @@
    "materiais": [],
    "cotacoes": [],
    "bombas": [],
+   "bombaIds": [],
+   "natureza": "Execução",
    "url": "https://messigean18s-team.monday.com/boards/18435486131/pulses/13533452116"
   },
   {
@@ -1372,6 +1412,8 @@
    "materiais": [],
    "cotacoes": [],
    "bombas": [],
+   "bombaIds": [],
+   "natureza": "Execução",
    "url": "https://messigean18s-team.monday.com/boards/18435486131/pulses/13533506669"
   },
   {
@@ -1483,6 +1525,8 @@
    ],
    "cotacoes": [],
    "bombas": [],
+   "bombaIds": [],
+   "natureza": "Investimento",
    "url": "https://messigean18s-team.monday.com/boards/18435486131/pulses/13533427161"
   },
   {
@@ -1616,7 +1660,818 @@
    ],
    "cotacoes": [],
    "bombas": [],
+   "bombaIds": [],
+   "natureza": "Investimento",
    "url": "https://messigean18s-team.monday.com/boards/18435486131/pulses/13533451844"
+  }
+ ],
+ "notas": [],
+ "bombas": [
+  {
+   "id": "13561953128",
+   "nome": "Bomba Alimentação de Suco Preparação",
+   "tag": "",
+   "serie": "",
+   "modelo": "NE60",
+   "local": "",
+   "planta": "Preparação",
+   "sit": "",
+   "obs": "CP não informado na planilha (estava '?').",
+   "fotos": [],
+   "pecas": [
+    {
+     "desc": "ESTATOR 4NE50A SBE/1020 CODIGO 003516 NETZSCH",
+     "cod": "36267",
+     "qtd": 1.0,
+     "est": 1.0,
+     "ctrl": "Estoque",
+     "sit": "A solicitar"
+    },
+    {
+     "desc": "ROTOR B 4NE50A AISI304 UM-90 865768 NETZSCH",
+     "cod": "36311",
+     "qtd": 1.0,
+     "est": 0.0,
+     "ctrl": "Por aplicação",
+     "sit": "A solicitar"
+    }
+   ],
+   "url": "https://messigean18s-team.monday.com/boards/18440216812/pulses/13561953128"
+  },
+  {
+   "id": "13561953386",
+   "nome": "Bomba Extração 1º Efeito MV 400",
+   "tag": "",
+   "serie": "B 9619",
+   "modelo": "2NE 50A",
+   "local": "",
+   "planta": "MV 400",
+   "sit": "",
+   "obs": "",
+   "fotos": [],
+   "pecas": [
+    {
+     "desc": "PINO CI B NE50A AISI316 868663 NETZSCH",
+     "cod": "36293",
+     "qtd": 2.0,
+     "est": 0.0,
+     "ctrl": "Estoque",
+     "sit": "A solicitar"
+    },
+    {
+     "desc": "NETZSCH 594034 ANEL ORING 58 X 20MM* (ERRADO)",
+     "cod": "36224",
+     "qtd": 4.0,
+     "est": 9.0,
+     "ctrl": "Estoque",
+     "sit": "A solicitar"
+    },
+    {
+     "desc": "ANEL ORING 31,00X18,50MM PB 460113 NETZSCH",
+     "cod": "36220",
+     "qtd": 2.0,
+     "est": 7.0,
+     "ctrl": "Estoque",
+     "sit": "A solicitar"
+    },
+    {
+     "desc": "EIXO ACIONAMENTO NE50A AISI304 868648 NETZSCH",
+     "cod": "36252",
+     "qtd": 0.0,
+     "est": 0.0,
+     "ctrl": "Por aplicação",
+     "sit": "Sem pedido"
+    },
+    {
+     "desc": "EIXO ACOPLAMENTO B NE50A AISI304 NDB4996050 NETZSCH",
+     "cod": "36256",
+     "qtd": 1.0,
+     "est": null,
+     "ctrl": "Estoque",
+     "sit": "A solicitar"
+    },
+    {
+     "desc": "ESTATOR 2NE50A SBE/1020 CODIGO 002588 NETZSCH",
+     "cod": "36265",
+     "qtd": 2.0,
+     "est": 1.0,
+     "ctrl": "Estoque",
+     "sit": "A solicitar"
+    },
+    {
+     "desc": "ROTOR B 4NE50A AISI304 UM-90 865768 NETZSCH",
+     "cod": "36311",
+     "qtd": 0.0,
+     "est": 0.0,
+     "ctrl": "Por aplicação",
+     "sit": "Sem pedido"
+    }
+   ],
+   "url": "https://messigean18s-team.monday.com/boards/18440216812/pulses/13561953386"
+  },
+  {
+   "id": "13561950472",
+   "nome": "Bomba Extração 1º Efeito Tropical",
+   "tag": "",
+   "serie": "9501459",
+   "modelo": "NM063SY04S24V",
+   "local": "",
+   "planta": "Tropical",
+   "sit": "",
+   "obs": "",
+   "fotos": [],
+   "pecas": [
+    {
+     "desc": "ESTATOR NM063 04 S EP - NDB4963392",
+     "cod": "36276",
+     "qtd": 1.0,
+     "est": 1.0,
+     "ctrl": "Estoque",
+     "sit": "A solicitar"
+    },
+    {
+     "desc": "BUCHA DE ACOPLAMENTO CÓD. NDB4960637",
+     "cod": "3449490",
+     "qtd": 2.0,
+     "est": 0.0,
+     "ctrl": "Por aplicação",
+     "sit": "A solicitar"
+    },
+    {
+     "desc": "PINO CILÍNDRICO CÓD. NDB4825321",
+     "cod": "36289",
+     "qtd": 0.0,
+     "est": 3.0,
+     "ctrl": "Estoque",
+     "sit": "Sem pedido"
+    },
+    {
+     "desc": "PINO CILÍNDRICO CÓD. NDB4825301",
+     "cod": "36287",
+     "qtd": 2.0,
+     "est": 4.0,
+     "ctrl": "Estoque",
+     "sit": "A solicitar"
+    },
+    {
+     "desc": "ANEL-O CÓD. 517158",
+     "cod": "36212",
+     "qtd": 0.0,
+     "est": 0.0,
+     "ctrl": "Por aplicação",
+     "sit": "Sem pedido"
+    },
+    {
+     "desc": "VEDAÇÃO SM CÓD. 883089",
+     "cod": "36335",
+     "qtd": 2.0,
+     "est": 4.0,
+     "ctrl": "Estoque",
+     "sit": "A solicitar"
+    },
+    {
+     "desc": "BUCHA DE ACOPLAMENTO CÓD. NDB4825304",
+     "cod": "36241",
+     "qtd": 4.0,
+     "est": 8.0,
+     "ctrl": "Estoque",
+     "sit": "A solicitar"
+    },
+    {
+     "desc": "SELO MECÂNICO CÓD. 691165",
+     "cod": "34346",
+     "qtd": 0.0,
+     "est": 0.0,
+     "ctrl": "Estoque",
+     "sit": "Sem pedido"
+    },
+    {
+     "desc": "EIXO ACIONAMENTO B NM090 S AISI304 NDB4825594",
+     "cod": "47592",
+     "qtd": 1.0,
+     "est": 0.0,
+     "ctrl": "Por aplicação",
+     "sit": "A solicitar"
+    },
+    {
+     "desc": "ANEL-O CÓD. 516205",
+     "cod": "36216",
+     "qtd": 4.0,
+     "est": 0.0,
+     "ctrl": "Por aplicação",
+     "sit": "A solicitar"
+    }
+   ],
+   "url": "https://messigean18s-team.monday.com/boards/18440216812/pulses/13561950472"
+  },
+  {
+   "id": "13561927439",
+   "nome": "Bomba Extração UHV Tropical",
+   "tag": "",
+   "serie": "950007030",
+   "modelo": "NM63A",
+   "local": "",
+   "planta": "Tropical",
+   "sit": "",
+   "obs": "",
+   "fotos": [],
+   "pecas": [
+    {
+     "desc": "PINO CI NM063B 316 NDB4978235 NETZSCH",
+     "cod": "36291",
+     "qtd": 0.0,
+     "est": 2.0,
+     "ctrl": "Estoque",
+     "sit": "Sem pedido"
+    },
+    {
+     "desc": "NETZSCH 595957 VEDACAO",
+     "cod": "41823",
+     "qtd": 0.0,
+     "est": 0.0,
+     "ctrl": "Por aplicação",
+     "sit": "Sem pedido"
+    },
+    {
+     "desc": "EIXO LIGACAO B NM063 AISI304 NDB4960809 NETZSCH",
+     "cod": "36264",
+     "qtd": 0.0,
+     "est": 0.0,
+     "ctrl": "Estoque",
+     "sit": "Sem pedido"
+    },
+    {
+     "desc": "EIXO ACOPLAMENTO B NM076 AISI304 CODIGO 892624 NETZSCH",
+     "cod": "36254",
+     "qtd": 0.0,
+     "est": 0.0,
+     "ctrl": "Estoque",
+     "sit": "Sem pedido"
+    },
+    {
+     "desc": "ROTOR B NM063 01L 06 AISI304 UM80 NDB4958782",
+     "cod": "47634",
+     "qtd": 0.0,
+     "est": 0.0,
+     "ctrl": "Por aplicação",
+     "sit": "Sem pedido"
+    },
+    {
+     "desc": "ESTATOR NM063 01L SBBPF/1020 NDB4956611 NETZSCH",
+     "cod": "45806",
+     "qtd": 1.0,
+     "est": 1.0,
+     "ctrl": "Estoque",
+     "sit": "A solicitar"
+    },
+    {
+     "desc": "PINO CI B NE50A AISI316 868663 NETZSCH",
+     "cod": "36293",
+     "qtd": 2.0,
+     "est": 0.0,
+     "ctrl": "Estoque",
+     "sit": "A solicitar"
+    },
+    {
+     "desc": "SELO MECANICO ME MG1/065-G60 Q1Q1EGG NMP5027027 NETZSCH",
+     "cod": "34343",
+     "qtd": 1.0,
+     "est": 2.0,
+     "ctrl": "Estoque",
+     "sit": "A solicitar"
+    },
+    {
+     "desc": "ANEL ORING 120,00X4,00MM PERBUNAN PB 70-80SH NDB690643 NETZSCH",
+     "cod": "36213",
+     "qtd": 0.0,
+     "est": 2.0,
+     "ctrl": "Estoque",
+     "sit": "Sem pedido"
+    },
+    {
+     "desc": "ANEL ORING 70,00X3,50MM PERBUNAN PB 70-80SH NDB516327 NETZSCH",
+     "cod": "36226",
+     "qtd": 4.0,
+     "est": 0.0,
+     "ctrl": "Por aplicação",
+     "sit": "A solicitar"
+    },
+    {
+     "desc": "VEDACAO SM B NE 50 NDB876657 NETZSCH",
+     "cod": "47646",
+     "qtd": 2.0,
+     "est": 0.0,
+     "ctrl": "Estoque",
+     "sit": "A solicitar"
+    }
+   ],
+   "url": "https://messigean18s-team.monday.com/boards/18440216812/pulses/13561927439"
+  },
+  {
+   "id": "13561950977",
+   "nome": "Bomba Reprocesso Desenvase",
+   "tag": "",
+   "serie": "950002300",
+   "modelo": "NM038BT01L06B",
+   "local": "",
+   "planta": "Desenvase",
+   "sit": "",
+   "obs": "",
+   "fotos": [],
+   "pecas": [
+    {
+     "desc": "PINO CI NM038B 316 NMP5067631 NETZCH",
+     "cod": "36290",
+     "qtd": 0.0,
+     "est": 0.0,
+     "ctrl": "Estoque",
+     "sit": "Sem pedido"
+    },
+    {
+     "desc": "EIXO LIGACAO B NM038 AISI 304 NDB 4961072 NETZSCH",
+     "cod": "36239",
+     "qtd": 0.0,
+     "est": 0.0,
+     "ctrl": "Por aplicação",
+     "sit": "Sem pedido"
+    },
+    {
+     "desc": "EIXO ACOPLAMENTO B NM038 AISI304 NDB4965349 NETZSCH",
+     "cod": "36253",
+     "qtd": 0.0,
+     "est": 2.0,
+     "ctrl": "Por aplicação",
+     "sit": "Sem pedido"
+    },
+    {
+     "desc": "ROTOR B NM038 UM40 AISI304 01L06 NDB4961448 NETZSCH",
+     "cod": "36314",
+     "qtd": 0.0,
+     "est": 2.0,
+     "ctrl": "Estoque",
+     "sit": "Sem pedido"
+    },
+    {
+     "desc": "ESTATOR NM038 01L SBBPF 177455 NETZSCH",
+     "cod": "36270",
+     "qtd": 0.0,
+     "est": 0.0,
+     "ctrl": "Por aplicação",
+     "sit": "Sem pedido"
+    },
+    {
+     "desc": "PINO CIL B NL30 4320 FORM A L49 865876 NETZSCH",
+     "cod": "36288",
+     "qtd": 0.0,
+     "est": 2.0,
+     "ctrl": "Por aplicação",
+     "sit": "Sem pedido"
+    },
+    {
+     "desc": "BUCHA SEGURANCA NL 30A 316 COD 862387 NETZSCH",
+     "cod": "36245",
+     "qtd": 0.0,
+     "est": 0.0,
+     "ctrl": "Por aplicação",
+     "sit": "Sem pedido"
+    },
+    {
+     "desc": "SELO MEC NDB4924482 NDB4924482 NETZSCH",
+     "cod": "36321",
+     "qtd": 0.0,
+     "est": 0.0,
+     "ctrl": "Estoque",
+     "sit": "Sem pedido"
+    },
+    {
+     "desc": "VEDACAO SM B NE 30 VI COD 879898 NETZSCH",
+     "cod": "45252",
+     "qtd": 0.0,
+     "est": 0.0,
+     "ctrl": "Por aplicação",
+     "sit": "Sem pedido"
+    }
+   ],
+   "url": "https://messigean18s-team.monday.com/boards/18440216812/pulses/13561950977"
+  },
+  {
+   "id": "13561952035",
+   "nome": "Bomba Transferência MV 400",
+   "tag": "",
+   "serie": "95000336",
+   "modelo": "NE50A",
+   "local": "",
+   "planta": "MV 400",
+   "sit": "",
+   "obs": "",
+   "fotos": [],
+   "pecas": [
+    {
+     "desc": "ANEL ORING 31,00X18,50MM PB 460113 NETZSCH",
+     "cod": "36220",
+     "qtd": 0.0,
+     "est": 7.0,
+     "ctrl": "Estoque",
+     "sit": "Sem pedido"
+    },
+    {
+     "desc": "NETZSCH 594034 ANEL ORING 58 X 20MM* (ERRADO)",
+     "cod": "36224",
+     "qtd": 4.0,
+     "est": 9.0,
+     "ctrl": "Estoque",
+     "sit": "A solicitar"
+    },
+    {
+     "desc": "PINO CI B NE50A AISI316 868663 NETZSCH",
+     "cod": "36293",
+     "qtd": 2.0,
+     "est": 0.0,
+     "ctrl": "Estoque",
+     "sit": "A solicitar"
+    },
+    {
+     "desc": "ESTATOR NES50A SBE/1020 NDB4952624 NETZSCH",
+     "cod": "43968",
+     "qtd": 1.0,
+     "est": 2.0,
+     "ctrl": "Estoque",
+     "sit": "A solicitar"
+    },
+    {
+     "desc": "MANCAL NE 50 GG-20",
+     "cod": "47738",
+     "qtd": 0.0,
+     "est": 0.0,
+     "ctrl": "Por aplicação",
+     "sit": "Sem pedido"
+    },
+    {
+     "desc": "EIXO ACIONAMENTO NE50A AISI304 868648 NETZSCH",
+     "cod": "36252",
+     "qtd": 1.0,
+     "est": 0.0,
+     "ctrl": "Por aplicação",
+     "sit": "A solicitar"
+    }
+   ],
+   "url": "https://messigean18s-team.monday.com/boards/18440216812/pulses/13561952035"
+  },
+  {
+   "id": "13561926304",
+   "nome": "Bomba Transferência de Produto Planta SIMA",
+   "tag": "",
+   "serie": "950002345",
+   "modelo": "NM063BY02S14B",
+   "local": "",
+   "planta": "SIMA",
+   "sit": "",
+   "obs": "",
+   "fotos": [],
+   "pecas": [
+    {
+     "desc": "EIXO DE ACOPLAMENTO CÓD. 892624",
+     "cod": "36254",
+     "qtd": 1.0,
+     "est": 0.0,
+     "ctrl": "Estoque",
+     "sit": "A solicitar"
+    },
+    {
+     "desc": "EIXO DE LIGAÇÃO CÓD. NDB4960809",
+     "cod": "36264",
+     "qtd": 0.0,
+     "est": 0.0,
+     "ctrl": "Estoque",
+     "sit": "Sem pedido"
+    },
+    {
+     "desc": "SELO MECÂNICO CÓD. NMP5027027",
+     "cod": "34343",
+     "qtd": 1.0,
+     "est": 2.0,
+     "ctrl": "Estoque",
+     "sit": "A solicitar"
+    },
+    {
+     "desc": "PINO CILÍNDRICO CÓD. NDB4978235",
+     "cod": "36291",
+     "qtd": 0.0,
+     "est": 2.0,
+     "ctrl": "Estoque",
+     "sit": "Sem pedido"
+    },
+    {
+     "desc": "PINO CILÍNDRICO CÓD. 868663",
+     "cod": "36293",
+     "qtd": 0.0,
+     "est": 0.0,
+     "ctrl": "Estoque",
+     "sit": "Sem pedido"
+    },
+    {
+     "desc": "ANEL-O CÓD. 690643",
+     "cod": "36213",
+     "qtd": 0.0,
+     "est": 2.0,
+     "ctrl": "Estoque",
+     "sit": "Sem pedido"
+    },
+    {
+     "desc": "ANEL-O CÓD. 516327",
+     "cod": "36226",
+     "qtd": 0.0,
+     "est": 0.0,
+     "ctrl": "Por aplicação",
+     "sit": "Sem pedido"
+    },
+    {
+     "desc": "ANEL DE VEDAÇÃO CÓD. 003531",
+     "cod": "47594",
+     "qtd": 0.0,
+     "est": 0.0,
+     "ctrl": "Por aplicação",
+     "sit": "Sem pedido"
+    },
+    {
+     "desc": "VEDAÇÃO SM CÓD. NDB4971492",
+     "cod": "36333",
+     "qtd": 2.0,
+     "est": 0.0,
+     "ctrl": "Estoque",
+     "sit": "A solicitar"
+    },
+    {
+     "desc": "ESTATOR NM063 02 S PCI - NDB4959680",
+     "cod": "36279",
+     "qtd": 0.0,
+     "est": 0.0,
+     "ctrl": "Estoque",
+     "sit": "Sem pedido"
+    }
+   ],
+   "url": "https://messigean18s-team.monday.com/boards/18440216812/pulses/13561926304"
+  },
+  {
+   "id": "13561950978",
+   "nome": "Bomba da Tremonha 01/02",
+   "tag": "",
+   "serie": "150216",
+   "modelo": "NS 100 A",
+   "local": "",
+   "planta": "Recepção",
+   "sit": "",
+   "obs": "Modelo corrigido para NS 100 A (na planilha a coluna foi arrastada e virou 150217, 150218...).",
+   "fotos": [],
+   "pecas": [
+    {
+     "desc": "BUCHA NDB 4825307",
+     "cod": "36240",
+     "qtd": 1.0,
+     "est": 4.0,
+     "ctrl": "Estoque",
+     "sit": "A solicitar"
+    },
+    {
+     "desc": "VEDAÇÃO SM 883089",
+     "cod": "36335",
+     "qtd": 2.0,
+     "est": 4.0,
+     "ctrl": "Estoque",
+     "sit": "A solicitar"
+    },
+    {
+     "desc": "BUCHA NDB 4825304",
+     "cod": "36241",
+     "qtd": 2.0,
+     "est": 8.0,
+     "ctrl": "Estoque",
+     "sit": "A solicitar"
+    },
+    {
+     "desc": "ESTATOR 157356",
+     "cod": "36282",
+     "qtd": 1.0,
+     "est": 1.0,
+     "ctrl": "Estoque",
+     "sit": "A solicitar"
+    },
+    {
+     "desc": "VEDACAO SM K NE100 873396 NETZSCH",
+     "cod": "36336",
+     "qtd": 2.0,
+     "est": 2.0,
+     "ctrl": "Estoque",
+     "sit": "A solicitar"
+    },
+    {
+     "desc": "LUVA PROTECAO K NE100 881775 NETZSCH",
+     "cod": "36284",
+     "qtd": 0.0,
+     "est": 0.0,
+     "ctrl": "Por aplicação",
+     "sit": "Sem pedido"
+    },
+    {
+     "desc": "43988 - FITA MAIOR ACO INOX 3/8X600MM 900140 NETZSCH",
+     "cod": "43988",
+     "qtd": 3.0,
+     "est": 0.0,
+     "ctrl": "Por aplicação",
+     "sit": "A solicitar"
+    },
+    {
+     "desc": "44008 - FITA MENOR ACO INOX 3/8X300MM 900137 NETZSCH",
+     "cod": "44008",
+     "qtd": 3.0,
+     "est": 0.0,
+     "ctrl": "Por aplicação",
+     "sit": "A solicitar"
+    },
+    {
+     "desc": "ANEL ORING 516516",
+     "cod": "36200",
+     "qtd": 0.0,
+     "est": 0.0,
+     "ctrl": "Estoque",
+     "sit": "Sem pedido"
+    },
+    {
+     "desc": "ROLAMENTO 6415 ZZ 75X190X45MM",
+     "cod": "43038",
+     "qtd": 0.0,
+     "est": 2.0,
+     "ctrl": "Estoque",
+     "sit": "Sem pedido"
+    },
+    {
+     "desc": "ROTOR K NE 100A 304 UM 20 NDB 868634 NETZSCH",
+     "cod": "3048946",
+     "qtd": 0.0,
+     "est": 0.0,
+     "ctrl": "Por aplicação",
+     "sit": "Sem pedido"
+    }
+   ],
+   "url": "https://messigean18s-team.monday.com/boards/18440216812/pulses/13561950978"
+  },
+  {
+   "id": "13561950979",
+   "nome": "Bomba de Alimentação Pistão Tropical e Bomba de Alimentação SIMA",
+   "tag": "",
+   "serie": "95000272B",
+   "modelo": "NM053BY02S14B",
+   "local": "",
+   "planta": "Compartilhada",
+   "sit": "",
+   "obs": "Duas bombas com a mesma lista de peças.",
+   "fotos": [],
+   "pecas": [
+    {
+     "desc": "ESTATOR NM053 02 S SBBPF STP3 - NDB4957096",
+     "cod": "43976",
+     "qtd": 2.0,
+     "est": 1.0,
+     "ctrl": "Estoque",
+     "sit": "A solicitar"
+    },
+    {
+     "desc": "ROTOR B NM053 02S12 304 UM80 CROM - NDB4961091",
+     "cod": "36319",
+     "qtd": 2.0,
+     "est": 0.0,
+     "ctrl": "Estoque",
+     "sit": "A solicitar"
+    },
+    {
+     "desc": "PINO CIL/B NM053 AISI316 862155 NETZSCH",
+     "cod": "36299",
+     "qtd": 4.0,
+     "est": 3.0,
+     "ctrl": "Estoque",
+     "sit": "A solicitar"
+    },
+    {
+     "desc": "PINO CI NM053 B-P 304 NDB4978234 NETZSCH",
+     "cod": "47628",
+     "qtd": 2.0,
+     "est": 1.0,
+     "ctrl": "Estoque",
+     "sit": "A solicitar"
+    },
+    {
+     "desc": "ANEL ORING 65,00X3,50MM PERBUNAN PB 70-80SH NDB517020 NETZSCH",
+     "cod": "47631",
+     "qtd": 8.0,
+     "est": 0.0,
+     "ctrl": "Por aplicação",
+     "sit": "A solicitar"
+    },
+    {
+     "desc": "EIXO LIGACAO B NM053 AISI304 NDB4825835 NETZSCH",
+     "cod": "47651",
+     "qtd": 2.0,
+     "est": 1.0,
+     "ctrl": "Estoque",
+     "sit": "A solicitar"
+    },
+    {
+     "desc": "VEDACAO SM B NE 40 SBE NDB877401 NETZSCH",
+     "cod": "47632",
+     "qtd": 4.0,
+     "est": 4.0,
+     "ctrl": "Estoque",
+     "sit": "A solicitar"
+    },
+    {
+     "desc": "SELO MECANICO MG1/055-G60 Q1Q1EGG 677391",
+     "cod": "34344",
+     "qtd": 2.0,
+     "est": 1.0,
+     "ctrl": "Estoque",
+     "sit": "A solicitar"
+    },
+    {
+     "desc": "EIXO DE ACOPLAMENTO CÓD. NDB4961623",
+     "cod": "36259",
+     "qtd": 1.0,
+     "est": 1.0,
+     "ctrl": "Estoque",
+     "sit": "A solicitar"
+    }
+   ],
+   "url": "https://messigean18s-team.monday.com/boards/18440216812/pulses/13561950979"
+  },
+  {
+   "id": "13561953535",
+   "nome": "Bomba de Alimentação de Suco MV 400 e Bomba de Extração UHV SIMA",
+   "tag": "",
+   "serie": "9500410",
+   "modelo": "NE69",
+   "local": "",
+   "planta": "Compartilhada",
+   "sit": "",
+   "obs": "Duas bombas com a mesma lista de peças.",
+   "fotos": [],
+   "pecas": [
+    {
+     "desc": "ESTATOR NE69A SBE/1020 CODIGO 003793 NETZSCH",
+     "cod": "36268",
+     "qtd": 2.0,
+     "est": 1.0,
+     "ctrl": "Estoque",
+     "sit": "A solicitar"
+    },
+    {
+     "desc": "PINO CILINDRICO P/BOMBA COD.868662 NETZSCH",
+     "cod": "36297",
+     "qtd": 4.0,
+     "est": 0.0,
+     "ctrl": "Estoque",
+     "sit": "A solicitar"
+    },
+    {
+     "desc": "ANEL ORING 42X14MM COD.517096 NETZSCH",
+     "cod": "36222",
+     "qtd": 4.0,
+     "est": 6.0,
+     "ctrl": "Estoque",
+     "sit": "A solicitar"
+    },
+    {
+     "desc": "ROTOR B NE69A AISI304 UM90 NDB4956023 NETZSCH",
+     "cod": "36312",
+     "qtd": 1.0,
+     "est": null,
+     "ctrl": "Estoque",
+     "sit": "A solicitar"
+    },
+    {
+     "desc": "EIXO ACIONAMENTO 304 COD.868584 NETZSCH",
+     "cod": "36251",
+     "qtd": 0.0,
+     "est": 0.0,
+     "ctrl": "Por aplicação",
+     "sit": "Sem pedido"
+    },
+    {
+     "desc": "EIXO ACOPLAMENTO NE60 AISI304 4966061 NETZSCH",
+     "cod": "36257",
+     "qtd": 0.0,
+     "est": 0.0,
+     "ctrl": "Por aplicação",
+     "sit": "Sem pedido"
+    },
+    {
+     "desc": "ANEL ORING 88X3,5MM PB COD.517018 NETZSCH",
+     "cod": "36228",
+     "qtd": 8.0,
+     "est": 5.0,
+     "ctrl": "Estoque",
+     "sit": "A solicitar"
+    }
+   ],
+   "url": "https://messigean18s-team.monday.com/boards/18440216812/pulses/13561953535"
   }
  ]
 }
