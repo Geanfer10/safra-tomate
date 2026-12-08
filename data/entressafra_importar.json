@@ -1,0 +1,7306 @@
+[
+{
+"g": "group_mm9v228",
+"n": "SONDA CLASSIFICAÇÃO DE TOMATES",
+"cv": {
+"text_mm9v7rsn": "CF01",
+"text_mm9vwhzr": "10.1",
+"text_mm9vzwqx": "CLASSIFICAÇÃO DE TOMATES",
+"color_mm9vfd4p": {
+"label": "Outros"
+},
+"text_mm9vd86r": "CLASSIFICAÇÃO",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9v228",
+"n": "COMPRESSOR DE AR COMPRIMIDO SONDA DE CLASSIFICAÇÃO",
+"cv": {
+"text_mm9v7rsn": "CF01",
+"text_mm9vwhzr": "10.2",
+"text_mm9vzwqx": "CLASSIFICAÇÃO DE TOMATES",
+"color_mm9vfd4p": {
+"label": "Outros"
+},
+"text_mm9vd86r": "CLASSIFICAÇÃO",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9vpxgt",
+"n": "BOMBA CIRCULAÇÃO HIDRICO",
+"cv": {
+"text_mm9v7rsn": "CC01",
+"text_mm9vwhzr": "10.21",
+"text_mm9vzwqx": "CALHA DE DESCARGA TOMATES",
+"color_mm9vfd4p": {
+"label": "Bomba"
+},
+"text_mm9vd86r": "HIDRICO",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9vpxgt",
+"n": "MOTOR ELÉTRICO DA BOMBA DE CIRCULAÇÃO DO HIDRICO",
+"cv": {
+"text_mm9v7rsn": "CC01",
+"text_mm9vwhzr": "10.22",
+"text_mm9vzwqx": "CALHA DE DESCARGA TOMATES",
+"color_mm9vfd4p": {
+"label": "Motor"
+},
+"text_mm9vd86r": "HIDRICO",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9vpxgt",
+"n": "BOMBA DRAGA 01 LIMPEZA",
+"cv": {
+"text_mm9v7rsn": "CC01",
+"text_mm9vwhzr": "10.23",
+"text_mm9vzwqx": "CALHA DE DESCARGA TOMATES",
+"color_mm9vfd4p": {
+"label": "Bomba"
+},
+"text_mm9vd86r": "HIDRICO",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9vpxgt",
+"n": "MOTOR ELÉTRICO BOMBA DRAGA 01 LIMPEZA",
+"cv": {
+"text_mm9v7rsn": "CC01",
+"text_mm9vwhzr": "10.24",
+"text_mm9vzwqx": "CALHA DE DESCARGA TOMATES",
+"color_mm9vfd4p": {
+"label": "Motor"
+},
+"text_mm9vd86r": "HIDRICO",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9vpxgt",
+"n": "BOMBA DRAGA 02 LIMPEZA",
+"cv": {
+"text_mm9v7rsn": "CC01",
+"text_mm9vwhzr": "10.25",
+"text_mm9vzwqx": "CALHA DE DESCARGA TOMATES",
+"color_mm9vfd4p": {
+"label": "Bomba"
+},
+"text_mm9vd86r": "HIDRICO",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9vpxgt",
+"n": "MOTOR ELÉTRICO BOMBA DRAGA 02LIMPEZA",
+"cv": {
+"text_mm9v7rsn": "CC01",
+"text_mm9vwhzr": "10.26",
+"text_mm9vzwqx": "CALHA DE DESCARGA TOMATES",
+"color_mm9vfd4p": {
+"label": "Motor"
+},
+"text_mm9vd86r": "HIDRICO",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9vpxgt",
+"n": "BOMBA DE ENVIO PARA O CANHÃO DE DESCARGA DE TOMATES 01",
+"cv": {
+"text_mm9v7rsn": "CD01",
+"text_mm9vwhzr": "10.17",
+"text_mm9vzwqx": "CANHÃO DE DESCARGA DE TOMATES 001",
+"color_mm9vfd4p": {
+"label": "Bomba"
+},
+"text_mm9vd86r": "HIDRICO",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9vpxgt",
+"n": "MOTOR ELÉTRICO DA BOMBA DE ENVIO PARA O CANHÃO DE DESCARGA DE TOMATES 01",
+"cv": {
+"text_mm9v7rsn": "CD01",
+"text_mm9vwhzr": "10.18",
+"text_mm9vzwqx": "CANHÃO DE DESCARGA DE TOMATES 001",
+"color_mm9vfd4p": {
+"label": "Motor"
+},
+"text_mm9vd86r": "HIDRICO",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9vpxgt",
+"n": "BOMBA DE ENVIO PARA O CANHÃO DE DESCARGA DE TOMATES 02",
+"cv": {
+"text_mm9v7rsn": "CD02",
+"text_mm9vwhzr": "10.19",
+"text_mm9vzwqx": "CANHÃO DE DESCARGA DE TOMATES 002",
+"color_mm9vfd4p": {
+"label": "Bomba"
+},
+"text_mm9vd86r": "HIDRICO",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9vpxgt",
+"n": "MOTOR ELÉTRICO DA BOMBA DE ENVIO PARA O CANHÃO DE DESCARGA DE TOMATES 02",
+"cv": {
+"text_mm9v7rsn": "CD02",
+"text_mm9vwhzr": "10.20",
+"text_mm9vzwqx": "CANHÃO DE DESCARGA DE TOMATES 002",
+"color_mm9vfd4p": {
+"label": "Motor"
+},
+"text_mm9vd86r": "HIDRICO",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9vpxgt",
+"n": "MOTOR ELÉTRICO SOPRADOR DA CAIXA PULMÃO DE DESCARGA",
+"cv": {
+"text_mm9v7rsn": "CM01",
+"text_mm9vwhzr": "10.46",
+"text_mm9vzwqx": "CAIXA PULMÃO DESCARGA TOMATE",
+"color_mm9vfd4p": {
+"label": "Motor"
+},
+"text_mm9vd86r": "HIDRICO",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9vpxgt",
+"n": "SOPRADOR DA CAIXA PULMÃO DE DESCARGA",
+"cv": {
+"text_mm9v7rsn": "CM01",
+"text_mm9vwhzr": "10.47",
+"text_mm9vzwqx": "CAIXA PULMÃO DESCARGA TOMATE",
+"color_mm9vfd4p": {
+"label": "Outros"
+},
+"text_mm9vd86r": "HIDRICO",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9vpxgt",
+"n": "COMPORTA PNEUMATICA DA CAIXA PULMÃO DE DESCARGA 01",
+"cv": {
+"text_mm9v7rsn": "CM01",
+"text_mm9vwhzr": "10.48",
+"text_mm9vzwqx": "CAIXA PULMÃO DESCARGA TOMATE",
+"color_mm9vfd4p": {
+"label": "Outros"
+},
+"text_mm9vd86r": "HIDRICO",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9vpxgt",
+"n": "COMPORTA PNEUMATICA DA CAIXA PULMÃO DE DESCARGA 02",
+"cv": {
+"text_mm9v7rsn": "CM01",
+"text_mm9vwhzr": "10.49",
+"text_mm9vzwqx": "CAIXA PULMÃO DESCARGA TOMATE",
+"color_mm9vfd4p": {
+"label": "Outros"
+},
+"text_mm9vd86r": "HIDRICO",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9vpxgt",
+"n": "REDUTOR DA COMPORTA DE DESCARGA DE TOMATES 01",
+"cv": {
+"text_mm9v7rsn": "CP01",
+"text_mm9vwhzr": "10.40",
+"text_mm9vzwqx": "COMPORTA DE DESCARGA DE TOMATES 001",
+"color_mm9vfd4p": {
+"label": "Redutor"
+},
+"text_mm9vd86r": "HIDRICO",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9vpxgt",
+"n": "MOTOR ELÉTRICO DO REDUTOR DA COMPORTA DE DESCARGA DE TOMATES 01",
+"cv": {
+"text_mm9v7rsn": "CP01",
+"text_mm9vwhzr": "10.41",
+"text_mm9vzwqx": "COMPORTA DE DESCARGA DE TOMATES 001",
+"color_mm9vfd4p": {
+"label": "Motor"
+},
+"text_mm9vd86r": "HIDRICO",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9vpxgt",
+"n": "FUSO DE ELEVAÇÃO DA COMPORTA DE TOMATES 01",
+"cv": {
+"text_mm9v7rsn": "CP01",
+"text_mm9vwhzr": "10.42",
+"text_mm9vzwqx": "COMPORTA DE DESCARGA DE TOMATES 001",
+"color_mm9vfd4p": {
+"label": "Outros"
+},
+"text_mm9vd86r": "HIDRICO",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9vpxgt",
+"n": "REDUTOR DA COMPORTA DE DESCARGA DE TOMATES 02",
+"cv": {
+"text_mm9v7rsn": "CP02",
+"text_mm9vwhzr": "10.43",
+"text_mm9vzwqx": "COMPORTA DE DESCARGA DE TOMATES 002",
+"color_mm9vfd4p": {
+"label": "Redutor"
+},
+"text_mm9vd86r": "HIDRICO",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9vpxgt",
+"n": "MOTOR ELÉTRICO DO REDUTOR DA COMPORTA DE DESCARGA DE TOMATES 02",
+"cv": {
+"text_mm9v7rsn": "CP02",
+"text_mm9vwhzr": "10.44",
+"text_mm9vzwqx": "COMPORTA DE DESCARGA DE TOMATES 002",
+"color_mm9vfd4p": {
+"label": "Motor"
+},
+"text_mm9vd86r": "HIDRICO",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9vpxgt",
+"n": "FUSO DE ELEVAÇÃO DA COMPORTA DE TOMATES 02",
+"cv": {
+"text_mm9v7rsn": "CP02",
+"text_mm9vwhzr": "10.45",
+"text_mm9vzwqx": "COMPORTA DE DESCARGA DE TOMATES 002",
+"color_mm9vfd4p": {
+"label": "Outros"
+},
+"text_mm9vd86r": "HIDRICO",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9vpxgt",
+"n": "REDUTOR ESTEIRA DE RESÍDUO HORIZONTAL",
+"cv": {
+"text_mm9v7rsn": "ES51",
+"text_mm9vwhzr": "10.3",
+"text_mm9vzwqx": "ESTEIRA DE RESÍDUO HORIZONTAL - PENEIRA ESTATICA",
+"color_mm9vfd4p": {
+"label": "Redutor"
+},
+"text_mm9vd86r": "HIDRICO",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9vpxgt",
+"n": "MOTOR ELÉTRICO REDUTOR DA ESTEIRA DE RESÍDUO HORIZONTAL",
+"cv": {
+"text_mm9v7rsn": "ES51",
+"text_mm9vwhzr": "10.4",
+"text_mm9vzwqx": "ESTEIRA DE RESÍDUO HORIZONTAL - PENEIRA ESTATICA",
+"color_mm9vfd4p": {
+"label": "Motor"
+},
+"text_mm9vd86r": "HIDRICO",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9vpxgt",
+"n": "MANCAL SUPERIOR LADO OPOSTO AO ACIONAMENTO",
+"cv": {
+"text_mm9v7rsn": "ES51",
+"text_mm9vwhzr": "10.5",
+"text_mm9vzwqx": "ESTEIRA DE RESÍDUO HORIZONTAL - PENEIRA ESTATICA",
+"color_mm9vfd4p": {
+"label": "Mancal"
+},
+"text_mm9vd86r": "HIDRICO",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9vpxgt",
+"n": "MANCAL INFERIOR LADO OPOSTO AO ACIONAMENTO",
+"cv": {
+"text_mm9v7rsn": "ES51",
+"text_mm9vwhzr": "10.6",
+"text_mm9vzwqx": "ESTEIRA DE RESÍDUO HORIZONTAL - PENEIRA ESTATICA",
+"color_mm9vfd4p": {
+"label": "Mancal"
+},
+"text_mm9vd86r": "HIDRICO",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9vpxgt",
+"n": "MANCAL SUPERIOR LADO ACIONAMENTO",
+"cv": {
+"text_mm9v7rsn": "ES51",
+"text_mm9vwhzr": "10.7",
+"text_mm9vzwqx": "ESTEIRA DE RESÍDUO HORIZONTAL - PENEIRA ESTATICA",
+"color_mm9vfd4p": {
+"label": "Mancal"
+},
+"text_mm9vd86r": "HIDRICO",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9vpxgt",
+"n": "MANCAL INFERIOR LADO ACIONAMENTO",
+"cv": {
+"text_mm9v7rsn": "ES51",
+"text_mm9vwhzr": "10.8",
+"text_mm9vzwqx": "ESTEIRA DE RESÍDUO HORIZONTAL - PENEIRA ESTATICA",
+"color_mm9vfd4p": {
+"label": "Mancal"
+},
+"text_mm9vd86r": "HIDRICO",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9vpxgt",
+"n": "RODAS DENTADAS",
+"cv": {
+"text_mm9v7rsn": "ES51",
+"text_mm9vwhzr": "10.9",
+"text_mm9vzwqx": "ESTEIRA DE RESÍDUO HORIZONTAL - PENEIRA ESTATICA",
+"color_mm9vfd4p": {
+"label": "Outros"
+},
+"text_mm9vd86r": "HIDRICO",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9vpxgt",
+"n": "REDUTOR ESTEIRA DE RESÍDUO HORIZONTAL",
+"cv": {
+"text_mm9v7rsn": "ES52",
+"text_mm9vwhzr": "10.10",
+"text_mm9vzwqx": "ESTEIRA DE RESÍDUO VERTICAL - PENEIRA ESTATICA",
+"color_mm9vfd4p": {
+"label": "Redutor"
+},
+"text_mm9vd86r": "HIDRICO",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9vpxgt",
+"n": "MOTOR ELÉTRICO REDUTOR DA ESTEIRA DE RESÍDUO HORIZONTAL",
+"cv": {
+"text_mm9v7rsn": "ES52",
+"text_mm9vwhzr": "10.11",
+"text_mm9vzwqx": "ESTEIRA DE RESÍDUO VERTICAL - PENEIRA ESTATICA",
+"color_mm9vfd4p": {
+"label": "Motor"
+},
+"text_mm9vd86r": "HIDRICO",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9vpxgt",
+"n": "MANCAL SUPERIOR LADO OPOSTO AO ACIONAMENTO",
+"cv": {
+"text_mm9v7rsn": "ES52",
+"text_mm9vwhzr": "10.12",
+"text_mm9vzwqx": "ESTEIRA DE RESÍDUO VERTICAL - PENEIRA ESTATICA",
+"color_mm9vfd4p": {
+"label": "Mancal"
+},
+"text_mm9vd86r": "HIDRICO",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9vpxgt",
+"n": "MANCAL INFERIOR LADO OPOSTO AO ACIONAMENTO",
+"cv": {
+"text_mm9v7rsn": "ES52",
+"text_mm9vwhzr": "10.13",
+"text_mm9vzwqx": "ESTEIRA DE RESÍDUO VERTICAL - PENEIRA ESTATICA",
+"color_mm9vfd4p": {
+"label": "Mancal"
+},
+"text_mm9vd86r": "HIDRICO",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9vpxgt",
+"n": "MANCAL SUPERIOR LADO ACIONAMENTO",
+"cv": {
+"text_mm9v7rsn": "ES52",
+"text_mm9vwhzr": "10.14",
+"text_mm9vzwqx": "ESTEIRA DE RESÍDUO VERTICAL - PENEIRA ESTATICA",
+"color_mm9vfd4p": {
+"label": "Mancal"
+},
+"text_mm9vd86r": "HIDRICO",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9vpxgt",
+"n": "MANCAL INFERIOR LADO ACIONAMENTO",
+"cv": {
+"text_mm9v7rsn": "ES52",
+"text_mm9vwhzr": "10.15",
+"text_mm9vzwqx": "ESTEIRA DE RESÍDUO VERTICAL - PENEIRA ESTATICA",
+"color_mm9vfd4p": {
+"label": "Mancal"
+},
+"text_mm9vd86r": "HIDRICO",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9vpxgt",
+"n": "RODAS DENTADAS",
+"cv": {
+"text_mm9v7rsn": "ES52",
+"text_mm9vwhzr": "10.16",
+"text_mm9vzwqx": "ESTEIRA DE RESÍDUO VERTICAL - PENEIRA ESTATICA",
+"color_mm9vfd4p": {
+"label": "Outros"
+},
+"text_mm9vd86r": "HIDRICO",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9vpxgt",
+"n": "REDUTOR ESTEIRA CATA PEDRA",
+"cv": {
+"text_mm9v7rsn": "ES53",
+"text_mm9vwhzr": "10.30",
+"text_mm9vzwqx": "ESTEIRA CATA PEDRA",
+"color_mm9vfd4p": {
+"label": "Redutor"
+},
+"text_mm9vd86r": "HIDRICO",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9vpxgt",
+"n": "MOTOR ELÉTRICO REDUTOR DA ESTEIRA CATA PEDRA",
+"cv": {
+"text_mm9v7rsn": "ES53",
+"text_mm9vwhzr": "10.31",
+"text_mm9vzwqx": "ESTEIRA CATA PEDRA",
+"color_mm9vfd4p": {
+"label": "Motor"
+},
+"text_mm9vd86r": "HIDRICO",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9vpxgt",
+"n": "MANCAL SUPERIOR LADO OPOSTO AO ACIONAMENTO",
+"cv": {
+"text_mm9v7rsn": "ES53",
+"text_mm9vwhzr": "10.32",
+"text_mm9vzwqx": "ESTEIRA CATA PEDRA",
+"color_mm9vfd4p": {
+"label": "Mancal"
+},
+"text_mm9vd86r": "HIDRICO",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9vpxgt",
+"n": "MANCAL INFERIOR LADO OPOSTO AO ACIONAMENTO",
+"cv": {
+"text_mm9v7rsn": "ES53",
+"text_mm9vwhzr": "10.33",
+"text_mm9vzwqx": "ESTEIRA CATA PEDRA",
+"color_mm9vfd4p": {
+"label": "Mancal"
+},
+"text_mm9vd86r": "HIDRICO",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9vpxgt",
+"n": "MANCAL SUPERIOR LADO ACIONAMENTO",
+"cv": {
+"text_mm9v7rsn": "ES53",
+"text_mm9vwhzr": "10.34",
+"text_mm9vzwqx": "ESTEIRA CATA PEDRA",
+"color_mm9vfd4p": {
+"label": "Mancal"
+},
+"text_mm9vd86r": "HIDRICO",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9vpxgt",
+"n": "MANCAL INFERIOR LADO ACIONAMENTO",
+"cv": {
+"text_mm9v7rsn": "ES53",
+"text_mm9vwhzr": "10.35",
+"text_mm9vzwqx": "ESTEIRA CATA PEDRA",
+"color_mm9vfd4p": {
+"label": "Mancal"
+},
+"text_mm9vd86r": "HIDRICO",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9vpxgt",
+"n": "RODAS DENTADAS",
+"cv": {
+"text_mm9v7rsn": "ES53",
+"text_mm9vwhzr": "10.36",
+"text_mm9vzwqx": "ESTEIRA CATA PEDRA",
+"color_mm9vfd4p": {
+"label": "Outros"
+},
+"text_mm9vd86r": "HIDRICO",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9vpxgt",
+"n": "ESTICADOR TIPO TAMBOR",
+"cv": {
+"text_mm9v7rsn": "ES53",
+"text_mm9vwhzr": "10.37",
+"text_mm9vzwqx": "ESTEIRA CATA PEDRA",
+"color_mm9vfd4p": {
+"label": "Outros"
+},
+"text_mm9vd86r": "HIDRICO",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9vpxgt",
+"n": "SOPRADOR ESTEIRA CATA PEDRA",
+"cv": {
+"text_mm9v7rsn": "ES53",
+"text_mm9vwhzr": "10.38",
+"text_mm9vzwqx": "ESTEIRA CATA PEDRA",
+"color_mm9vfd4p": {
+"label": "Outros"
+},
+"text_mm9vd86r": "HIDRICO",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9vpxgt",
+"n": "MOTOR ELÉTRICO SOPRADOR ESTEIRA CATA PEDRA",
+"cv": {
+"text_mm9v7rsn": "ES53",
+"text_mm9vwhzr": "10.39",
+"text_mm9vzwqx": "ESTEIRA CATA PEDRA",
+"color_mm9vfd4p": {
+"label": "Motor"
+},
+"text_mm9vd86r": "HIDRICO",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9vpxgt",
+"n": "PONTE ROLANTE HIDRICO",
+"cv": {
+"text_mm9v7rsn": "PC01",
+"text_mm9vwhzr": "10.27",
+"text_mm9vzwqx": "PISCINA DECANTAÇÃO 01 02 03",
+"color_mm9vfd4p": {
+"label": "Outros"
+},
+"text_mm9vd86r": "HIDRICO",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9vpxgt",
+"n": "TALHA ELÉTRICA HIDRICO",
+"cv": {
+"text_mm9v7rsn": "PC01",
+"text_mm9vwhzr": "10.28",
+"text_mm9vzwqx": "PISCINA DECANTAÇÃO 01 02 03",
+"color_mm9vfd4p": {
+"label": "Outros"
+},
+"text_mm9vd86r": "HIDRICO",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9vpxgt",
+"n": "BOMBA SAPO HIDRICO",
+"cv": {
+"text_mm9v7rsn": "PC01",
+"text_mm9vwhzr": "10.29",
+"text_mm9vzwqx": "PISCINA DECANTAÇÃO 01 02 03",
+"color_mm9vfd4p": {
+"label": "Bomba"
+},
+"text_mm9vd86r": "HIDRICO",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9v5f4y",
+"n": "COMPORTA PNEUMATICA DA ESTEIRA DE SELEÇÃO 001",
+"cv": {
+"text_mm9v7rsn": "ES54",
+"text_mm9vwhzr": "10.50",
+"text_mm9vzwqx": "ESTEIRA DE SELEÇÃO DE TOMATES 001",
+"color_mm9vfd4p": {
+"label": "Outros"
+},
+"text_mm9vd86r": "SELEÇÃO 01",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9v5f4y",
+"n": "REDUTOR ESTEIRA DE SELEÇÃO DE TOMATES 001",
+"cv": {
+"text_mm9v7rsn": "ES54",
+"text_mm9vwhzr": "10.51",
+"text_mm9vzwqx": "ESTEIRA DE SELEÇÃO DE TOMATES 001",
+"color_mm9vfd4p": {
+"label": "Redutor"
+},
+"text_mm9vd86r": "SELEÇÃO 01",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9v5f4y",
+"n": "MOTOR ELÉTRICO REDUTOR ESTEIRA DE SELEÇÃO DE TOMATES 001",
+"cv": {
+"text_mm9v7rsn": "ES54",
+"text_mm9vwhzr": "10.52",
+"text_mm9vzwqx": "ESTEIRA DE SELEÇÃO DE TOMATES 001",
+"color_mm9vfd4p": {
+"label": "Motor"
+},
+"text_mm9vd86r": "SELEÇÃO 01",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9v5f4y",
+"n": "MANCAL SUPERIOR LADO OPOSTO AO ACIONAMENTO",
+"cv": {
+"text_mm9v7rsn": "ES54",
+"text_mm9vwhzr": "10.53",
+"text_mm9vzwqx": "ESTEIRA DE SELEÇÃO DE TOMATES 001",
+"color_mm9vfd4p": {
+"label": "Mancal"
+},
+"text_mm9vd86r": "SELEÇÃO 01",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9v5f4y",
+"n": "MANCAL INFERIOR LADO OPOSTO AO ACIONAMENTO",
+"cv": {
+"text_mm9v7rsn": "ES54",
+"text_mm9vwhzr": "10.54",
+"text_mm9vzwqx": "ESTEIRA DE SELEÇÃO DE TOMATES 001",
+"color_mm9vfd4p": {
+"label": "Mancal"
+},
+"text_mm9vd86r": "SELEÇÃO 01",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9v5f4y",
+"n": "MANCAL SUPERIOR LADO ACIONAMENTO",
+"cv": {
+"text_mm9v7rsn": "ES54",
+"text_mm9vwhzr": "10.55",
+"text_mm9vzwqx": "ESTEIRA DE SELEÇÃO DE TOMATES 001",
+"color_mm9vfd4p": {
+"label": "Mancal"
+},
+"text_mm9vd86r": "SELEÇÃO 01",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9v5f4y",
+"n": "MANCAL INFERIOR LADO ACIONAMENTO",
+"cv": {
+"text_mm9v7rsn": "ES54",
+"text_mm9vwhzr": "10.56",
+"text_mm9vzwqx": "ESTEIRA DE SELEÇÃO DE TOMATES 001",
+"color_mm9vfd4p": {
+"label": "Mancal"
+},
+"text_mm9vd86r": "SELEÇÃO 01",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9v5f4y",
+"n": "RODAS DENTADAS",
+"cv": {
+"text_mm9v7rsn": "ES54",
+"text_mm9vwhzr": "10.57",
+"text_mm9vzwqx": "ESTEIRA DE SELEÇÃO DE TOMATES 001",
+"color_mm9vfd4p": {
+"label": "Outros"
+},
+"text_mm9vd86r": "SELEÇÃO 01",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9v5f4y",
+"n": "COMPORTA MANUAL FIXA",
+"cv": {
+"text_mm9v7rsn": "ES54",
+"text_mm9vwhzr": "10.58",
+"text_mm9vzwqx": "ESTEIRA DE SELEÇÃO DE TOMATES 001",
+"color_mm9vfd4p": {
+"label": "Outros"
+},
+"text_mm9vd86r": "SELEÇÃO 01",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9v5f4y",
+"n": "BOMBA TRAMONHA NM100",
+"cv": {
+"text_mm9v7rsn": "ES54",
+"text_mm9vwhzr": "10.59",
+"text_mm9vzwqx": "ESTEIRA DE SELEÇÃO DE TOMATES 001",
+"color_mm9vfd4p": {
+"label": "Bomba"
+},
+"text_mm9vd86r": "SELEÇÃO 01",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9v5f4y",
+"n": "MOTOR ELÉTRICO BOMBA DA TRAMONHA ESTEIRA DE SELEÇÃO 001",
+"cv": {
+"text_mm9v7rsn": "ES54",
+"text_mm9vwhzr": "10.60",
+"text_mm9vzwqx": "ESTEIRA DE SELEÇÃO DE TOMATES 001",
+"color_mm9vfd4p": {
+"label": "Motor"
+},
+"text_mm9vd86r": "SELEÇÃO 01",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9v5f4y",
+"n": "REDUTOR DA BOMBA DA TRAMONHA ESTEIRA DE SELEÇÃO 001",
+"cv": {
+"text_mm9v7rsn": "ES54",
+"text_mm9vwhzr": "10.61",
+"text_mm9vzwqx": "ESTEIRA DE SELEÇÃO DE TOMATES 001",
+"color_mm9vfd4p": {
+"label": "Redutor"
+},
+"text_mm9vd86r": "SELEÇÃO 01",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9v5f4y",
+"n": "BOMBA DOSADORA DE CLORO",
+"cv": {
+"text_mm9v7rsn": "ES54",
+"text_mm9vwhzr": "10.62",
+"text_mm9vzwqx": "ESTEIRA DE SELEÇÃO DE TOMATES 001",
+"color_mm9vfd4p": {
+"label": "Bomba"
+},
+"text_mm9vd86r": "SELEÇÃO 01",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9v5f4y",
+"n": "TANQUE DESAGUADOR",
+"cv": {
+"text_mm9v7rsn": "ES54",
+"text_mm9vwhzr": "10.63",
+"text_mm9vzwqx": "ESTEIRA DE SELEÇÃO DE TOMATES 001",
+"color_mm9vfd4p": {
+"label": "Outros"
+},
+"text_mm9vd86r": "SELEÇÃO 01",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9v5f4y",
+"n": "SENSOR DE NIVEL",
+"cv": {
+"text_mm9v7rsn": "ES54",
+"text_mm9vwhzr": "10.64",
+"text_mm9vzwqx": "ESTEIRA DE SELEÇÃO DE TOMATES 001",
+"color_mm9vfd4p": {
+"label": "Outros"
+},
+"text_mm9vd86r": "SELEÇÃO 01",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9v5f4y",
+"n": "BOMBA DE DESENVASE ESTEIRA DE SELEÇÃO 01",
+"cv": {
+"text_mm9v7rsn": "ES54",
+"text_mm9vwhzr": "10.65",
+"text_mm9vzwqx": "ESTEIRA DE SELEÇÃO DE TOMATES 001",
+"color_mm9vfd4p": {
+"label": "Bomba"
+},
+"text_mm9vd86r": "SELEÇÃO 01",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9v5f4y",
+"n": "MOTOR DA BOMBA DE DESENVASE DA ESTEIRA DE SELEÇÃO 01",
+"cv": {
+"text_mm9v7rsn": "ES54",
+"text_mm9vwhzr": "10.66",
+"text_mm9vzwqx": "ESTEIRA DE SELEÇÃO DE TOMATES 001",
+"color_mm9vfd4p": {
+"label": "Motor"
+},
+"text_mm9vd86r": "SELEÇÃO 01",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9v5f4y",
+"n": "BOMBA DE LIMPEZA ESTEIRAS DE SELEÇÃO",
+"cv": {
+"text_mm9v7rsn": "ES54",
+"text_mm9vwhzr": "10.67",
+"text_mm9vzwqx": "ESTEIRA DE SELEÇÃO DE TOMATES 001",
+"color_mm9vfd4p": {
+"label": "Bomba"
+},
+"text_mm9vd86r": "SELEÇÃO 01",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9v5f4y",
+"n": "MOTOR ELÉTRICO BOMBA DE LIMPEZA ESTEIRAS DE SELEÇÃO",
+"cv": {
+"text_mm9v7rsn": "ES54",
+"text_mm9vwhzr": "10.68",
+"text_mm9vzwqx": "ESTEIRA DE SELEÇÃO DE TOMATES 001",
+"color_mm9vfd4p": {
+"label": "Motor"
+},
+"text_mm9vd86r": "SELEÇÃO 01",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9v5f4y",
+"n": "COMPORTA PNEUMATICA DA ESTEIRA DE SELEÇÃO 002",
+"cv": {
+"text_mm9v7rsn": "ES55",
+"text_mm9vwhzr": "10.69",
+"text_mm9vzwqx": "ESTEIRA DE SELEÇÃO DE TOMATES 002",
+"color_mm9vfd4p": {
+"label": "Outros"
+},
+"text_mm9vd86r": "SELEÇÃO 02",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9v5f4y",
+"n": "REDUTOR ESTEIRA DE SELEÇÃO DE TOMATES 002",
+"cv": {
+"text_mm9v7rsn": "ES55",
+"text_mm9vwhzr": "10.70",
+"text_mm9vzwqx": "ESTEIRA DE SELEÇÃO DE TOMATES 002",
+"color_mm9vfd4p": {
+"label": "Redutor"
+},
+"text_mm9vd86r": "SELEÇÃO 02",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9v5f4y",
+"n": "MOTOR ELÉTRICO REDUTOR ESTEIRA DE SELEÇÃO DE TOMATES 002",
+"cv": {
+"text_mm9v7rsn": "ES55",
+"text_mm9vwhzr": "10.71",
+"text_mm9vzwqx": "ESTEIRA DE SELEÇÃO DE TOMATES 002",
+"color_mm9vfd4p": {
+"label": "Motor"
+},
+"text_mm9vd86r": "SELEÇÃO 02",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9v5f4y",
+"n": "MANCAL SUPERIOR LADO OPOSTO AO ACIONAMENTO",
+"cv": {
+"text_mm9v7rsn": "ES55",
+"text_mm9vwhzr": "10.72",
+"text_mm9vzwqx": "ESTEIRA DE SELEÇÃO DE TOMATES 002",
+"color_mm9vfd4p": {
+"label": "Mancal"
+},
+"text_mm9vd86r": "SELEÇÃO 02",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9v5f4y",
+"n": "MANCAL INFERIOR LADO OPOSTO AO ACIONAMENTO",
+"cv": {
+"text_mm9v7rsn": "ES55",
+"text_mm9vwhzr": "10.73",
+"text_mm9vzwqx": "ESTEIRA DE SELEÇÃO DE TOMATES 002",
+"color_mm9vfd4p": {
+"label": "Mancal"
+},
+"text_mm9vd86r": "SELEÇÃO 02",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9v5f4y",
+"n": "MANCAL SUPERIOR LADO ACIONAMENTO",
+"cv": {
+"text_mm9v7rsn": "ES55",
+"text_mm9vwhzr": "10.74",
+"text_mm9vzwqx": "ESTEIRA DE SELEÇÃO DE TOMATES 002",
+"color_mm9vfd4p": {
+"label": "Mancal"
+},
+"text_mm9vd86r": "SELEÇÃO 02",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9v5f4y",
+"n": "MANCAL INFERIOR LADO ACIONAMENTO",
+"cv": {
+"text_mm9v7rsn": "ES55",
+"text_mm9vwhzr": "10.75",
+"text_mm9vzwqx": "ESTEIRA DE SELEÇÃO DE TOMATES 002",
+"color_mm9vfd4p": {
+"label": "Mancal"
+},
+"text_mm9vd86r": "SELEÇÃO 02",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9v5f4y",
+"n": "RODAS DENTADAS",
+"cv": {
+"text_mm9v7rsn": "ES55",
+"text_mm9vwhzr": "10.76",
+"text_mm9vzwqx": "ESTEIRA DE SELEÇÃO DE TOMATES 002",
+"color_mm9vfd4p": {
+"label": "Outros"
+},
+"text_mm9vd86r": "SELEÇÃO 02",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9v5f4y",
+"n": "COMPORTA MANUAL FIXA",
+"cv": {
+"text_mm9v7rsn": "ES55",
+"text_mm9vwhzr": "10.77",
+"text_mm9vzwqx": "ESTEIRA DE SELEÇÃO DE TOMATES 002",
+"color_mm9vfd4p": {
+"label": "Outros"
+},
+"text_mm9vd86r": "SELEÇÃO 02",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9v5f4y",
+"n": "BOMBA TRAMONHA NM100",
+"cv": {
+"text_mm9v7rsn": "ES55",
+"text_mm9vwhzr": "10.78",
+"text_mm9vzwqx": "ESTEIRA DE SELEÇÃO DE TOMATES 002",
+"color_mm9vfd4p": {
+"label": "Bomba"
+},
+"text_mm9vd86r": "SELEÇÃO 02",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9v5f4y",
+"n": "MOTOR ELÉTRICO BOMBA DA TRAMONHA ESTEIRA DE SELEÇÃO 002",
+"cv": {
+"text_mm9v7rsn": "ES55",
+"text_mm9vwhzr": "10.79",
+"text_mm9vzwqx": "ESTEIRA DE SELEÇÃO DE TOMATES 002",
+"color_mm9vfd4p": {
+"label": "Motor"
+},
+"text_mm9vd86r": "SELEÇÃO 02",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9v5f4y",
+"n": "REDUTOR DA BOMBA DA TRAMONHA ESTEIRA DE SELEÇÃO 002",
+"cv": {
+"text_mm9v7rsn": "ES55",
+"text_mm9vwhzr": "10.80",
+"text_mm9vzwqx": "ESTEIRA DE SELEÇÃO DE TOMATES 002",
+"color_mm9vfd4p": {
+"label": "Redutor"
+},
+"text_mm9vd86r": "SELEÇÃO 02",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9v5f4y",
+"n": "BOMBA DOSADORA DE CLORO",
+"cv": {
+"text_mm9v7rsn": "ES55",
+"text_mm9vwhzr": "10.81",
+"text_mm9vzwqx": "ESTEIRA DE SELEÇÃO DE TOMATES 002",
+"color_mm9vfd4p": {
+"label": "Bomba"
+},
+"text_mm9vd86r": "SELEÇÃO 02",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9v5f4y",
+"n": "TANQUE DESAGUADOR",
+"cv": {
+"text_mm9v7rsn": "ES55",
+"text_mm9vwhzr": "10.82",
+"text_mm9vzwqx": "ESTEIRA DE SELEÇÃO DE TOMATES 002",
+"color_mm9vfd4p": {
+"label": "Outros"
+},
+"text_mm9vd86r": "SELEÇÃO 02",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9v5f4y",
+"n": "SENSOR DE NIVEL",
+"cv": {
+"text_mm9v7rsn": "ES55",
+"text_mm9vwhzr": "10.83",
+"text_mm9vzwqx": "ESTEIRA DE SELEÇÃO DE TOMATES 002",
+"color_mm9vfd4p": {
+"label": "Outros"
+},
+"text_mm9vd86r": "SELEÇÃO 02",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9v6gbg",
+"n": "BOMBA DE EXTRAÇÃO CONCENTRADOR TROPICAL",
+"cv": {
+"text_mm9v7rsn": "CR01",
+"text_mm9vwhzr": "10154",
+"text_mm9vzwqx": "CONCENTRADOR TROPICAL",
+"color_mm9vfd4p": {
+"label": "Bomba"
+},
+"text_mm9vd86r": "TROPICAL",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9v6gbg",
+"n": "MOTOR ELÉTRICO BOMBA DE EXTRAÇÃO CONCENTRADOR TROPICAL",
+"cv": {
+"text_mm9v7rsn": "CR01",
+"text_mm9vwhzr": "10155",
+"text_mm9vzwqx": "CONCENTRADOR TROPICAL",
+"color_mm9vfd4p": {
+"label": "Motor"
+},
+"text_mm9vd86r": "TROPICAL",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9v6gbg",
+"n": "BOMBA DE CIRCULAÇÃO 1° EFEITO CONCENTRADOR TROPICAL",
+"cv": {
+"text_mm9v7rsn": "CR01",
+"text_mm9vwhzr": "10156",
+"text_mm9vzwqx": "CONCENTRADOR TROPICAL",
+"color_mm9vfd4p": {
+"label": "Bomba"
+},
+"text_mm9vd86r": "TROPICAL",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9v6gbg",
+"n": "MOTOR ELÉTRICO BOMBA DE CIRCULAÇÃO 1° EFEITO CONCENTRADOR TROPICAL",
+"cv": {
+"text_mm9v7rsn": "CR01",
+"text_mm9vwhzr": "10157",
+"text_mm9vzwqx": "CONCENTRADOR TROPICAL",
+"color_mm9vfd4p": {
+"label": "Motor"
+},
+"text_mm9vd86r": "TROPICAL",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9v6gbg",
+"n": "BOMBA DE CIRCULAÇÃO 2° EFEITO CONCENTRADOR TROPICAL",
+"cv": {
+"text_mm9v7rsn": "CR01",
+"text_mm9vwhzr": "10158",
+"text_mm9vzwqx": "CONCENTRADOR TROPICAL",
+"color_mm9vfd4p": {
+"label": "Bomba"
+},
+"text_mm9vd86r": "TROPICAL",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9v6gbg",
+"n": "MOTOR ELÉTRICO BOMBA DE CIRCULAÇÃO 2° EFEITO CONCENTRADOR TROPICAL",
+"cv": {
+"text_mm9v7rsn": "CR01",
+"text_mm9vwhzr": "10159",
+"text_mm9vzwqx": "CONCENTRADOR TROPICAL",
+"color_mm9vfd4p": {
+"label": "Motor"
+},
+"text_mm9vd86r": "TROPICAL",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9v6gbg",
+"n": "BOMBA DE CIRCULAÇÃO 3° EFEITO CONCENTRADOR TROPICAL",
+"cv": {
+"text_mm9v7rsn": "CR01",
+"text_mm9vwhzr": "10160",
+"text_mm9vzwqx": "CONCENTRADOR TROPICAL",
+"color_mm9vfd4p": {
+"label": "Bomba"
+},
+"text_mm9vd86r": "TROPICAL",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9v6gbg",
+"n": "MOTOR ELÉTRICO BOMBA DE CIRCULAÇÃO 3° EFEITO CONCENTRADOR TROPICAL",
+"cv": {
+"text_mm9v7rsn": "CR01",
+"text_mm9vwhzr": "10161",
+"text_mm9vzwqx": "CONCENTRADOR TROPICAL",
+"color_mm9vfd4p": {
+"label": "Motor"
+},
+"text_mm9vd86r": "TROPICAL",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9v6gbg",
+"n": "VÁLVULA DE SEGURANÇA CONCENTRADOR TROPICAL",
+"cv": {
+"text_mm9v7rsn": "CR01",
+"text_mm9vwhzr": "10162",
+"text_mm9vzwqx": "CONCENTRADOR TROPICAL",
+"color_mm9vfd4p": {
+"label": "Válvula"
+},
+"text_mm9vd86r": "TROPICAL",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9v6gbg",
+"n": "VÁLVULA DE ENTRADA DE VAPOR 1° FEIXE 1° EFEITO CONCENTRADOR TROPICAL",
+"cv": {
+"text_mm9v7rsn": "CR01",
+"text_mm9vwhzr": "10163",
+"text_mm9vzwqx": "CONCENTRADOR TROPICAL",
+"color_mm9vfd4p": {
+"label": "Válvula"
+},
+"text_mm9vd86r": "TROPICAL",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9v6gbg",
+"n": "VÁLVULA DE ENTRADA DE VAPOR 2° FEIXE 1° EFEITO CONCENTRADOR TROPICAL",
+"cv": {
+"text_mm9v7rsn": "CR01",
+"text_mm9vwhzr": "10164",
+"text_mm9vzwqx": "CONCENTRADOR TROPICAL",
+"color_mm9vfd4p": {
+"label": "Válvula"
+},
+"text_mm9vd86r": "TROPICAL",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9v6gbg",
+"n": "VÁLVULA DE SEGURANÇA 01 DA TUBULAÇÃO DE ENTRADA DE VAPOR",
+"cv": {
+"text_mm9v7rsn": "CR01",
+"text_mm9vwhzr": "10165",
+"text_mm9vzwqx": "CONCENTRADOR TROPICAL",
+"color_mm9vfd4p": {
+"label": "Válvula"
+},
+"text_mm9vd86r": "TROPICAL",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9v6gbg",
+"n": "VÁLVULA DE SEGURANÇA 02 DA TUBULAÇÃO DE ENTRADA DE VAPOR",
+"cv": {
+"text_mm9v7rsn": "CR01",
+"text_mm9vwhzr": "10166",
+"text_mm9vzwqx": "CONCENTRADOR TROPICAL",
+"color_mm9vfd4p": {
+"label": "Válvula"
+},
+"text_mm9vd86r": "TROPICAL",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9v6gbg",
+"n": "VÁLVULA MANUAL DE ENTRADA PRINCIPAL DE VAPOR CONCENTRADOR TROPICAL",
+"cv": {
+"text_mm9v7rsn": "CR01",
+"text_mm9vwhzr": "10167",
+"text_mm9vzwqx": "CONCENTRADOR TROPICAL",
+"color_mm9vfd4p": {
+"label": "Válvula"
+},
+"text_mm9vd86r": "TROPICAL",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9v6gbg",
+"n": "VÁLVULA MODULADORA DE VAPOR ENTRADA PRINCIPAL DE VAPOR CONCENTRADOR TROPICAL",
+"cv": {
+"text_mm9v7rsn": "CR01",
+"text_mm9vwhzr": "10168",
+"text_mm9vzwqx": "CONCENTRADOR TROPICAL",
+"color_mm9vfd4p": {
+"label": "Válvula"
+},
+"text_mm9vd86r": "TROPICAL",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9v6gbg",
+"n": "VÁLVULA BYPASS DE VAPOR PRINCIPAL CONCENTRADOR TROPICAL",
+"cv": {
+"text_mm9v7rsn": "CR01",
+"text_mm9vwhzr": "10169",
+"text_mm9vzwqx": "CONCENTRADOR TROPICAL",
+"color_mm9vfd4p": {
+"label": "Válvula"
+},
+"text_mm9vd86r": "TROPICAL",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9v6gbg",
+"n": "BOMBA DE VÁCUO 01 CONCENTRADOR TROPICAL",
+"cv": {
+"text_mm9v7rsn": "CR01",
+"text_mm9vwhzr": "10170",
+"text_mm9vzwqx": "CONCENTRADOR TROPICAL",
+"color_mm9vfd4p": {
+"label": "Bomba"
+},
+"text_mm9vd86r": "TROPICAL",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9v6gbg",
+"n": "MOTOR ELÉTRICO BOMBA DE VÁCUO 01 CONCENTRADOR TROPICAL",
+"cv": {
+"text_mm9v7rsn": "CR01",
+"text_mm9vwhzr": "10171",
+"text_mm9vzwqx": "CONCENTRADOR TROPICAL",
+"color_mm9vfd4p": {
+"label": "Motor"
+},
+"text_mm9vd86r": "TROPICAL",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9v6gbg",
+"n": "BOMBA DE VÁCUO 02 CONCENTRADOR TROPICAL",
+"cv": {
+"text_mm9v7rsn": "CR01",
+"text_mm9vwhzr": "10172",
+"text_mm9vzwqx": "CONCENTRADOR TROPICAL",
+"color_mm9vfd4p": {
+"label": "Bomba"
+},
+"text_mm9vd86r": "TROPICAL",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9v6gbg",
+"n": "MOTOR ELÉTRICO BOMBA DE VÁCUO 02 CONCENTRADOR TROPICAL",
+"cv": {
+"text_mm9v7rsn": "CR01",
+"text_mm9vwhzr": "10173",
+"text_mm9vzwqx": "CONCENTRADOR TROPICAL",
+"color_mm9vfd4p": {
+"label": "Motor"
+},
+"text_mm9vd86r": "TROPICAL",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9v6gbg",
+"n": "VÁLVULA CONTROLADORA DE ENTRADA DE ÁGUA DA COLUNA DE VÁCUO CONCENTRADOR TROPICAL",
+"cv": {
+"text_mm9v7rsn": "CR01",
+"text_mm9vwhzr": "10174",
+"text_mm9vzwqx": "CONCENTRADOR TROPICAL",
+"color_mm9vfd4p": {
+"label": "Válvula"
+},
+"text_mm9vd86r": "TROPICAL",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9v6gbg",
+"n": "VÁLVULA MANUAL DE ENTRADA DE ÁGUA DA COLUNA DE VÁCUO CONCENTRADOR TROPICAL",
+"cv": {
+"text_mm9v7rsn": "CR01",
+"text_mm9vwhzr": "10175",
+"text_mm9vzwqx": "CONCENTRADOR TROPICAL",
+"color_mm9vfd4p": {
+"label": "Válvula"
+},
+"text_mm9vd86r": "TROPICAL",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9v6gbg",
+"n": "COLUNA DE VÁCUO CONCENTRADOR TROPICAL",
+"cv": {
+"text_mm9v7rsn": "CR01",
+"text_mm9vwhzr": "10176",
+"text_mm9vzwqx": "CONCENTRADOR TROPICAL",
+"color_mm9vfd4p": {
+"label": "Outros"
+},
+"text_mm9vd86r": "TROPICAL",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9v6gbg",
+"n": "BOMBA DE EXTRAÇÃO DE ÁGUA DA COLUNA DE VÁCUO CONCENTRADOR TROPICAL",
+"cv": {
+"text_mm9v7rsn": "CR01",
+"text_mm9vwhzr": "10177",
+"text_mm9vzwqx": "CONCENTRADOR TROPICAL",
+"color_mm9vfd4p": {
+"label": "Bomba"
+},
+"text_mm9vd86r": "TROPICAL",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9v6gbg",
+"n": "MOTOR ELÉTRICO BOMBA DE EXTRAÇÃO  DE ÁGUA DA COLUNA DE VÁCUO CONCENTRADOR TROPICAL",
+"cv": {
+"text_mm9v7rsn": "CR01",
+"text_mm9vwhzr": "10178",
+"text_mm9vzwqx": "CONCENTRADOR TROPICAL",
+"color_mm9vfd4p": {
+"label": "Motor"
+},
+"text_mm9vd86r": "TROPICAL",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9v6gbg",
+"n": "VÁLVULA DE SAIDA DE ÁGUA DA COLUNA DE VÁCUO CONCENTRADOR TROPICAL",
+"cv": {
+"text_mm9v7rsn": "CR01",
+"text_mm9vwhzr": "10179",
+"text_mm9vzwqx": "CONCENTRADOR TROPICAL",
+"color_mm9vfd4p": {
+"label": "Válvula"
+},
+"text_mm9vd86r": "TROPICAL",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9v6gbg",
+"n": "VÁLVULA REDUTORA DE PRESSÃO DE VAPOR CONCENTRADOR TROPICAL",
+"cv": {
+"text_mm9v7rsn": "CR01",
+"text_mm9vwhzr": "10180",
+"text_mm9vzwqx": "CONCENTRADOR TROPICAL",
+"color_mm9vfd4p": {
+"label": "Válvula"
+},
+"text_mm9vd86r": "TROPICAL",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9v6gbg",
+"n": "VÁLVULA DE VAPOR (INICIO LINHA TROPICAL)",
+"cv": {
+"text_mm9v7rsn": "CR01",
+"text_mm9vwhzr": "10181",
+"text_mm9vzwqx": "CONCENTRADOR TROPICAL",
+"color_mm9vfd4p": {
+"label": "Válvula"
+},
+"text_mm9vd86r": "TROPICAL",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9v6gbg",
+"n": "VÁLVULA ATUADORA 1° EFEITO TROPICAL",
+"cv": {
+"text_mm9v7rsn": "CR01",
+"text_mm9vwhzr": "10182",
+"text_mm9vzwqx": "CONCENTRADOR TROPICAL",
+"color_mm9vfd4p": {
+"label": "Válvula"
+},
+"text_mm9vd86r": "TROPICAL",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9v6gbg",
+"n": "VÁLVULA ATUADORA 2° EFEITO TROPICAL",
+"cv": {
+"text_mm9v7rsn": "CR01",
+"text_mm9vwhzr": "10183",
+"text_mm9vzwqx": "CONCENTRADOR TROPICAL",
+"color_mm9vfd4p": {
+"label": "Válvula"
+},
+"text_mm9vd86r": "TROPICAL",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9v6gbg",
+"n": "VÁLVULA ATUADORA 3° EFEITO TROPICAL",
+"cv": {
+"text_mm9v7rsn": "CR01",
+"text_mm9vwhzr": "10184",
+"text_mm9vzwqx": "CONCENTRADOR TROPICAL",
+"color_mm9vfd4p": {
+"label": "Válvula"
+},
+"text_mm9vd86r": "TROPICAL",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9v6gbg",
+"n": "BOMBA DE EXTRAÇÃO DE ÁGUA DA COLUNA DE VÁCUO CONCENTRADOR MV400",
+"cv": {
+"text_mm9v7rsn": "CR02",
+"text_mm9vwhzr": "10275",
+"text_mm9vzwqx": "CONCENTRADOR MV400",
+"color_mm9vfd4p": {
+"label": "Bomba"
+},
+"text_mm9vd86r": "MV400",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9v6gbg",
+"n": "MOTOR ELÉTRICO BOMBA DE EXTRAÇÃO DE ÁGUA DA COLUNA DE VÁCUO CONCENTRADOR MV400",
+"cv": {
+"text_mm9v7rsn": "CR02",
+"text_mm9vwhzr": "10276",
+"text_mm9vzwqx": "CONCENTRADOR MV400",
+"color_mm9vfd4p": {
+"label": "Motor"
+},
+"text_mm9vd86r": "MV400",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9v6gbg",
+"n": "BOMBA DE VÁCUO 01 CONCENTRADOR MV400",
+"cv": {
+"text_mm9v7rsn": "CR02",
+"text_mm9vwhzr": "10277",
+"text_mm9vzwqx": "CONCENTRADOR MV400",
+"color_mm9vfd4p": {
+"label": "Bomba"
+},
+"text_mm9vd86r": "MV400",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9v6gbg",
+"n": "MOTOR ELÉTRICO BOMBA DE VÁCUO 01 CONCENTRADOR MV400",
+"cv": {
+"text_mm9v7rsn": "CR02",
+"text_mm9vwhzr": "10278",
+"text_mm9vzwqx": "CONCENTRADOR MV400",
+"color_mm9vfd4p": {
+"label": "Motor"
+},
+"text_mm9vd86r": "MV400",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9v6gbg",
+"n": "BOMBA DE VÁCUO 02 CONCENTRADOR MV400",
+"cv": {
+"text_mm9v7rsn": "CR02",
+"text_mm9vwhzr": "10279",
+"text_mm9vzwqx": "CONCENTRADOR MV400",
+"color_mm9vfd4p": {
+"label": "Bomba"
+},
+"text_mm9vd86r": "MV400",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9v6gbg",
+"n": "MOTOR ELÉTRICO BOMBA DE VÁCUO 02 CONCENTRADOR MV400",
+"cv": {
+"text_mm9v7rsn": "CR02",
+"text_mm9vwhzr": "10280",
+"text_mm9vzwqx": "CONCENTRADOR MV400",
+"color_mm9vfd4p": {
+"label": "Motor"
+},
+"text_mm9vd86r": "MV400",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9v6gbg",
+"n": "COLUNA DE VÁCUO CONCENTRADOR MV400",
+"cv": {
+"text_mm9v7rsn": "CR02",
+"text_mm9vwhzr": "10281",
+"text_mm9vzwqx": "CONCENTRADOR MV400",
+"color_mm9vfd4p": {
+"label": "Outros"
+},
+"text_mm9vd86r": "MV400",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9v6gbg",
+"n": "VALVULA CONTROLADORA DE ENTRADA DE ÁGUA CONCENTRADOR MV400",
+"cv": {
+"text_mm9v7rsn": "CR02",
+"text_mm9vwhzr": "10282",
+"text_mm9vzwqx": "CONCENTRADOR MV400",
+"color_mm9vfd4p": {
+"label": "Válvula"
+},
+"text_mm9vd86r": "MV400",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9v6gbg",
+"n": "VALVULA MANUAL DE ENTRADA DE ÁGUA CONCENTRADOR MV400",
+"cv": {
+"text_mm9v7rsn": "CR02",
+"text_mm9vwhzr": "10283",
+"text_mm9vzwqx": "CONCENTRADOR MV400",
+"color_mm9vfd4p": {
+"label": "Válvula"
+},
+"text_mm9vd86r": "MV400",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9v6gbg",
+"n": "BOMBA DE CIRCULAÇÃO 3° EFEITO CONCENTRADOR MV400",
+"cv": {
+"text_mm9v7rsn": "CR02",
+"text_mm9vwhzr": "10284",
+"text_mm9vzwqx": "CONCENTRADOR MV400",
+"color_mm9vfd4p": {
+"label": "Bomba"
+},
+"text_mm9vd86r": "MV400",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9v6gbg",
+"n": "MOTOR ELÉTRICO BOMBA DE CIRCULAÇÃO 3° EFEITO CONCENTRADOR MV400",
+"cv": {
+"text_mm9v7rsn": "CR02",
+"text_mm9vwhzr": "10285",
+"text_mm9vzwqx": "CONCENTRADOR MV400",
+"color_mm9vfd4p": {
+"label": "Motor"
+},
+"text_mm9vd86r": "MV400",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9v6gbg",
+"n": "VÁLVULA MANUAL DE ENTRADA DE VAPOR CONCENTRADOR MV400",
+"cv": {
+"text_mm9v7rsn": "CR02",
+"text_mm9vwhzr": "10286",
+"text_mm9vzwqx": "CONCENTRADOR MV400",
+"color_mm9vfd4p": {
+"label": "Válvula"
+},
+"text_mm9vd86r": "MV400",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9v6gbg",
+"n": "VÁLVULA REDUTORA DE PRESSÃO DE VAPOR CONCENTRADOR MV400",
+"cv": {
+"text_mm9v7rsn": "CR02",
+"text_mm9vwhzr": "10287",
+"text_mm9vzwqx": "CONCENTRADOR MV400",
+"color_mm9vfd4p": {
+"label": "Válvula"
+},
+"text_mm9vd86r": "MV400",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9v6gbg",
+"n": "VÁLVULA MANUAL DE CONTROLE DE VAPOR CONCENTRADOR MV400",
+"cv": {
+"text_mm9v7rsn": "CR02",
+"text_mm9vwhzr": "10288",
+"text_mm9vzwqx": "CONCENTRADOR MV400",
+"color_mm9vfd4p": {
+"label": "Válvula"
+},
+"text_mm9vd86r": "MV400",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9v6gbg",
+"n": "VÁLVULA MANUAL BY-PASS VAPOR CONCENTRADOR MV400",
+"cv": {
+"text_mm9v7rsn": "CR02",
+"text_mm9vwhzr": "10289",
+"text_mm9vzwqx": "CONCENTRADOR MV400",
+"color_mm9vfd4p": {
+"label": "Válvula"
+},
+"text_mm9vd86r": "MV400",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9v6gbg",
+"n": "VÁLVULA MANUAL (ANTES DA VÁLVULA CONTROLADORA) CONCENTRADOR MV400",
+"cv": {
+"text_mm9v7rsn": "CR02",
+"text_mm9vwhzr": "10290",
+"text_mm9vzwqx": "CONCENTRADOR MV400",
+"color_mm9vfd4p": {
+"label": "Válvula"
+},
+"text_mm9vd86r": "MV400",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9v6gbg",
+"n": "VÁLVULA CONTROLADORA DE VAPOR CONCENTRADOR MV400",
+"cv": {
+"text_mm9v7rsn": "CR02",
+"text_mm9vwhzr": "10291",
+"text_mm9vzwqx": "CONCENTRADOR MV400",
+"color_mm9vfd4p": {
+"label": "Válvula"
+},
+"text_mm9vd86r": "MV400",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9v6gbg",
+"n": "BOMBA DE CIRCULAÇÃO 2° EFEITO CONCENTRADOR MV400",
+"cv": {
+"text_mm9v7rsn": "CR02",
+"text_mm9vwhzr": "10292",
+"text_mm9vzwqx": "CONCENTRADOR MV400",
+"color_mm9vfd4p": {
+"label": "Bomba"
+},
+"text_mm9vd86r": "MV400",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9v6gbg",
+"n": "MOTOR ELÉTRICO BOMBA DE CIRCULAÇÃO 2° EFEITO CONCENTRADOR MV400",
+"cv": {
+"text_mm9v7rsn": "CR02",
+"text_mm9vwhzr": "10293",
+"text_mm9vzwqx": "CONCENTRADOR MV400",
+"color_mm9vfd4p": {
+"label": "Motor"
+},
+"text_mm9vd86r": "MV400",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9v6gbg",
+"n": "BOMBA DE CIRCULAÇÃO 1° EFEITO CONCENTRADOR MV400",
+"cv": {
+"text_mm9v7rsn": "CR02",
+"text_mm9vwhzr": "10294",
+"text_mm9vzwqx": "CONCENTRADOR MV400",
+"color_mm9vfd4p": {
+"label": "Bomba"
+},
+"text_mm9vd86r": "MV400",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9v6gbg",
+"n": "MOTOR ELÉTRICO BOMBA DE CIRCULAÇÃO 1° EFEITO CONCENTRADOR MV400",
+"cv": {
+"text_mm9v7rsn": "CR02",
+"text_mm9vwhzr": "10295",
+"text_mm9vzwqx": "CONCENTRADOR MV400",
+"color_mm9vfd4p": {
+"label": "Motor"
+},
+"text_mm9vd86r": "MV400",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9v6gbg",
+"n": "BOMBA DE TRANSFERENCIA DO 2° EFEITO PARA O PRIMEIRO EFEITO CONCENTRADOR MV400",
+"cv": {
+"text_mm9v7rsn": "CR02",
+"text_mm9vwhzr": "10296",
+"text_mm9vzwqx": "CONCENTRADOR MV400",
+"color_mm9vfd4p": {
+"label": "Bomba"
+},
+"text_mm9vd86r": "MV400",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9v6gbg",
+"n": "MOTOR ELÉTRICO BOMBA DE TRANSFERENCIA DO 2° EFEITO PARA O PRIMEIRO EFEITO CONCENTRADOR MV400",
+"cv": {
+"text_mm9v7rsn": "CR02",
+"text_mm9vwhzr": "10297",
+"text_mm9vzwqx": "CONCENTRADOR MV400",
+"color_mm9vfd4p": {
+"label": "Motor"
+},
+"text_mm9vd86r": "MV400",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9v6gbg",
+"n": "BOMBA DE EXTRAÇÃO DO 1° EFEITO CONCENTRADOR MV400",
+"cv": {
+"text_mm9v7rsn": "CR02",
+"text_mm9vwhzr": "10298",
+"text_mm9vzwqx": "CONCENTRADOR MV400",
+"color_mm9vfd4p": {
+"label": "Bomba"
+},
+"text_mm9vd86r": "MV400",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9v6gbg",
+"n": "MOTOR ELÉTRICO DA BOMBA DE EXTRAÇÃO DO 1° EFEITO CONCENTRADOR MV400",
+"cv": {
+"text_mm9v7rsn": "CR02",
+"text_mm9vwhzr": "10299",
+"text_mm9vzwqx": "CONCENTRADOR MV400",
+"color_mm9vfd4p": {
+"label": "Motor"
+},
+"text_mm9vd86r": "MV400",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9v6gbg",
+"n": "VÁLVULA DE ALIMENTAÇÃO DE SUCO DO 3° EFEITO PARA O 2° EFEITO CONCENTRADOR MV400",
+"cv": {
+"text_mm9v7rsn": "CR02",
+"text_mm9vwhzr": "10300",
+"text_mm9vzwqx": "CONCENTRADOR MV400",
+"color_mm9vfd4p": {
+"label": "Válvula"
+},
+"text_mm9vd86r": "MV400",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9v6gbg",
+"n": "VÁLVUJLA DE TRANSFERENCIA DO 3° EFEITO PARA O 2° EFEITO CONCENTRADOR MV400",
+"cv": {
+"text_mm9v7rsn": "CR02",
+"text_mm9vwhzr": "10301",
+"text_mm9vzwqx": "CONCENTRADOR MV400",
+"color_mm9vfd4p": {
+"label": "Válvula"
+},
+"text_mm9vd86r": "MV400",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9v6gbg",
+"n": "REDUTOR ESTEIRA TRANSPORTADORA DE RESÍDUO HORIZONTAL",
+"cv": {
+"text_mm9v7rsn": "ES56",
+"text_mm9vwhzr": "10104",
+"text_mm9vzwqx": "ESTEIRA DE TRANSPORTADORA DE RESÍDUO HORIZONTAL SAIDA TURBOS",
+"color_mm9vfd4p": {
+"label": "Redutor"
+},
+"text_mm9vd86r": "TROPICAL",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9v6gbg",
+"n": "MOTOR ELÉTRICO DO REDUTOR TRANSPORTADORA DE RÉSIDUO HORIZONTAL",
+"cv": {
+"text_mm9v7rsn": "ES56",
+"text_mm9vwhzr": "10105",
+"text_mm9vzwqx": "ESTEIRA DE TRANSPORTADORA DE RESÍDUO HORIZONTAL SAIDA TURBOS",
+"color_mm9vfd4p": {
+"label": "Motor"
+},
+"text_mm9vd86r": "TROPICAL",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9v6gbg",
+"n": "MANCAL SUPERIOR LADO OPOSTO AO ACIONAMENTO",
+"cv": {
+"text_mm9v7rsn": "ES56",
+"text_mm9vwhzr": "10106",
+"text_mm9vzwqx": "ESTEIRA DE TRANSPORTADORA DE RESÍDUO HORIZONTAL SAIDA TURBOS",
+"color_mm9vfd4p": {
+"label": "Mancal"
+},
+"text_mm9vd86r": "TROPICAL",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9v6gbg",
+"n": "MANCAL INFERIOR LADO OPOSTO AO ACIONAMENTO",
+"cv": {
+"text_mm9v7rsn": "ES56",
+"text_mm9vwhzr": "10107",
+"text_mm9vzwqx": "ESTEIRA DE TRANSPORTADORA DE RESÍDUO HORIZONTAL SAIDA TURBOS",
+"color_mm9vfd4p": {
+"label": "Mancal"
+},
+"text_mm9vd86r": "TROPICAL",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9v6gbg",
+"n": "MANCAL SUPERIOR LADO ACIONAMENTO",
+"cv": {
+"text_mm9v7rsn": "ES56",
+"text_mm9vwhzr": "10108",
+"text_mm9vzwqx": "ESTEIRA DE TRANSPORTADORA DE RESÍDUO HORIZONTAL SAIDA TURBOS",
+"color_mm9vfd4p": {
+"label": "Mancal"
+},
+"text_mm9vd86r": "TROPICAL",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9v6gbg",
+"n": "MANCAL INFERIOR LADO ACIONAMENTO",
+"cv": {
+"text_mm9v7rsn": "ES56",
+"text_mm9vwhzr": "10109",
+"text_mm9vzwqx": "ESTEIRA DE TRANSPORTADORA DE RESÍDUO HORIZONTAL SAIDA TURBOS",
+"color_mm9vfd4p": {
+"label": "Mancal"
+},
+"text_mm9vd86r": "TROPICAL",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9v6gbg",
+"n": "REDUTOR ESTEIRA TRANSPORTADORA DE RESÍDUO VERTICAL",
+"cv": {
+"text_mm9v7rsn": "ES57",
+"text_mm9vwhzr": "10110",
+"text_mm9vzwqx": "ESTEIRA DE TRANSPORTADORA DE RESÍDUO VERTICAL SAIDA TURBOS",
+"color_mm9vfd4p": {
+"label": "Redutor"
+},
+"text_mm9vd86r": "TROPICAL",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9v6gbg",
+"n": "MOTOR ELÉTRICO DO REDUTOR TRANSPORTADORA DE RESÍDUO VERTICAL",
+"cv": {
+"text_mm9v7rsn": "ES57",
+"text_mm9vwhzr": "10111",
+"text_mm9vzwqx": "ESTEIRA DE TRANSPORTADORA DE RESÍDUO VERTICAL SAIDA TURBOS",
+"color_mm9vfd4p": {
+"label": "Motor"
+},
+"text_mm9vd86r": "TROPICAL",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9v6gbg",
+"n": "MANCAL SUPERIOR LADO OPOSTO AO ACIONAMENTO",
+"cv": {
+"text_mm9v7rsn": "ES57",
+"text_mm9vwhzr": "10112",
+"text_mm9vzwqx": "ESTEIRA DE TRANSPORTADORA DE RESÍDUO VERTICAL SAIDA TURBOS",
+"color_mm9vfd4p": {
+"label": "Mancal"
+},
+"text_mm9vd86r": "TROPICAL",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9v6gbg",
+"n": "MANCAL INFERIOR LADO OPOSTO AO ACIONAMENTO",
+"cv": {
+"text_mm9v7rsn": "ES57",
+"text_mm9vwhzr": "10113",
+"text_mm9vzwqx": "ESTEIRA DE TRANSPORTADORA DE RESÍDUO VERTICAL SAIDA TURBOS",
+"color_mm9vfd4p": {
+"label": "Mancal"
+},
+"text_mm9vd86r": "TROPICAL",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9v6gbg",
+"n": "MANCAL SUPERIOR LADO ACIONAMENTO",
+"cv": {
+"text_mm9v7rsn": "ES57",
+"text_mm9vwhzr": "10114",
+"text_mm9vzwqx": "ESTEIRA DE TRANSPORTADORA DE RESÍDUO VERTICAL SAIDA TURBOS",
+"color_mm9vfd4p": {
+"label": "Mancal"
+},
+"text_mm9vd86r": "TROPICAL",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9v6gbg",
+"n": "MANCAL INFERIOR LADO ACIONAMENTO",
+"cv": {
+"text_mm9v7rsn": "ES57",
+"text_mm9vwhzr": "10115",
+"text_mm9vzwqx": "ESTEIRA DE TRANSPORTADORA DE RESÍDUO VERTICAL SAIDA TURBOS",
+"color_mm9vfd4p": {
+"label": "Mancal"
+},
+"text_mm9vd86r": "TROPICAL",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9v6gbg",
+"n": "MOTOR ELÉTRICO TURBO EXTRATOR TROPICAL",
+"cv": {
+"text_mm9v7rsn": "TB01",
+"text_mm9vwhzr": "10116",
+"text_mm9vzwqx": "TURBO EXTRATOR TROPICAL",
+"color_mm9vfd4p": {
+"label": "Motor"
+},
+"text_mm9vd86r": "TROPICAL",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9v6gbg",
+"n": "MANCAL TURBO EXTRATOR TROPICAL",
+"cv": {
+"text_mm9v7rsn": "TB01",
+"text_mm9vwhzr": "10117",
+"text_mm9vzwqx": "TURBO EXTRATOR TROPICAL",
+"color_mm9vfd4p": {
+"label": "Mancal"
+},
+"text_mm9vd86r": "TROPICAL",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9v6gbg",
+"n": "VÁLVULA PNEUMATICA DE ENTRADA DE ÁGUA",
+"cv": {
+"text_mm9v7rsn": "TB01",
+"text_mm9vwhzr": "10118",
+"text_mm9vzwqx": "TURBO EXTRATOR TROPICAL",
+"color_mm9vfd4p": {
+"label": "Válvula"
+},
+"text_mm9vd86r": "TROPICAL",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9v6gbg",
+"n": "PENEIRA EXTRATORA 1.4 MM TROPICAL",
+"cv": {
+"text_mm9v7rsn": "TB01",
+"text_mm9vwhzr": "10119",
+"text_mm9vzwqx": "TURBO EXTRATOR TROPICAL",
+"color_mm9vfd4p": {
+"label": "Outros"
+},
+"text_mm9vd86r": "TROPICAL",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9v6gbg",
+"n": "PENEIRA EXTRATORA 1.0 MM TROPICAL",
+"cv": {
+"text_mm9v7rsn": "TB01",
+"text_mm9vwhzr": "10120",
+"text_mm9vzwqx": "TURBO EXTRATOR TROPICAL",
+"color_mm9vfd4p": {
+"label": "Outros"
+},
+"text_mm9vd86r": "TROPICAL",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9v6gbg",
+"n": "PENEIRA EXTRATORA 8 MM TROPICAL",
+"cv": {
+"text_mm9v7rsn": "TB01",
+"text_mm9vwhzr": "10121",
+"text_mm9vzwqx": "TURBO EXTRATOR TROPICAL",
+"color_mm9vfd4p": {
+"label": "Outros"
+},
+"text_mm9vd86r": "TROPICAL",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9v6gbg",
+"n": "PALETAS EXTRATORAS TROPICAL",
+"cv": {
+"text_mm9v7rsn": "TB01",
+"text_mm9vwhzr": "10122",
+"text_mm9vzwqx": "TURBO EXTRATOR TROPICAL",
+"color_mm9vfd4p": {
+"label": "Outros"
+},
+"text_mm9vd86r": "TROPICAL",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9v6gbg",
+"n": "MOTOR ELÉTRICO TURBO EXTRATOR BERTOCCHI",
+"cv": {
+"text_mm9v7rsn": "TB02",
+"text_mm9vwhzr": "10123",
+"text_mm9vzwqx": "TURBO EXTRATOR BERTOCCHI",
+"color_mm9vfd4p": {
+"label": "Motor"
+},
+"text_mm9vd86r": "TROPICAL",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9v6gbg",
+"n": "MANCAL TURBO EXTRATOR BERTOCCHI",
+"cv": {
+"text_mm9v7rsn": "TB02",
+"text_mm9vwhzr": "10124",
+"text_mm9vzwqx": "TURBO EXTRATOR BERTOCCHI",
+"color_mm9vfd4p": {
+"label": "Mancal"
+},
+"text_mm9vd86r": "TROPICAL",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9v6gbg",
+"n": "VÁLVULA PNEUMATICA DE ENTRADA DE ÁGUA",
+"cv": {
+"text_mm9v7rsn": "TB02",
+"text_mm9vwhzr": "10125",
+"text_mm9vzwqx": "TURBO EXTRATOR BERTOCCHI",
+"color_mm9vfd4p": {
+"label": "Válvula"
+},
+"text_mm9vd86r": "TROPICAL",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9v6gbg",
+"n": "PENEIRA EXTRATORA 1.2 MM BERTOCCHI",
+"cv": {
+"text_mm9v7rsn": "TB02",
+"text_mm9vwhzr": "10126",
+"text_mm9vzwqx": "TURBO EXTRATOR BERTOCCHI",
+"color_mm9vfd4p": {
+"label": "Outros"
+},
+"text_mm9vd86r": "TROPICAL",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9v6gbg",
+"n": "PENEIRA EXTRATORA 1.4 MM BERTOCCHI",
+"cv": {
+"text_mm9v7rsn": "TB02",
+"text_mm9vwhzr": "10127",
+"text_mm9vzwqx": "TURBO EXTRATOR BERTOCCHI",
+"color_mm9vfd4p": {
+"label": "Outros"
+},
+"text_mm9vd86r": "TROPICAL",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9v6gbg",
+"n": "PALETAS EXTRATORAS BERTOCCHI",
+"cv": {
+"text_mm9v7rsn": "TB02",
+"text_mm9vwhzr": "10128",
+"text_mm9vzwqx": "TURBO EXTRATOR BERTOCCHI",
+"color_mm9vfd4p": {
+"label": "Outros"
+},
+"text_mm9vd86r": "TROPICAL",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9v6gbg",
+"n": "FACAS EXTRATORAS BERTOCCHI",
+"cv": {
+"text_mm9v7rsn": "TB02",
+"text_mm9vwhzr": "10129",
+"text_mm9vzwqx": "TURBO EXTRATOR BERTOCCHI",
+"color_mm9vfd4p": {
+"label": "Outros"
+},
+"text_mm9vd86r": "TROPICAL",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9v6gbg",
+"n": "MOTOR ELÉTRICO TURBO EXTRATOR MANZINI",
+"cv": {
+"text_mm9v7rsn": "TB03",
+"text_mm9vwhzr": "10138",
+"text_mm9vzwqx": "TURBO EXTRATOR MANZINI",
+"color_mm9vfd4p": {
+"label": "Motor"
+},
+"text_mm9vd86r": "MV400",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9v6gbg",
+"n": "MANCAL TURBO EXTRATOR MANZINI",
+"cv": {
+"text_mm9v7rsn": "TB03",
+"text_mm9vwhzr": "10139",
+"text_mm9vzwqx": "TURBO EXTRATOR MANZINI",
+"color_mm9vfd4p": {
+"label": "Mancal"
+},
+"text_mm9vd86r": "MV400",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9v6gbg",
+"n": "VÁLVULA PNEUMATICA DE ENTRADA DE ÁGUA",
+"cv": {
+"text_mm9v7rsn": "TB03",
+"text_mm9vwhzr": "10140",
+"text_mm9vzwqx": "TURBO EXTRATOR MANZINI",
+"color_mm9vfd4p": {
+"label": "Válvula"
+},
+"text_mm9vd86r": "MV400",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9v6gbg",
+"n": "PENEIRA EXTRATORA 1.0 MM MANZINI",
+"cv": {
+"text_mm9v7rsn": "TB03",
+"text_mm9vwhzr": "10141",
+"text_mm9vzwqx": "TURBO EXTRATOR MANZINI",
+"color_mm9vfd4p": {
+"label": "Outros"
+},
+"text_mm9vd86r": "MV400",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9v6gbg",
+"n": "PENEIRA EXTRATORA 1.5 MM MANZINI",
+"cv": {
+"text_mm9v7rsn": "TB03",
+"text_mm9vwhzr": "10142",
+"text_mm9vzwqx": "TURBO EXTRATOR MANZINI",
+"color_mm9vfd4p": {
+"label": "Outros"
+},
+"text_mm9vd86r": "MV400",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9v6gbg",
+"n": "PENEIRA EXTRATORA 1.4 MM MANZINI",
+"cv": {
+"text_mm9v7rsn": "TB03",
+"text_mm9vwhzr": "10143",
+"text_mm9vzwqx": "TURBO EXTRATOR MANZINI",
+"color_mm9vfd4p": {
+"label": "Outros"
+},
+"text_mm9vd86r": "MV400",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9v6gbg",
+"n": "PENEIRA EXTRATORA 8 MM MANZINI",
+"cv": {
+"text_mm9v7rsn": "TB03",
+"text_mm9vwhzr": "10144",
+"text_mm9vzwqx": "TURBO EXTRATOR MANZINI",
+"color_mm9vfd4p": {
+"label": "Outros"
+},
+"text_mm9vd86r": "MV400",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9v6gbg",
+"n": "PENEIRA EXTRATORA 12 MM MANZINI",
+"cv": {
+"text_mm9v7rsn": "TB03",
+"text_mm9vwhzr": "10145",
+"text_mm9vzwqx": "TURBO EXTRATOR MANZINI",
+"color_mm9vfd4p": {
+"label": "Outros"
+},
+"text_mm9vd86r": "MV400",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9v6gbg",
+"n": "PALETAS EXTRATORAS MANZINI",
+"cv": {
+"text_mm9v7rsn": "TB03",
+"text_mm9vwhzr": "10146",
+"text_mm9vzwqx": "TURBO EXTRATOR MANZINI",
+"color_mm9vfd4p": {
+"label": "Outros"
+},
+"text_mm9vd86r": "MV400",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9v6gbg",
+"n": "MOTOR ELÉTRICO TURBO EXTRATOR FBR",
+"cv": {
+"text_mm9v7rsn": "TB04",
+"text_mm9vwhzr": "10147",
+"text_mm9vzwqx": "TURBO EXTRATOR FBR",
+"color_mm9vfd4p": {
+"label": "Motor"
+},
+"text_mm9vd86r": "MV400",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9v6gbg",
+"n": "MANCAL TURBO EXTRATOR FBR",
+"cv": {
+"text_mm9v7rsn": "TB04",
+"text_mm9vwhzr": "10148",
+"text_mm9vzwqx": "TURBO EXTRATOR FBR",
+"color_mm9vfd4p": {
+"label": "Mancal"
+},
+"text_mm9vd86r": "MV400",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9v6gbg",
+"n": "VÁLVULA PNEUMATICA DE ENTRADA DE ÁGUA",
+"cv": {
+"text_mm9v7rsn": "TB04",
+"text_mm9vwhzr": "10149",
+"text_mm9vzwqx": "TURBO EXTRATOR FBR",
+"color_mm9vfd4p": {
+"label": "Válvula"
+},
+"text_mm9vd86r": "MV400",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9v6gbg",
+"n": "PENEIRA EXTRATORA 1.4 MM FBR",
+"cv": {
+"text_mm9v7rsn": "TB04",
+"text_mm9vwhzr": "10150",
+"text_mm9vzwqx": "TURBO EXTRATOR FBR",
+"color_mm9vfd4p": {
+"label": "Outros"
+},
+"text_mm9vd86r": "MV400",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9v6gbg",
+"n": "PENEIRA EXTRATORA 1.0 MM FBR",
+"cv": {
+"text_mm9v7rsn": "TB04",
+"text_mm9vwhzr": "10151",
+"text_mm9vzwqx": "TURBO EXTRATOR FBR",
+"color_mm9vfd4p": {
+"label": "Outros"
+},
+"text_mm9vd86r": "MV400",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9v6gbg",
+"n": "PENEIRA EXTRATORA 8 MM FBR",
+"cv": {
+"text_mm9v7rsn": "TB04",
+"text_mm9vwhzr": "10152",
+"text_mm9vzwqx": "TURBO EXTRATOR FBR",
+"color_mm9vfd4p": {
+"label": "Outros"
+},
+"text_mm9vd86r": "MV400",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9v6gbg",
+"n": "PALETAS EXTRATORAS FBR",
+"cv": {
+"text_mm9v7rsn": "TB04",
+"text_mm9vwhzr": "10153",
+"text_mm9vzwqx": "TURBO EXTRATOR FBR",
+"color_mm9vfd4p": {
+"label": "Outros"
+},
+"text_mm9vd86r": "MV400",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9v6gbg",
+"n": "MOTOR ELETRICO TURBO EXTRATOR JIUBILEU",
+"cv": {
+"text_mm9v7rsn": "TB05",
+"text_mm9vwhzr": "31287",
+"text_mm9vzwqx": "TURBO EXTRATOR JUBILEU",
+"color_mm9vfd4p": {
+"label": "Motor"
+},
+"text_mm9vd86r": "TROPICAL",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": ""
+}
+},
+{
+"g": "group_mm9v6gbg",
+"n": "MANCAL TURBO EXTRATOR JIUBILEU",
+"cv": {
+"text_mm9v7rsn": "TB05",
+"text_mm9vwhzr": "31288",
+"text_mm9vzwqx": "TURBO EXTRATOR JUBILEU",
+"color_mm9vfd4p": {
+"label": "Mancal"
+},
+"text_mm9vd86r": "TROPICAL",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": ""
+}
+},
+{
+"g": "group_mm9v6gbg",
+"n": "BOMBA 01 DO TANQUE DE CONDENSADO 01",
+"cv": {
+"text_mm9v7rsn": "TQ19",
+"text_mm9vwhzr": "10.84",
+"text_mm9vzwqx": "TANQUE DE CONDENSADO TROPICAL",
+"color_mm9vfd4p": {
+"label": "Bomba"
+},
+"text_mm9vd86r": "TROPICAL",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9v6gbg",
+"n": "MOTOR ELÉTRICO DA BOMBA DO TANQUE DE CONDENSADO 01",
+"cv": {
+"text_mm9v7rsn": "TQ19",
+"text_mm9vwhzr": "10.85",
+"text_mm9vzwqx": "TANQUE DE CONDENSADO TROPICAL",
+"color_mm9vfd4p": {
+"label": "Motor"
+},
+"text_mm9vd86r": "TROPICAL",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9v6gbg",
+"n": "BOMBA 01 DO TANQUE DE CONDENSADO 02",
+"cv": {
+"text_mm9v7rsn": "TQ19",
+"text_mm9vwhzr": "10.86",
+"text_mm9vzwqx": "TANQUE DE CONDENSADO TROPICAL",
+"color_mm9vfd4p": {
+"label": "Bomba"
+},
+"text_mm9vd86r": "TROPICAL",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9v6gbg",
+"n": "MOTOR ELÉTRICO DABOMBA DO TANQUE DE CONDENSADO02",
+"cv": {
+"text_mm9v7rsn": "TQ19",
+"text_mm9vwhzr": "10.87",
+"text_mm9vzwqx": "TANQUE DE CONDENSADO TROPICAL",
+"color_mm9vfd4p": {
+"label": "Motor"
+},
+"text_mm9vd86r": "TROPICAL",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9v6gbg",
+"n": "BOMBA DE ALIMENTAÇÃO DE SUCO 01 TROPICAL",
+"cv": {
+"text_mm9v7rsn": "TQ20",
+"text_mm9vwhzr": "10.88",
+"text_mm9vzwqx": "TANQUE DE SUCO TROPICAL",
+"color_mm9vfd4p": {
+"label": "Bomba"
+},
+"text_mm9vd86r": "TROPICAL",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9v6gbg",
+"n": "MOTOR ELÉTRICO DE ALIMENTAÇÃO DE SUCO 01 TROPICAL",
+"cv": {
+"text_mm9v7rsn": "TQ20",
+"text_mm9vwhzr": "10.89",
+"text_mm9vzwqx": "TANQUE DE SUCO TROPICAL",
+"color_mm9vfd4p": {
+"label": "Motor"
+},
+"text_mm9vd86r": "TROPICAL",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9v6gbg",
+"n": "BOMBA DE ALIMENTAÇÃO DE SUCO 02 TROPICAL",
+"cv": {
+"text_mm9v7rsn": "TQ20",
+"text_mm9vwhzr": "10.90",
+"text_mm9vzwqx": "TANQUE DE SUCO TROPICAL",
+"color_mm9vfd4p": {
+"label": "Bomba"
+},
+"text_mm9vd86r": "TROPICAL",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9v6gbg",
+"n": "MOTOR ELÉTRICO DE ALIMENTAÇÃO DE SUCO 02 TROPICAL",
+"cv": {
+"text_mm9v7rsn": "TQ20",
+"text_mm9vwhzr": "10.91",
+"text_mm9vzwqx": "TANQUE DE SUCO TROPICAL",
+"color_mm9vfd4p": {
+"label": "Motor"
+},
+"text_mm9vd86r": "TROPICAL",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9v6gbg",
+"n": "BOMBA DOSADORA DE ÁCIDO TANQUE DE SUCO",
+"cv": {
+"text_mm9v7rsn": "TQ20",
+"text_mm9vwhzr": "10.92",
+"text_mm9vzwqx": "TANQUE DE SUCO TROPICAL",
+"color_mm9vfd4p": {
+"label": "Bomba"
+},
+"text_mm9vd86r": "TROPICAL",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9v6gbg",
+"n": "MOTOR ELÉTRICO DA BOMBA DOSADORA DE ÁCIDO TANQUE DE SUCO",
+"cv": {
+"text_mm9v7rsn": "TQ20",
+"text_mm9vwhzr": "10.93",
+"text_mm9vzwqx": "TANQUE DE SUCO TROPICAL",
+"color_mm9vfd4p": {
+"label": "Motor"
+},
+"text_mm9vd86r": "TROPICAL",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9v6gbg",
+"n": "BOMBA DE CIRCULAÇÃO DE SODA CONCENTRADOR TROPICAL",
+"cv": {
+"text_mm9v7rsn": "TQ21",
+"text_mm9vwhzr": "10185",
+"text_mm9vzwqx": "TANQUE DE CIP CONCENTRADOR TROPICAL",
+"color_mm9vfd4p": {
+"label": "Bomba"
+},
+"text_mm9vd86r": "TROPICAL",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9v6gbg",
+"n": "MOTOR ELÉTRICO BOMBA DE CIRCULAÇÃO DE SODA",
+"cv": {
+"text_mm9v7rsn": "TQ21",
+"text_mm9vwhzr": "10186",
+"text_mm9vzwqx": "TANQUE DE CIP CONCENTRADOR TROPICAL",
+"color_mm9vfd4p": {
+"label": "Motor"
+},
+"text_mm9vd86r": "TROPICAL",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9v6gbg",
+"n": "BOMBA DE ALIMENTAÇÃO DE SUCO MV400",
+"cv": {
+"text_mm9v7rsn": "TQ22",
+"text_mm9vwhzr": "10267",
+"text_mm9vzwqx": "TANQUE DE SUCO MV400",
+"color_mm9vfd4p": {
+"label": "Bomba"
+},
+"text_mm9vd86r": "MV400",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9v6gbg",
+"n": "MOTOR ELÉTRICO BOMBA DE ALIMENTAÇÃO DE SUCO MV400",
+"cv": {
+"text_mm9v7rsn": "TQ22",
+"text_mm9vwhzr": "10268",
+"text_mm9vzwqx": "TANQUE DE SUCO MV400",
+"color_mm9vfd4p": {
+"label": "Motor"
+},
+"text_mm9vd86r": "MV400",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9v6gbg",
+"n": "BOMBA DE TRANSFERENCIA DE SUCO 01 MV-400",
+"cv": {
+"text_mm9v7rsn": "TQ22",
+"text_mm9vwhzr": "10269",
+"text_mm9vzwqx": "TANQUE DE SUCO MV400",
+"color_mm9vfd4p": {
+"label": "Bomba"
+},
+"text_mm9vd86r": "MV400",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9v6gbg",
+"n": "MOTOR ELÉTRICO DA BOMBA DE TRANSFERENCIA DE SUCO 01 MV-400",
+"cv": {
+"text_mm9v7rsn": "TQ22",
+"text_mm9vwhzr": "10270",
+"text_mm9vzwqx": "TANQUE DE SUCO MV400",
+"color_mm9vfd4p": {
+"label": "Motor"
+},
+"text_mm9vd86r": "MV400",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9v6gbg",
+"n": "BOMBA DE TRANSFERENCIA DE SUCO 02 MV-400",
+"cv": {
+"text_mm9v7rsn": "TQ22",
+"text_mm9vwhzr": "10271",
+"text_mm9vzwqx": "TANQUE DE SUCO MV400",
+"color_mm9vfd4p": {
+"label": "Bomba"
+},
+"text_mm9vd86r": "MV400",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9v6gbg",
+"n": "MOTOR ELÉTRICO DA BOMBA DE TRANSFERENCIA DE SUCO 02 MV-400",
+"cv": {
+"text_mm9v7rsn": "TQ22",
+"text_mm9vwhzr": "10272",
+"text_mm9vzwqx": "TANQUE DE SUCO MV400",
+"color_mm9vfd4p": {
+"label": "Motor"
+},
+"text_mm9vd86r": "MV400",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9v6gbg",
+"n": "BOMBA DOSADORA DE ÁCIDO TANQUE DE SUCO MV400",
+"cv": {
+"text_mm9v7rsn": "TQ22",
+"text_mm9vwhzr": "10330",
+"text_mm9vzwqx": "TANQUE DE SUCO MV400",
+"color_mm9vfd4p": {
+"label": "Bomba"
+},
+"text_mm9vd86r": "MV400",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9v6gbg",
+"n": "BOMBA DE ENVIO DE SUCO PARA PREPARAÇÃO MV-400",
+"cv": {
+"text_mm9v7rsn": "TQ23",
+"text_mm9vwhzr": "10273",
+"text_mm9vzwqx": "TANQUE DE SUCO PREPARAÇÃO MV400",
+"color_mm9vfd4p": {
+"label": "Bomba"
+},
+"text_mm9vd86r": "MV400",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9v6gbg",
+"n": "MOTOR ELÉTRICO DA BOMBA DE ENVIO DE SUCO PARA PREPARAÇÃO MV-400",
+"cv": {
+"text_mm9v7rsn": "TQ23",
+"text_mm9vwhzr": "10274",
+"text_mm9vzwqx": "TANQUE DE SUCO PREPARAÇÃO MV400",
+"color_mm9vfd4p": {
+"label": "Motor"
+},
+"text_mm9vd86r": "MV400",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9v6gbg",
+"n": "BOMBA DE CIRCULAÇÃO DE SODA CONCENTRADOR TROPICAL",
+"cv": {
+"text_mm9v7rsn": "TQ24",
+"text_mm9vwhzr": "10302",
+"text_mm9vzwqx": "TANQUE DE CIP CONCENTRADOR MV400",
+"color_mm9vfd4p": {
+"label": "Bomba"
+},
+"text_mm9vd86r": "MV400",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9v6gbg",
+"n": "MOTOR ELÉTRICO BOMBA DE CIRCULAÇÃO DE SODA",
+"cv": {
+"text_mm9v7rsn": "TQ24",
+"text_mm9vwhzr": "10303",
+"text_mm9vzwqx": "TANQUE DE CIP CONCENTRADOR MV400",
+"color_mm9vfd4p": {
+"label": "Motor"
+},
+"text_mm9vd86r": "MV400",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9v6gbg",
+"n": "BOMBA DO TANQUE DE CONDENSADO",
+"cv": {
+"text_mm9v7rsn": "TQ25",
+"text_mm9vwhzr": "10304",
+"text_mm9vzwqx": "TANQUE DE CONDENSADO MV400",
+"color_mm9vfd4p": {
+"label": "Bomba"
+},
+"text_mm9vd86r": "MV400",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9v6gbg",
+"n": "MOTOR ELÉTRICO DA BOMBA DO TANQUE DE CONDENSADO",
+"cv": {
+"text_mm9v7rsn": "TQ25",
+"text_mm9vwhzr": "10305",
+"text_mm9vzwqx": "TANQUE DE CONDENSADO MV400",
+"color_mm9vfd4p": {
+"label": "Motor"
+},
+"text_mm9vd86r": "MV400",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9vt3kt",
+"n": "VÁLVULA DE SEGURANÇA 01 INATIVADOR TROPICAL",
+"cv": {
+"text_mm9v7rsn": "IT01",
+"text_mm9vwhzr": "10100",
+"text_mm9vzwqx": "INATIVADOR CONCENTRADOR TROPICAL",
+"color_mm9vfd4p": {
+"label": "Válvula"
+},
+"text_mm9vd86r": "TROPICAL",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9vt3kt",
+"n": "VÁLVULA DE SEGURANÇA 02 INATIVADOR TROPICAL",
+"cv": {
+"text_mm9v7rsn": "IT01",
+"text_mm9vwhzr": "10101",
+"text_mm9vzwqx": "INATIVADOR CONCENTRADOR TROPICAL",
+"color_mm9vfd4p": {
+"label": "Válvula"
+},
+"text_mm9vd86r": "TROPICAL",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9vt3kt",
+"n": "FACAS TRITURADORAS 01",
+"cv": {
+"text_mm9v7rsn": "IT01",
+"text_mm9vwhzr": "10102",
+"text_mm9vzwqx": "INATIVADOR CONCENTRADOR TROPICAL",
+"color_mm9vfd4p": {
+"label": "Outros"
+},
+"text_mm9vd86r": "TROPICAL",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9vt3kt",
+"n": "FACAS TRITURADORAS 02",
+"cv": {
+"text_mm9v7rsn": "IT01",
+"text_mm9vwhzr": "10103",
+"text_mm9vzwqx": "INATIVADOR CONCENTRADOR TROPICAL",
+"color_mm9vfd4p": {
+"label": "Outros"
+},
+"text_mm9vd86r": "TROPICAL",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9vt3kt",
+"n": "BOMBA DE EXTRAÇÃO HV TROPICAL",
+"cv": {
+"text_mm9v7rsn": "IT01",
+"text_mm9vwhzr": "10.94",
+"text_mm9vzwqx": "INATIVADOR CONCENTRADOR TROPICAL",
+"color_mm9vfd4p": {
+"label": "Bomba"
+},
+"text_mm9vd86r": "TROPICAL",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9vt3kt",
+"n": "MOTOR ELÉTRICO BOMBA DE EXTRAÇÃO HV TROPICAL",
+"cv": {
+"text_mm9v7rsn": "IT01",
+"text_mm9vwhzr": "10.95",
+"text_mm9vzwqx": "INATIVADOR CONCENTRADOR TROPICAL",
+"color_mm9vfd4p": {
+"label": "Motor"
+},
+"text_mm9vd86r": "TROPICAL",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9vt3kt",
+"n": "BOMBA DE CIRCULAÇÃO HV TROPICAL",
+"cv": {
+"text_mm9v7rsn": "IT01",
+"text_mm9vwhzr": "10.96",
+"text_mm9vzwqx": "INATIVADOR CONCENTRADOR TROPICAL",
+"color_mm9vfd4p": {
+"label": "Bomba"
+},
+"text_mm9vd86r": "TROPICAL",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9vt3kt",
+"n": "MOTOR ELÉTRICO BOMBA DE CIRCULAÇÃO HV TROPICAL",
+"cv": {
+"text_mm9v7rsn": "IT01",
+"text_mm9vwhzr": "10.97",
+"text_mm9vzwqx": "INATIVADOR CONCENTRADOR TROPICAL",
+"color_mm9vfd4p": {
+"label": "Motor"
+},
+"text_mm9vd86r": "TROPICAL",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9vt3kt",
+"n": "VÁLVULA REGULADORA DE VAPOR INATIVADOR TROPICAL",
+"cv": {
+"text_mm9v7rsn": "IT01",
+"text_mm9vwhzr": "10.98",
+"text_mm9vzwqx": "INATIVADOR CONCENTRADOR TROPICAL",
+"color_mm9vfd4p": {
+"label": "Válvula"
+},
+"text_mm9vd86r": "TROPICAL",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9vt3kt",
+"n": "VÁLVULA MODULADORA VAPOR INATIVADOR TROPICAL",
+"cv": {
+"text_mm9v7rsn": "IT01",
+"text_mm9vwhzr": "10.99",
+"text_mm9vzwqx": "INATIVADOR CONCENTRADOR TROPICAL",
+"color_mm9vfd4p": {
+"label": "Válvula"
+},
+"text_mm9vd86r": "TROPICAL",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9vt3kt",
+"n": "BOMBA DE EXTRAÇÃO HV SIMA",
+"cv": {
+"text_mm9v7rsn": "IT02",
+"text_mm9vwhzr": "10130",
+"text_mm9vzwqx": "INATIVADOR SIMA",
+"color_mm9vfd4p": {
+"label": "Bomba"
+},
+"text_mm9vd86r": "SIMA",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9vt3kt",
+"n": "MOTOR ELÉTRICO BOMBA DE EXTRAÇÃO HV SIMA",
+"cv": {
+"text_mm9v7rsn": "IT02",
+"text_mm9vwhzr": "10131",
+"text_mm9vzwqx": "INATIVADOR SIMA",
+"color_mm9vfd4p": {
+"label": "Motor"
+},
+"text_mm9vd86r": "SIMA",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9vt3kt",
+"n": "BOMBA DE CIRCULAÇÃO HV SIMA",
+"cv": {
+"text_mm9v7rsn": "IT02",
+"text_mm9vwhzr": "10132",
+"text_mm9vzwqx": "INATIVADOR SIMA",
+"color_mm9vfd4p": {
+"label": "Bomba"
+},
+"text_mm9vd86r": "SIMA",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9vt3kt",
+"n": "MOTOR ELÉTRICO BOMBA DE CIRCULAÇÃO HV SIMA",
+"cv": {
+"text_mm9v7rsn": "IT02",
+"text_mm9vwhzr": "10133",
+"text_mm9vzwqx": "INATIVADOR SIMA",
+"color_mm9vfd4p": {
+"label": "Motor"
+},
+"text_mm9vd86r": "SIMA",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9vt3kt",
+"n": "VÁLVULA REGULADORA DE VAPOR INATIVADOR SIMA",
+"cv": {
+"text_mm9v7rsn": "IT02",
+"text_mm9vwhzr": "10134",
+"text_mm9vzwqx": "INATIVADOR SIMA",
+"color_mm9vfd4p": {
+"label": "Válvula"
+},
+"text_mm9vd86r": "SIMA",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9vt3kt",
+"n": "VÁLVULA MODULADORA VAPOR INATIVADOR SIMA",
+"cv": {
+"text_mm9v7rsn": "IT02",
+"text_mm9vwhzr": "10135",
+"text_mm9vzwqx": "INATIVADOR SIMA",
+"color_mm9vfd4p": {
+"label": "Válvula"
+},
+"text_mm9vd86r": "SIMA",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9vt3kt",
+"n": "VÁLVULA DE SEGURANÇA 01 INATIVADOR SIMA",
+"cv": {
+"text_mm9v7rsn": "IT02",
+"text_mm9vwhzr": "10136",
+"text_mm9vzwqx": "INATIVADOR SIMA",
+"color_mm9vfd4p": {
+"label": "Válvula"
+},
+"text_mm9vd86r": "SIMA",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9vt3kt",
+"n": "VÁLVULA DE SEGURANÇA 02 INATIVADOR SIMA",
+"cv": {
+"text_mm9v7rsn": "IT02",
+"text_mm9vwhzr": "10137",
+"text_mm9vzwqx": "INATIVADOR SIMA",
+"color_mm9vfd4p": {
+"label": "Válvula"
+},
+"text_mm9vd86r": "SIMA",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9v7cbx",
+"n": "VIBRABREQUIM BOMBA PISTÃO TROPICAL",
+"cv": {
+"text_mm9v7rsn": "BP01",
+"text_mm9vwhzr": "10187",
+"text_mm9vzwqx": "BOMBA PISTÃO TROPICAL",
+"color_mm9vfd4p": {
+"label": "Outros"
+},
+"text_mm9vd86r": "TROPICAL",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9v7cbx",
+"n": "CARTER BOMBA PISTÃO TROPICAL",
+"cv": {
+"text_mm9v7rsn": "BP01",
+"text_mm9vwhzr": "10188",
+"text_mm9vzwqx": "BOMBA PISTÃO TROPICAL",
+"color_mm9vfd4p": {
+"label": "Outros"
+},
+"text_mm9vd86r": "TROPICAL",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9v7cbx",
+"n": "CONJUNTO VÁLVULAS E SEDES BOMBA PISTÃO TROPICAL",
+"cv": {
+"text_mm9v7rsn": "BP01",
+"text_mm9vwhzr": "10189",
+"text_mm9vzwqx": "BOMBA PISTÃO TROPICAL",
+"color_mm9vfd4p": {
+"label": "Outros"
+},
+"text_mm9vd86r": "TROPICAL",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9v7cbx",
+"n": "CONJUNTO BOMBEAMENTO BOMBA PISTÃO TROPICAL",
+"cv": {
+"text_mm9v7rsn": "BP01",
+"text_mm9vwhzr": "10190",
+"text_mm9vzwqx": "BOMBA PISTÃO TROPICAL",
+"color_mm9vfd4p": {
+"label": "Outros"
+},
+"text_mm9vd86r": "TROPICAL",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9v7cbx",
+"n": "SISTEMA DE LUBRIFICAÇÃO BOMBA PISTÃO TROPICAL",
+"cv": {
+"text_mm9v7rsn": "BP01",
+"text_mm9vwhzr": "10191",
+"text_mm9vzwqx": "BOMBA PISTÃO TROPICAL",
+"color_mm9vfd4p": {
+"label": "Outros"
+},
+"text_mm9vd86r": "TROPICAL",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9v7cbx",
+"n": "SISTEMA DE RESFRIAMENTO BOMBA PISTÃO TROPICAL",
+"cv": {
+"text_mm9v7rsn": "BP01",
+"text_mm9vwhzr": "10192",
+"text_mm9vzwqx": "BOMBA PISTÃO TROPICAL",
+"color_mm9vfd4p": {
+"label": "Outros"
+},
+"text_mm9vd86r": "TROPICAL",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9v7cbx",
+"n": "MOTOR ELÉTRICO BOMBA PISTÃO TROPICAL",
+"cv": {
+"text_mm9v7rsn": "BP01",
+"text_mm9vwhzr": "10193",
+"text_mm9vzwqx": "BOMBA PISTÃO TROPICAL",
+"color_mm9vfd4p": {
+"label": "Motor"
+},
+"text_mm9vd86r": "TROPICAL",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9v7cbx",
+"n": "VIBRABREQUIM BOMBA PISTÃO SIMA",
+"cv": {
+"text_mm9v7rsn": "BP02",
+"text_mm9vwhzr": "10306",
+"text_mm9vzwqx": "BOMBA PISTÃO SIMA",
+"color_mm9vfd4p": {
+"label": "Outros"
+},
+"text_mm9vd86r": "SIMA",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9v7cbx",
+"n": "CARTER BOMBA PISTÃO SIMA",
+"cv": {
+"text_mm9v7rsn": "BP02",
+"text_mm9vwhzr": "10307",
+"text_mm9vzwqx": "BOMBA PISTÃO SIMA",
+"color_mm9vfd4p": {
+"label": "Outros"
+},
+"text_mm9vd86r": "SIMA",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9v7cbx",
+"n": "CONJUNTO VÁLVULAS E SEDES BOMBA PISTÃO SIMA",
+"cv": {
+"text_mm9v7rsn": "BP02",
+"text_mm9vwhzr": "10308",
+"text_mm9vzwqx": "BOMBA PISTÃO SIMA",
+"color_mm9vfd4p": {
+"label": "Outros"
+},
+"text_mm9vd86r": "SIMA",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9v7cbx",
+"n": "CONJUNTO BOMBEAMENTO BOMBA PISTÃO SIMA",
+"cv": {
+"text_mm9v7rsn": "BP02",
+"text_mm9vwhzr": "10309",
+"text_mm9vzwqx": "BOMBA PISTÃO SIMA",
+"color_mm9vfd4p": {
+"label": "Outros"
+},
+"text_mm9vd86r": "SIMA",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9v7cbx",
+"n": "SISTEMA DE LUBRIFICAÇÃO BOMBA PISTÃO SIMA",
+"cv": {
+"text_mm9v7rsn": "BP02",
+"text_mm9vwhzr": "10310",
+"text_mm9vzwqx": "BOMBA PISTÃO SIMA",
+"color_mm9vfd4p": {
+"label": "Outros"
+},
+"text_mm9vd86r": "SIMA",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9v7cbx",
+"n": "SISTEMA DE RESFRIAMENTO BOMBA PISTÃO SIMA",
+"cv": {
+"text_mm9v7rsn": "BP02",
+"text_mm9vwhzr": "10311",
+"text_mm9vzwqx": "BOMBA PISTÃO SIMA",
+"color_mm9vfd4p": {
+"label": "Outros"
+},
+"text_mm9vd86r": "SIMA",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9v7cbx",
+"n": "REDUTOR BOMBA PISTÃO SIMA",
+"cv": {
+"text_mm9v7rsn": "BP02",
+"text_mm9vwhzr": "10312",
+"text_mm9vzwqx": "BOMBA PISTÃO SIMA",
+"color_mm9vfd4p": {
+"label": "Redutor"
+},
+"text_mm9vd86r": "SIMA",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9v7cbx",
+"n": "MOTOR ELÉTRICO REDUTOR BOMBA PISTÃO SIMA",
+"cv": {
+"text_mm9v7rsn": "BP02",
+"text_mm9vwhzr": "10313",
+"text_mm9vzwqx": "BOMBA PISTÃO SIMA",
+"color_mm9vfd4p": {
+"label": "Motor"
+},
+"text_mm9vd86r": "SIMA",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9v7cbx",
+"n": "BOMBA DE CIRCULAÇÃO DE ÁGUA QUENTE PLANTA ASSÉPTICA TROPICAL",
+"cv": {
+"text_mm9v7rsn": "PA01",
+"text_mm9vwhzr": "10194",
+"text_mm9vzwqx": "PLANTA ASSÉPTICA TROPICAL",
+"color_mm9vfd4p": {
+"label": "Bomba"
+},
+"text_mm9vd86r": "TROPICAL",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9v7cbx",
+"n": "MOTOR ELÉTRICO BOMBA DE CIRCULAÇÃO DE ÁGUA QUENTE",
+"cv": {
+"text_mm9v7rsn": "PA01",
+"text_mm9vwhzr": "10195",
+"text_mm9vzwqx": "PLANTA ASSÉPTICA TROPICAL",
+"color_mm9vfd4p": {
+"label": "Motor"
+},
+"text_mm9vd86r": "TROPICAL",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9v7cbx",
+"n": "BOMBA DE CIRCULAÇÃO DE ÁGUA QUENTE BARREIRAS DE VAPOR",
+"cv": {
+"text_mm9v7rsn": "PA01",
+"text_mm9vwhzr": "10196",
+"text_mm9vzwqx": "PLANTA ASSÉPTICA TROPICAL",
+"color_mm9vfd4p": {
+"label": "Bomba"
+},
+"text_mm9vd86r": "TROPICAL",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9v7cbx",
+"n": "MOTOR ELÉTRICO BOMBA DE CIRCULAÇÃO DE ÁGUA QUENTE BARREIRAS DE VAPOR",
+"cv": {
+"text_mm9v7rsn": "PA01",
+"text_mm9vwhzr": "10197",
+"text_mm9vzwqx": "PLANTA ASSÉPTICA TROPICAL",
+"color_mm9vfd4p": {
+"label": "Motor"
+},
+"text_mm9vd86r": "TROPICAL",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9v7cbx",
+"n": "VÁLVULA DE BLOQUEIO DE PRODUTO PARA O HOLDING DE RESFRIAMENTO",
+"cv": {
+"text_mm9v7rsn": "PA01",
+"text_mm9vwhzr": "10198",
+"text_mm9vzwqx": "PLANTA ASSÉPTICA TROPICAL",
+"color_mm9vfd4p": {
+"label": "Válvula"
+},
+"text_mm9vd86r": "TROPICAL",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9v7cbx",
+"n": "VÁLVULA DE RECICLO PLANTA ASSÉPTICA TROPICAL",
+"cv": {
+"text_mm9v7rsn": "PA01",
+"text_mm9vwhzr": "10199",
+"text_mm9vzwqx": "PLANTA ASSÉPTICA TROPICAL",
+"color_mm9vfd4p": {
+"label": "Válvula"
+},
+"text_mm9vd86r": "TROPICAL",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9v7cbx",
+"n": "VÁLVULA DE RETENÇÃO PLANTA ASSÉPTICA TROPICAL",
+"cv": {
+"text_mm9v7rsn": "PA01",
+"text_mm9vwhzr": "10200",
+"text_mm9vzwqx": "PLANTA ASSÉPTICA TROPICAL",
+"color_mm9vfd4p": {
+"label": "Válvula"
+},
+"text_mm9vd86r": "TROPICAL",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9v7cbx",
+"n": "VÁLVULA REGULADORA DO FLUXO DE ÁGUA DE RESFRIAMENTO",
+"cv": {
+"text_mm9v7rsn": "PA01",
+"text_mm9vwhzr": "10201",
+"text_mm9vzwqx": "PLANTA ASSÉPTICA TROPICAL",
+"color_mm9vfd4p": {
+"label": "Válvula"
+},
+"text_mm9vd86r": "TROPICAL",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9v7cbx",
+"n": "VÁLVULA MANUAL DO FLUXO DE ÁGUA DE RESFRIAMENTO",
+"cv": {
+"text_mm9v7rsn": "PA01",
+"text_mm9vwhzr": "10202",
+"text_mm9vzwqx": "PLANTA ASSÉPTICA TROPICAL",
+"color_mm9vfd4p": {
+"label": "Válvula"
+},
+"text_mm9vd86r": "TROPICAL",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9v7cbx",
+"n": "VÁLVULA DE ENTRADA PARA O ESTERILIZADOR",
+"cv": {
+"text_mm9v7rsn": "PA01",
+"text_mm9vwhzr": "10203",
+"text_mm9vzwqx": "PLANTA ASSÉPTICA TROPICAL",
+"color_mm9vfd4p": {
+"label": "Válvula"
+},
+"text_mm9vd86r": "TROPICAL",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9v7cbx",
+"n": "BOMBA DE CIP PLANTA ASSÉPTICA TROPICAL",
+"cv": {
+"text_mm9v7rsn": "PA01",
+"text_mm9vwhzr": "10204",
+"text_mm9vzwqx": "PLANTA ASSÉPTICA TROPICAL",
+"color_mm9vfd4p": {
+"label": "Bomba"
+},
+"text_mm9vd86r": "TROPICAL",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9v7cbx",
+"n": "MOTOR ELÉTRICO BOMBA DE CIPI PLANTA ASSÉPTICA TROPICAL",
+"cv": {
+"text_mm9v7rsn": "PA01",
+"text_mm9vwhzr": "10205",
+"text_mm9vzwqx": "PLANTA ASSÉPTICA TROPICAL",
+"color_mm9vfd4p": {
+"label": "Motor"
+},
+"text_mm9vd86r": "TROPICAL",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9v7cbx",
+"n": "VÁLVULA DE BLOQUEIO DE CIP PLANTA ASSÉPTICA TROPICAL",
+"cv": {
+"text_mm9v7rsn": "PA01",
+"text_mm9vwhzr": "10206",
+"text_mm9vzwqx": "PLANTA ASSÉPTICA TROPICAL",
+"color_mm9vfd4p": {
+"label": "Válvula"
+},
+"text_mm9vd86r": "TROPICAL",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9v7cbx",
+"n": "VÁLVULA DE ENTRADA DE SOLUÇÃO PLANTA ASSÉPTICA TROPICAL",
+"cv": {
+"text_mm9v7rsn": "PA01",
+"text_mm9vwhzr": "10207",
+"text_mm9vzwqx": "PLANTA ASSÉPTICA TROPICAL",
+"color_mm9vfd4p": {
+"label": "Válvula"
+},
+"text_mm9vd86r": "TROPICAL",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9v7cbx",
+"n": "TANQUE 01 DE PRODUTO DE LIMPEZA PLANTA ASSÉPTICA TROPICAL",
+"cv": {
+"text_mm9v7rsn": "PA01",
+"text_mm9vwhzr": "10208",
+"text_mm9vzwqx": "PLANTA ASSÉPTICA TROPICAL",
+"color_mm9vfd4p": {
+"label": "Outros"
+},
+"text_mm9vd86r": "TROPICAL",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9v7cbx",
+"n": "TANQUE 02 DE PRODUTO DE LIMPEZA PLANTA ASSÉPTICA TROPICAL",
+"cv": {
+"text_mm9v7rsn": "PA01",
+"text_mm9vwhzr": "10209",
+"text_mm9vzwqx": "PLANTA ASSÉPTICA TROPICAL",
+"color_mm9vfd4p": {
+"label": "Outros"
+},
+"text_mm9vd86r": "TROPICAL",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9v7cbx",
+"n": "TANQUE PULMÃO PLANTA ASSÉPTICA TROPICAL",
+"cv": {
+"text_mm9v7rsn": "PA01",
+"text_mm9vwhzr": "10210",
+"text_mm9vzwqx": "PLANTA ASSÉPTICA TROPICAL",
+"color_mm9vfd4p": {
+"label": "Outros"
+},
+"text_mm9vd86r": "TROPICAL",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9v7cbx",
+"n": "REDUTOR AGITADOR - TANQUE PULMÃO - PLANTA ASSÉPTICA TROPICAL",
+"cv": {
+"text_mm9v7rsn": "PA01",
+"text_mm9vwhzr": "10211",
+"text_mm9vzwqx": "PLANTA ASSÉPTICA TROPICAL",
+"color_mm9vfd4p": {
+"label": "Redutor"
+},
+"text_mm9vd86r": "TROPICAL",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9v7cbx",
+"n": "MOTOR ELETR. AGITADOR TQ.PULMÃO - PLANTA ASSÉP. TROPICAL",
+"cv": {
+"text_mm9v7rsn": "PA01",
+"text_mm9vwhzr": "10212",
+"text_mm9vzwqx": "PLANTA ASSÉPTICA TROPICAL",
+"color_mm9vfd4p": {
+"label": "Motor"
+},
+"text_mm9vd86r": "TROPICAL",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9v7cbx",
+"n": "AGITADOR TANQUE PULMÃO TQ PULMÃO - PLANTA ASSÉPTICA TROPICAL",
+"cv": {
+"text_mm9v7rsn": "PA01",
+"text_mm9vwhzr": "10213",
+"text_mm9vzwqx": "PLANTA ASSÉPTICA TROPICAL",
+"color_mm9vfd4p": {
+"label": "Outros"
+},
+"text_mm9vd86r": "TROPICAL",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9v7cbx",
+"n": "VÁLVULA DE LIBERAÇÃO DE PRODUTO PARA BOMBA",
+"cv": {
+"text_mm9v7rsn": "PA01",
+"text_mm9vwhzr": "10214",
+"text_mm9vzwqx": "PLANTA ASSÉPTICA TROPICAL",
+"color_mm9vfd4p": {
+"label": "Válvula"
+},
+"text_mm9vd86r": "TROPICAL",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9v7cbx",
+"n": "BOMBA DE EXTRAÇÃO DO TANQUE PULMÃO E ALIMENTAÇÃO DA BOMBA PISTÃO",
+"cv": {
+"text_mm9v7rsn": "PA01",
+"text_mm9vwhzr": "10215",
+"text_mm9vzwqx": "PLANTA ASSÉPTICA TROPICAL",
+"color_mm9vfd4p": {
+"label": "Bomba"
+},
+"text_mm9vd86r": "TROPICAL",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9v7cbx",
+"n": "FILTROS DE SAIDA DE PRODUTO DA BOMBA DE EXTRAÇÃO",
+"cv": {
+"text_mm9v7rsn": "PA01",
+"text_mm9vwhzr": "10216",
+"text_mm9vzwqx": "PLANTA ASSÉPTICA TROPICAL",
+"color_mm9vfd4p": {
+"label": "Outros"
+},
+"text_mm9vd86r": "TROPICAL",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9v7cbx",
+"n": "TANQUE TRANSMISSOR DE NIVEL DE ÁGUA QUENTE PLANTA ASSÉPTICA TROPICAL",
+"cv": {
+"text_mm9v7rsn": "PA01",
+"text_mm9vwhzr": "10217",
+"text_mm9vzwqx": "PLANTA ASSÉPTICA TROPICAL",
+"color_mm9vfd4p": {
+"label": "Outros"
+},
+"text_mm9vd86r": "TROPICAL",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9v7cbx",
+"n": "TANQUE TRANSMISSOR DE NIVEL DE PRODUTO DE LIMPEZA PLANTA ASSÉPTICA TROPICAL",
+"cv": {
+"text_mm9v7rsn": "PA01",
+"text_mm9vwhzr": "10218",
+"text_mm9vzwqx": "PLANTA ASSÉPTICA TROPICAL",
+"color_mm9vfd4p": {
+"label": "Outros"
+},
+"text_mm9vd86r": "TROPICAL",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9v7cbx",
+"n": "VALVULA MODULADORA DE VAPOR PLANTA ASSEPTICA TROPICAL",
+"cv": {
+"text_mm9v7rsn": "PA01",
+"text_mm9vwhzr": "10329",
+"text_mm9vzwqx": "PLANTA ASSÉPTICA TROPICAL",
+"color_mm9vfd4p": {
+"label": "Válvula"
+},
+"text_mm9vd86r": "TROPICAL",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9v7cbx",
+"n": "BOMBA DE ALIMENTAÇÃO DA BOMBA PISTÃO SIMA",
+"cv": {
+"text_mm9v7rsn": "PA02",
+"text_mm9vwhzr": "10314",
+"text_mm9vzwqx": "PLANTA ASSÉPTICA SIMA",
+"color_mm9vfd4p": {
+"label": "Bomba"
+},
+"text_mm9vd86r": "SIMA",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9v7cbx",
+"n": "MOTOR ELÉTRICO DA BOMBA DE ALIMENTAÇÃO DA BOMBA PISTÃO SIMA",
+"cv": {
+"text_mm9v7rsn": "PA02",
+"text_mm9vwhzr": "10315",
+"text_mm9vzwqx": "PLANTA ASSÉPTICA SIMA",
+"color_mm9vfd4p": {
+"label": "Motor"
+},
+"text_mm9vd86r": "SIMA",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9v7cbx",
+"n": "BOMBA DE CIP PLANTA ASSÉPTICA SIMA",
+"cv": {
+"text_mm9v7rsn": "PA02",
+"text_mm9vwhzr": "10316",
+"text_mm9vzwqx": "PLANTA ASSÉPTICA SIMA",
+"color_mm9vfd4p": {
+"label": "Bomba"
+},
+"text_mm9vd86r": "SIMA",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9v7cbx",
+"n": "MOTOR ELÉTRICO DA BOMBA DE CIP PLANTA ASSÉPTICA SIMA",
+"cv": {
+"text_mm9v7rsn": "PA02",
+"text_mm9vwhzr": "10317",
+"text_mm9vzwqx": "PLANTA ASSÉPTICA SIMA",
+"color_mm9vfd4p": {
+"label": "Motor"
+},
+"text_mm9vd86r": "SIMA",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9v7cbx",
+"n": "TANQUE PULMÃO DA BOMBA PISTÃO SIMA",
+"cv": {
+"text_mm9v7rsn": "PA02",
+"text_mm9vwhzr": "10318",
+"text_mm9vzwqx": "PLANTA ASSÉPTICA SIMA",
+"color_mm9vfd4p": {
+"label": "Outros"
+},
+"text_mm9vd86r": "SIMA",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9v7cbx",
+"n": "TANQUE PULMÃO DE ENVIO PARA PREPARAÇÃO SIMA",
+"cv": {
+"text_mm9v7rsn": "PA02",
+"text_mm9vwhzr": "10319",
+"text_mm9vzwqx": "PLANTA ASSÉPTICA SIMA",
+"color_mm9vfd4p": {
+"label": "Outros"
+},
+"text_mm9vd86r": "SIMA",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9v7cbx",
+"n": "BOMBA DE ENVIO PARA PREPARAÇÃO SIMA",
+"cv": {
+"text_mm9v7rsn": "PA02",
+"text_mm9vwhzr": "10320",
+"text_mm9vzwqx": "PLANTA ASSÉPTICA SIMA",
+"color_mm9vfd4p": {
+"label": "Bomba"
+},
+"text_mm9vd86r": "SIMA",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9v7cbx",
+"n": "MOTOR ELÉTRICO BOMBA DE ENVIO PARA PREPARAÇÃO SIMA",
+"cv": {
+"text_mm9v7rsn": "PA02",
+"text_mm9vwhzr": "10321",
+"text_mm9vzwqx": "PLANTA ASSÉPTICA SIMA",
+"color_mm9vfd4p": {
+"label": "Motor"
+},
+"text_mm9vd86r": "SIMA",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9v7cbx",
+"n": "VÁLVULA PED DE CIP SIMA",
+"cv": {
+"text_mm9v7rsn": "PA02",
+"text_mm9vwhzr": "10322",
+"text_mm9vzwqx": "PLANTA ASSÉPTICA SIMA",
+"color_mm9vfd4p": {
+"label": "Válvula"
+},
+"text_mm9vd86r": "SIMA",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9v7cbx",
+"n": "BOMBA DE CIRCULAÇÃO DE ÁGUA QUENTE PLANTA ASSÉPTICA SIMA",
+"cv": {
+"text_mm9v7rsn": "PA02",
+"text_mm9vwhzr": "10323",
+"text_mm9vzwqx": "PLANTA ASSÉPTICA SIMA",
+"color_mm9vfd4p": {
+"label": "Bomba"
+},
+"text_mm9vd86r": "SIMA",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9v7cbx",
+"n": "MOTOR ELÉTRICO BOMBA DE CIRCULAÇÃO DE ÁGUA QUENTE PLANTA ASSÉPTICA SIMA",
+"cv": {
+"text_mm9v7rsn": "PA02",
+"text_mm9vwhzr": "10324",
+"text_mm9vzwqx": "PLANTA ASSÉPTICA SIMA",
+"color_mm9vfd4p": {
+"label": "Motor"
+},
+"text_mm9vd86r": "SIMA",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9v7cbx",
+"n": "TANQUE DE NIVEL DE ÁGUA QUENTE PLANTA ASSÉPTICA SIMA",
+"cv": {
+"text_mm9v7rsn": "PA02",
+"text_mm9vwhzr": "10325",
+"text_mm9vzwqx": "PLANTA ASSÉPTICA SIMA",
+"color_mm9vfd4p": {
+"label": "Outros"
+},
+"text_mm9vd86r": "SIMA",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9v7cbx",
+"n": "VÁLVULA DE ENTRADA DE ÁGUA INDUSTRIAL PLANTA ASSÉPTICA SIMA",
+"cv": {
+"text_mm9v7rsn": "PA02",
+"text_mm9vwhzr": "10326",
+"text_mm9vzwqx": "PLANTA ASSÉPTICA SIMA",
+"color_mm9vfd4p": {
+"label": "Válvula"
+},
+"text_mm9vd86r": "SIMA",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9v7cbx",
+"n": "BOMBA DE RESFRIAMENTO DA PLANTA ASSÉPTICA SIMA",
+"cv": {
+"text_mm9v7rsn": "PA02",
+"text_mm9vwhzr": "10327",
+"text_mm9vzwqx": "PLANTA ASSÉPTICA SIMA",
+"color_mm9vfd4p": {
+"label": "Bomba"
+},
+"text_mm9vd86r": "SIMA",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9v7cbx",
+"n": "MOTOR ELÉTRICO DA BOMBA DE RESFRIAMENTO DA PLANTA ASSÉPTICA SIMA",
+"cv": {
+"text_mm9v7rsn": "PA02",
+"text_mm9vwhzr": "10328",
+"text_mm9vzwqx": "PLANTA ASSÉPTICA SIMA",
+"color_mm9vfd4p": {
+"label": "Motor"
+},
+"text_mm9vd86r": "SIMA",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9v82nr",
+"n": "ESTEIRA DE ENTRADA DE TAMBOR ENCHEDEIRA ASSÉPTICA TROPICAL 01",
+"cv": {
+"text_mm9v7rsn": "EA01",
+"text_mm9vwhzr": "10219",
+"text_mm9vzwqx": "ENCHEDEIRA ASSÉPTICA TROPICAL 01",
+"color_mm9vfd4p": {
+"label": "Outros"
+},
+"text_mm9vd86r": "TROPICAL",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9v82nr",
+"n": "REDUTOR DA ESTEIRA DE ENTRADA DE TAMBOR ENCHEDEIRA TROPICAL 01",
+"cv": {
+"text_mm9v7rsn": "EA01",
+"text_mm9vwhzr": "10220",
+"text_mm9vzwqx": "ENCHEDEIRA ASSÉPTICA TROPICAL 01",
+"color_mm9vfd4p": {
+"label": "Redutor"
+},
+"text_mm9vd86r": "TROPICAL",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9v82nr",
+"n": "MOTOR ELÉTRICO DO REDUTOR DA ESTEIRA DE ENTRADA DE TAMBOR ENCHEDEIRA TROPICAL 01",
+"cv": {
+"text_mm9v7rsn": "EA01",
+"text_mm9vwhzr": "10221",
+"text_mm9vzwqx": "ENCHEDEIRA ASSÉPTICA TROPICAL 01",
+"color_mm9vfd4p": {
+"label": "Motor"
+},
+"text_mm9vd86r": "TROPICAL",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9v82nr",
+"n": "ESTEIRA DE ENVASE ENCHEDEIRA TROPICAL 01",
+"cv": {
+"text_mm9v7rsn": "EA01",
+"text_mm9vwhzr": "10222",
+"text_mm9vzwqx": "ENCHEDEIRA ASSÉPTICA TROPICAL 01",
+"color_mm9vfd4p": {
+"label": "Outros"
+},
+"text_mm9vd86r": "TROPICAL",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9v82nr",
+"n": "REDUTOR ESTEIRA DE ENVASE ENCHEDEIRA TROPICAL 01",
+"cv": {
+"text_mm9v7rsn": "EA01",
+"text_mm9vwhzr": "10223",
+"text_mm9vzwqx": "ENCHEDEIRA ASSÉPTICA TROPICAL 01",
+"color_mm9vfd4p": {
+"label": "Redutor"
+},
+"text_mm9vd86r": "TROPICAL",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9v82nr",
+"n": "MOTOR ELÉTRICO REDUTOR ESTEIRA DE ENVASE ENCHEDEIRA TROPICAL 01",
+"cv": {
+"text_mm9v7rsn": "EA01",
+"text_mm9vwhzr": "10224",
+"text_mm9vzwqx": "ENCHEDEIRA ASSÉPTICA TROPICAL 01",
+"color_mm9vfd4p": {
+"label": "Motor"
+},
+"text_mm9vd86r": "TROPICAL",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9v82nr",
+"n": "ESTEIRA DE SAIDA DE TAMBOR ENCHEDEIRA ASSÉPTICA TROPICAL 01",
+"cv": {
+"text_mm9v7rsn": "EA01",
+"text_mm9vwhzr": "10225",
+"text_mm9vzwqx": "ENCHEDEIRA ASSÉPTICA TROPICAL 01",
+"color_mm9vfd4p": {
+"label": "Outros"
+},
+"text_mm9vd86r": "TROPICAL",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9v82nr",
+"n": "REDUTOR DA ESTEIRA DE SAIDA DE TAMBOR ENCHEDEIRA ASSÉPTICA TROPICAL 01",
+"cv": {
+"text_mm9v7rsn": "EA01",
+"text_mm9vwhzr": "10226",
+"text_mm9vzwqx": "ENCHEDEIRA ASSÉPTICA TROPICAL 01",
+"color_mm9vfd4p": {
+"label": "Redutor"
+},
+"text_mm9vd86r": "TROPICAL",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9v82nr",
+"n": "MOTOR ELÉTRICO REDUTOR DA ESTEIRA DE SAIDA DE TAMBOR ENCHEDEIRA ASSÉPTICA TROPICAL 01",
+"cv": {
+"text_mm9v7rsn": "EA01",
+"text_mm9vwhzr": "10227",
+"text_mm9vzwqx": "ENCHEDEIRA ASSÉPTICA TROPICAL 01",
+"color_mm9vfd4p": {
+"label": "Motor"
+},
+"text_mm9vd86r": "TROPICAL",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9v82nr",
+"n": "REDUTOR DO FUSO DA CABEÇA DA ENCHEDEIRA ASSÉPTICA TROPICAL 01",
+"cv": {
+"text_mm9v7rsn": "EA01",
+"text_mm9vwhzr": "10228",
+"text_mm9vzwqx": "ENCHEDEIRA ASSÉPTICA TROPICAL 01",
+"color_mm9vfd4p": {
+"label": "Redutor"
+},
+"text_mm9vd86r": "TROPICAL",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9v82nr",
+"n": "MOTOR ELÉTRICO DO REDUTOR DO FUSO DA CABEÇA DA ENCHEDEIRA ASSÉPTICA TROPICAL 01",
+"cv": {
+"text_mm9v7rsn": "EA01",
+"text_mm9vwhzr": "10229",
+"text_mm9vzwqx": "ENCHEDEIRA ASSÉPTICA TROPICAL 01",
+"color_mm9vfd4p": {
+"label": "Motor"
+},
+"text_mm9vd86r": "TROPICAL",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9v82nr",
+"n": "PAINEL OPERACIONAL ENCHEDEIRA ASSÉPTICA TROPICAL 01",
+"cv": {
+"text_mm9v7rsn": "EA01",
+"text_mm9vwhzr": "10230",
+"text_mm9vzwqx": "ENCHEDEIRA ASSÉPTICA TROPICAL 01",
+"color_mm9vfd4p": {
+"label": "Outros"
+},
+"text_mm9vd86r": "TROPICAL",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9v82nr",
+"n": "ESTEIRA DE ENTRADA DE TAMBOR ENCHEDEIRA ASSÉPTICA TROPICAL 02",
+"cv": {
+"text_mm9v7rsn": "EA02",
+"text_mm9vwhzr": "10231",
+"text_mm9vzwqx": "ENCHEDEIRA ASSÉPTICA TROPICAL 02",
+"color_mm9vfd4p": {
+"label": "Outros"
+},
+"text_mm9vd86r": "TROPICAL",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9v82nr",
+"n": "REDUTOR DA ESTEIRA DE ENTRADA DE TAMBOR ENCHEDEIRA TROPICAL 02",
+"cv": {
+"text_mm9v7rsn": "EA02",
+"text_mm9vwhzr": "10232",
+"text_mm9vzwqx": "ENCHEDEIRA ASSÉPTICA TROPICAL 02",
+"color_mm9vfd4p": {
+"label": "Redutor"
+},
+"text_mm9vd86r": "TROPICAL",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9v82nr",
+"n": "MOTOR ELÉTRICO DO REDUTOR DA ESTEIRA DE ENTRADA DE TAMBOR ENCHEDEIRA TROPICAL 02",
+"cv": {
+"text_mm9v7rsn": "EA02",
+"text_mm9vwhzr": "10233",
+"text_mm9vzwqx": "ENCHEDEIRA ASSÉPTICA TROPICAL 02",
+"color_mm9vfd4p": {
+"label": "Motor"
+},
+"text_mm9vd86r": "TROPICAL",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9v82nr",
+"n": "ESTEIRA DE ENVASE ENCHEDEIRA TROPICAL 02",
+"cv": {
+"text_mm9v7rsn": "EA02",
+"text_mm9vwhzr": "10234",
+"text_mm9vzwqx": "ENCHEDEIRA ASSÉPTICA TROPICAL 02",
+"color_mm9vfd4p": {
+"label": "Outros"
+},
+"text_mm9vd86r": "TROPICAL",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9v82nr",
+"n": "REDUTOR ESTEIRA DE ENVASE ENCHEDEIRA TROPICAL 02",
+"cv": {
+"text_mm9v7rsn": "EA02",
+"text_mm9vwhzr": "10235",
+"text_mm9vzwqx": "ENCHEDEIRA ASSÉPTICA TROPICAL 02",
+"color_mm9vfd4p": {
+"label": "Redutor"
+},
+"text_mm9vd86r": "TROPICAL",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9v82nr",
+"n": "MOTOR ELÉTRICO REDUTOR ESTEIRA DE ENVASE ENCHEDEIRA TROPICAL 02",
+"cv": {
+"text_mm9v7rsn": "EA02",
+"text_mm9vwhzr": "10236",
+"text_mm9vzwqx": "ENCHEDEIRA ASSÉPTICA TROPICAL 02",
+"color_mm9vfd4p": {
+"label": "Motor"
+},
+"text_mm9vd86r": "TROPICAL",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9v82nr",
+"n": "ESTEIRA DE SAIDA DE TAMBOR ENCHEDEIRA ASSÉPTICA TROPICAL 02",
+"cv": {
+"text_mm9v7rsn": "EA02",
+"text_mm9vwhzr": "10237",
+"text_mm9vzwqx": "ENCHEDEIRA ASSÉPTICA TROPICAL 02",
+"color_mm9vfd4p": {
+"label": "Outros"
+},
+"text_mm9vd86r": "TROPICAL",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9v82nr",
+"n": "REDUTOR DA ESTEIRA DE SAIDA DE TAMBOR ENCHEDEIRA ASSÉPTICA TROPICAL 02",
+"cv": {
+"text_mm9v7rsn": "EA02",
+"text_mm9vwhzr": "10238",
+"text_mm9vzwqx": "ENCHEDEIRA ASSÉPTICA TROPICAL 02",
+"color_mm9vfd4p": {
+"label": "Redutor"
+},
+"text_mm9vd86r": "TROPICAL",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9v82nr",
+"n": "MOTOR ELÉTRICO REDUTOR DA ESTEIRA DE SAIDA DE TAMBOR ENCHEDEIRA ASSÉPTICA TROPICAL 02",
+"cv": {
+"text_mm9v7rsn": "EA02",
+"text_mm9vwhzr": "10239",
+"text_mm9vzwqx": "ENCHEDEIRA ASSÉPTICA TROPICAL 02",
+"color_mm9vfd4p": {
+"label": "Motor"
+},
+"text_mm9vd86r": "TROPICAL",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9v82nr",
+"n": "REDUTOR DO FUSO DA CABEÇA DA ENCHEDEIRA ASSÉPTICA TROPICAL 02",
+"cv": {
+"text_mm9v7rsn": "EA02",
+"text_mm9vwhzr": "10240",
+"text_mm9vzwqx": "ENCHEDEIRA ASSÉPTICA TROPICAL 02",
+"color_mm9vfd4p": {
+"label": "Redutor"
+},
+"text_mm9vd86r": "TROPICAL",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9v82nr",
+"n": "MOTOR ELÉTRICO DO REDUTOR DO FUSO DA CABEÇA DA ENCHEDEIRA ASSÉPTICA TROPICAL 02",
+"cv": {
+"text_mm9v7rsn": "EA02",
+"text_mm9vwhzr": "10241",
+"text_mm9vzwqx": "ENCHEDEIRA ASSÉPTICA TROPICAL 02",
+"color_mm9vfd4p": {
+"label": "Motor"
+},
+"text_mm9vd86r": "TROPICAL",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9v82nr",
+"n": "PAINEL OPERACIONAL ENCHEDEIRA ASSÉPTICA TROPICAL 02",
+"cv": {
+"text_mm9v7rsn": "EA02",
+"text_mm9vwhzr": "10242",
+"text_mm9vzwqx": "ENCHEDEIRA ASSÉPTICA TROPICAL 02",
+"color_mm9vfd4p": {
+"label": "Outros"
+},
+"text_mm9vd86r": "TROPICAL",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9v82nr",
+"n": "ESTEIRA DE ENTRADA DE TAMBOR ENCHEDEIRA ASSÉPTICA SIMA 01",
+"cv": {
+"text_mm9v7rsn": "EA03",
+"text_mm9vwhzr": "10243",
+"text_mm9vzwqx": "ENCHEDEIRA ASSÉPTICA SIMA 01",
+"color_mm9vfd4p": {
+"label": "Outros"
+},
+"text_mm9vd86r": "SIMA",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9v82nr",
+"n": "REDUTOR DA ESTEIRA DE ENTRADA DE TAMBOR SIMA 01",
+"cv": {
+"text_mm9v7rsn": "EA03",
+"text_mm9vwhzr": "10244",
+"text_mm9vzwqx": "ENCHEDEIRA ASSÉPTICA SIMA 01",
+"color_mm9vfd4p": {
+"label": "Redutor"
+},
+"text_mm9vd86r": "SIMA",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9v82nr",
+"n": "MOTOR ELÉTRICO DO REDUTOR DA ESTEIRA DE ENTRADA DE TAMBOR SIMA 01",
+"cv": {
+"text_mm9v7rsn": "EA03",
+"text_mm9vwhzr": "10245",
+"text_mm9vzwqx": "ENCHEDEIRA ASSÉPTICA SIMA 01",
+"color_mm9vfd4p": {
+"label": "Motor"
+},
+"text_mm9vd86r": "SIMA",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9v82nr",
+"n": "ESTEIRA DE ENVASE ENCHEDEIRA SIMA 01",
+"cv": {
+"text_mm9v7rsn": "EA03",
+"text_mm9vwhzr": "10246",
+"text_mm9vzwqx": "ENCHEDEIRA ASSÉPTICA SIMA 01",
+"color_mm9vfd4p": {
+"label": "Outros"
+},
+"text_mm9vd86r": "SIMA",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9v82nr",
+"n": "REDUTOR ESTEIRA DE ENVASE SIMA 01",
+"cv": {
+"text_mm9v7rsn": "EA03",
+"text_mm9vwhzr": "10247",
+"text_mm9vzwqx": "ENCHEDEIRA ASSÉPTICA SIMA 01",
+"color_mm9vfd4p": {
+"label": "Redutor"
+},
+"text_mm9vd86r": "SIMA",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9v82nr",
+"n": "MOTOR ELÉTRICO REDUTOR ESTEIRA DE ENVASE SIMA 01",
+"cv": {
+"text_mm9v7rsn": "EA03",
+"text_mm9vwhzr": "10248",
+"text_mm9vzwqx": "ENCHEDEIRA ASSÉPTICA SIMA 01",
+"color_mm9vfd4p": {
+"label": "Motor"
+},
+"text_mm9vd86r": "SIMA",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9v82nr",
+"n": "ESTEIRA DE SAIDA DE TAMBOR ENCHEDEIRA ASSÉPTICA SIMA 01",
+"cv": {
+"text_mm9v7rsn": "EA03",
+"text_mm9vwhzr": "10249",
+"text_mm9vzwqx": "ENCHEDEIRA ASSÉPTICA SIMA 01",
+"color_mm9vfd4p": {
+"label": "Outros"
+},
+"text_mm9vd86r": "SIMA",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9v82nr",
+"n": "REDUTOR DA ESTEIRA DE SAIDA DE TAMBOR ENCHEDEIRA ASSÉPTICA SIMA 01",
+"cv": {
+"text_mm9v7rsn": "EA03",
+"text_mm9vwhzr": "10250",
+"text_mm9vzwqx": "ENCHEDEIRA ASSÉPTICA SIMA 01",
+"color_mm9vfd4p": {
+"label": "Redutor"
+},
+"text_mm9vd86r": "SIMA",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9v82nr",
+"n": "MOTOR ELÉTRICO REDUTOR DA ESTEIRA DE SAIDA DE TAMBOR ENCHEDEIRA ASSÉPTICA SIMA 01",
+"cv": {
+"text_mm9v7rsn": "EA03",
+"text_mm9vwhzr": "10251",
+"text_mm9vzwqx": "ENCHEDEIRA ASSÉPTICA SIMA 01",
+"color_mm9vfd4p": {
+"label": "Motor"
+},
+"text_mm9vd86r": "SIMA",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9v82nr",
+"n": "REDUTOR DO FUSO DA CABEÇA DA ENCHEDEIRA ASSÉPTICA SIMA 01",
+"cv": {
+"text_mm9v7rsn": "EA03",
+"text_mm9vwhzr": "10252",
+"text_mm9vzwqx": "ENCHEDEIRA ASSÉPTICA SIMA 01",
+"color_mm9vfd4p": {
+"label": "Redutor"
+},
+"text_mm9vd86r": "SIMA",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9v82nr",
+"n": "MOTOR ELÉTRICO DO REDUTOR DO FUSO DA CABEÇA DA ENCHEDEIRA ASSÉPTICA SIMA 01",
+"cv": {
+"text_mm9v7rsn": "EA03",
+"text_mm9vwhzr": "10253",
+"text_mm9vzwqx": "ENCHEDEIRA ASSÉPTICA SIMA 01",
+"color_mm9vfd4p": {
+"label": "Motor"
+},
+"text_mm9vd86r": "SIMA",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9v82nr",
+"n": "PAINEL OPERACIONAL ENCHEDEIRA ASSÉPTICA SIMA 01",
+"cv": {
+"text_mm9v7rsn": "EA03",
+"text_mm9vwhzr": "10254",
+"text_mm9vzwqx": "ENCHEDEIRA ASSÉPTICA SIMA 01",
+"color_mm9vfd4p": {
+"label": "Outros"
+},
+"text_mm9vd86r": "SIMA",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9v82nr",
+"n": "ESTEIRA DE ENTRADA DE TAMBOR ENCHEDEIRA ASSÉPTICA SIMA 02",
+"cv": {
+"text_mm9v7rsn": "EA04",
+"text_mm9vwhzr": "10255",
+"text_mm9vzwqx": "ENCHEDEIRA ASSÉPTICA SIMA 02",
+"color_mm9vfd4p": {
+"label": "Outros"
+},
+"text_mm9vd86r": "SIMA",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9v82nr",
+"n": "REDUTOR DA ESTEIRA DE ENTRADA DE TAMBOR SIMA 02",
+"cv": {
+"text_mm9v7rsn": "EA04",
+"text_mm9vwhzr": "10256",
+"text_mm9vzwqx": "ENCHEDEIRA ASSÉPTICA SIMA 02",
+"color_mm9vfd4p": {
+"label": "Redutor"
+},
+"text_mm9vd86r": "SIMA",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9v82nr",
+"n": "MOTOR ELÉTRICO DO REDUTOR DA ESTEIRA DE ENTRADA DE TAMBOR SIMA 02",
+"cv": {
+"text_mm9v7rsn": "EA04",
+"text_mm9vwhzr": "10257",
+"text_mm9vzwqx": "ENCHEDEIRA ASSÉPTICA SIMA 02",
+"color_mm9vfd4p": {
+"label": "Motor"
+},
+"text_mm9vd86r": "SIMA",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9v82nr",
+"n": "ESTEIRA DE ENVASE ENCHEDEIRA SIMA 02",
+"cv": {
+"text_mm9v7rsn": "EA04",
+"text_mm9vwhzr": "10258",
+"text_mm9vzwqx": "ENCHEDEIRA ASSÉPTICA SIMA 02",
+"color_mm9vfd4p": {
+"label": "Outros"
+},
+"text_mm9vd86r": "SIMA",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9v82nr",
+"n": "REDUTOR ESTEIRA DE ENVASE SIMA 02",
+"cv": {
+"text_mm9v7rsn": "EA04",
+"text_mm9vwhzr": "10259",
+"text_mm9vzwqx": "ENCHEDEIRA ASSÉPTICA SIMA 02",
+"color_mm9vfd4p": {
+"label": "Redutor"
+},
+"text_mm9vd86r": "SIMA",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9v82nr",
+"n": "MOTOR ELÉTRICO REDUTOR ESTEIRA DE ENVASE SIMA 02",
+"cv": {
+"text_mm9v7rsn": "EA04",
+"text_mm9vwhzr": "10260",
+"text_mm9vzwqx": "ENCHEDEIRA ASSÉPTICA SIMA 02",
+"color_mm9vfd4p": {
+"label": "Motor"
+},
+"text_mm9vd86r": "SIMA",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9v82nr",
+"n": "ESTEIRA DE SAIDA DE TAMBOR ENCHEDEIRA ASSÉPTICA SIMA 02",
+"cv": {
+"text_mm9v7rsn": "EA04",
+"text_mm9vwhzr": "10261",
+"text_mm9vzwqx": "ENCHEDEIRA ASSÉPTICA SIMA 02",
+"color_mm9vfd4p": {
+"label": "Outros"
+},
+"text_mm9vd86r": "SIMA",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9v82nr",
+"n": "REDUTOR DA ESTEIRA DE SAIDA DE TAMBOR ENCHEDEIRA ASSÉPTICA SIMA 02",
+"cv": {
+"text_mm9v7rsn": "EA04",
+"text_mm9vwhzr": "10262",
+"text_mm9vzwqx": "ENCHEDEIRA ASSÉPTICA SIMA 02",
+"color_mm9vfd4p": {
+"label": "Redutor"
+},
+"text_mm9vd86r": "SIMA",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9v82nr",
+"n": "MOTOR ELÉTRICO REDUTOR DA ESTEIRA DE SAIDA DE TAMBOR ENCHEDEIRA ASSÉPTICA SIMA 02",
+"cv": {
+"text_mm9v7rsn": "EA04",
+"text_mm9vwhzr": "10263",
+"text_mm9vzwqx": "ENCHEDEIRA ASSÉPTICA SIMA 02",
+"color_mm9vfd4p": {
+"label": "Motor"
+},
+"text_mm9vd86r": "SIMA",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9v82nr",
+"n": "REDUTOR DO FUSO DA CABEÇA DA ENCHEDEIRA ASSÉPTICA SIMA 02",
+"cv": {
+"text_mm9v7rsn": "EA04",
+"text_mm9vwhzr": "10264",
+"text_mm9vzwqx": "ENCHEDEIRA ASSÉPTICA SIMA 02",
+"color_mm9vfd4p": {
+"label": "Redutor"
+},
+"text_mm9vd86r": "SIMA",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9v82nr",
+"n": "MOTOR ELÉTRICO DO REDUTOR DO FUSO DA CABEÇA DA ENCHEDEIRA ASSÉPTICA SIMA 02",
+"cv": {
+"text_mm9v7rsn": "EA04",
+"text_mm9vwhzr": "10265",
+"text_mm9vzwqx": "ENCHEDEIRA ASSÉPTICA SIMA 02",
+"color_mm9vfd4p": {
+"label": "Motor"
+},
+"text_mm9vd86r": "SIMA",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+},
+{
+"g": "group_mm9v82nr",
+"n": "PAINEL OPERACIONAL ENCHEDEIRA ASSÉPTICA SIMA 02",
+"cv": {
+"text_mm9v7rsn": "EA04",
+"text_mm9vwhzr": "10266",
+"text_mm9vzwqx": "ENCHEDEIRA ASSÉPTICA SIMA 02",
+"color_mm9vfd4p": {
+"label": "Outros"
+},
+"text_mm9vd86r": "SIMA",
+"dropdown_mm9vqw03": {
+"labels": [
+"2027"
+]
+},
+"color_mm9vqf6z": {
+"label": "Aguardando"
+},
+"text_mm9vsck0": "A"
+}
+}
+]
