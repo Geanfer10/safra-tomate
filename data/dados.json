@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-08T15:18:40+00:00",
+ "gerado": "2026-12-08T21:13:50+00:00",
  "itens": [
   {
    "id": "13292601481",
@@ -2534,7 +2534,7 @@
    "tag": "CC01",
    "linha": "HIDRICO",
    "safra": "2027",
-   "etapa": "Aguardando",
+   "etapa": "Desmontado",
    "resp": "",
    "os": "",
    "desm": null,
@@ -2548,7 +2548,7 @@
      "nome": "BOMBA CIRCULAÇÃO HIDRICO",
      "rg": "10.21",
      "tipo": "Bomba",
-     "etapa": "Aguardando",
+     "etapa": "Desmontado",
      "resp": "",
      "mat": "",
      "obs": ""
@@ -2558,7 +2558,7 @@
      "nome": "MOTOR ELÉTRICO DA BOMBA DE CIRCULAÇÃO DO HIDRICO",
      "rg": "10.22",
      "tipo": "Motor",
-     "etapa": "Aguardando",
+     "etapa": "Em avaliação",
      "resp": "",
      "mat": "",
      "obs": ""
@@ -2568,7 +2568,7 @@
      "nome": "BOMBA DRAGA 01 LIMPEZA",
      "rg": "10.23",
      "tipo": "Bomba",
-     "etapa": "Aguardando",
+     "etapa": "Em avaliação",
      "resp": "",
      "mat": "",
      "obs": ""
@@ -2578,7 +2578,7 @@
      "nome": "MOTOR ELÉTRICO BOMBA DRAGA 01 LIMPEZA",
      "rg": "10.24",
      "tipo": "Motor",
-     "etapa": "Aguardando",
+     "etapa": "Em avaliação",
      "resp": "",
      "mat": "",
      "obs": ""
@@ -2588,7 +2588,7 @@
      "nome": "BOMBA DRAGA 02 LIMPEZA",
      "rg": "10.25",
      "tipo": "Bomba",
-     "etapa": "Aguardando",
+     "etapa": "Em avaliação",
      "resp": "",
      "mat": "",
      "obs": ""
@@ -2598,7 +2598,7 @@
      "nome": "MOTOR ELÉTRICO BOMBA DRAGA 02LIMPEZA",
      "rg": "10.26",
      "tipo": "Motor",
-     "etapa": "Aguardando",
+     "etapa": "Em avaliação",
      "resp": "",
      "mat": "",
      "obs": ""
@@ -2613,7 +2613,7 @@
    "tag": "CD01",
    "linha": "HIDRICO",
    "safra": "2027",
-   "etapa": "Aguardando",
+   "etapa": "Desmontado",
    "resp": "",
    "os": "",
    "desm": null,
@@ -2627,7 +2627,7 @@
      "nome": "BOMBA DE ENVIO PARA O CANHÃO DE DESCARGA DE TOMATES 01",
      "rg": "10.17",
      "tipo": "Bomba",
-     "etapa": "Aguardando",
+     "etapa": "Desmontado",
      "resp": "",
      "mat": "",
      "obs": ""
@@ -2637,7 +2637,7 @@
      "nome": "MOTOR ELÉTRICO DA BOMBA DE ENVIO PARA O CANHÃO DE DESCARGA DE TOMATES 01",
      "rg": "10.18",
      "tipo": "Motor",
-     "etapa": "Aguardando",
+     "etapa": "Em avaliação",
      "resp": "",
      "mat": "",
      "obs": ""
@@ -2652,7 +2652,7 @@
    "tag": "CD02",
    "linha": "HIDRICO",
    "safra": "2027",
-   "etapa": "Aguardando",
+   "etapa": "Desmontado",
    "resp": "",
    "os": "",
    "desm": null,
@@ -2666,7 +2666,7 @@
      "nome": "BOMBA DE ENVIO PARA O CANHÃO DE DESCARGA DE TOMATES 02",
      "rg": "10.19",
      "tipo": "Bomba",
-     "etapa": "Aguardando",
+     "etapa": "Desmontado",
      "resp": "",
      "mat": "",
      "obs": ""
@@ -2676,7 +2676,7 @@
      "nome": "MOTOR ELÉTRICO DA BOMBA DE ENVIO PARA O CANHÃO DE DESCARGA DE TOMATES 02",
      "rg": "10.20",
      "tipo": "Motor",
-     "etapa": "Aguardando",
+     "etapa": "Em avaliação",
      "resp": "",
      "mat": "",
      "obs": ""
@@ -2691,7 +2691,7 @@
    "tag": "CM01",
    "linha": "HIDRICO",
    "safra": "2027",
-   "etapa": "Aguardando",
+   "etapa": "Desmontado",
    "resp": "",
    "os": "",
    "desm": null,
