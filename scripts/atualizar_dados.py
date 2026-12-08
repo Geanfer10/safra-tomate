@@ -50,6 +50,7 @@ EXT_DOC = {"pdf", "xml", "xlsx", "xls", "csv", "docx", "doc", "txt", "jpg", "jpe
 # Quadro de notas de serviço
 COL_NOTA = {
     "num": "text_mm9v48bd",
+    "tipo": "color_mm9v8m5r",
     "prest": "text_mm9vwj4z",
     "cnpj": "text_mm9v4wrs",
     "data": "date_mm9vta3x",
@@ -159,7 +160,7 @@ def monday(query, variables, token):
 CAMPOS_ITEM = """
   id name
   group { title }
-  column_values { id text value ... on BoardRelationValue { display_value } }
+  column_values { id text value ... on BoardRelationValue { display_value linked_item_ids } }
   assets { id name public_url file_extension }
   subitems { id name column_values { id text value } assets { id name public_url file_extension } }
 """
@@ -357,11 +358,7 @@ def converter(item, destino):
 
 def ids_relacao(cv):
     """IDs dos itens ligados numa coluna de conexão de quadros."""
-    try:
-        v = json.loads((cv or {}).get("value") or "{}")
-        return [str(x["linkedPulseId"]) for x in v.get("linkedPulseIds", []) if x.get("linkedPulseId")]
-    except (ValueError, AttributeError, TypeError):
-        return []
+    return [str(x) for x in ((cv or {}).get("linked_item_ids") or [])]
 
 
 def converter_nota(item, destino):
@@ -372,6 +369,7 @@ def converter_nota(item, destino):
         "id": item["id"],
         "nome": item["name"],
         "num": t("num"),
+        "tipo": t("tipo") or "Nota de serviço",
         "prest": t("prest"),
         "cnpj": t("cnpj"),
         "data": t("data") or None,
