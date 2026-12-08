@@ -394,3 +394,5 @@ tr.clic:hover td{background:var(--surface2)}
 .bc-m{font-size:11.5px;color:var(--muted);overflow-wrap:anywhere}
 .bc-r{display:flex;flex-wrap:wrap;gap:4px 12px;font-size:11.5px;color:var(--muted);margin-top:3px}
 .bc-r b{color:var(--fg)}
+.kpi .v{overflow-wrap:normal;word-break:normal}
+.kpi[data-kpi="orcamento"] .v{font-size:clamp(16px,1.4vw,20px)}
