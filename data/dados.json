@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-08T21:13:50+00:00",
+ "gerado": "2026-12-17T15:40:44+00:00",
  "itens": [
   {
    "id": "13292601481",
@@ -1678,6 +1678,16 @@
   }
  ],
  "notas": [
+  {
+   "id": "13819901052",
+   "num": "237161",
+   "empresa": "DMC Manutenção e Automação",
+   "valor": 37080.0,
+   "safra": "2027",
+   "ativIds": [],
+   "bombaIds": [],
+   "url": "https://messigean18s-team.monday.com/boards/18443237505/pulses/13819901052"
+  },
   {
    "id": "13741450594",
    "num": "236338",
